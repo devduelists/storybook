@@ -1,0 +1,457 @@
+{
+  "components": {
+    "layout-appheader": {
+      "id": "layout-appheader",
+      "path": "./src/components/AppHeader/AppHeader.stories.tsx",
+      "name": "AppHeader",
+      "description": "The one DDPro header. Disconnect is always last, after a rule.",
+      "jsDocTags": {
+        "example": [
+          "```tsx\n<AppHeader\n  logo=\"/ddpro-ivory.svg\"\n  nickname=\"Kaiba\"\n  links={[{ label: \"Rooms\", href: \"/rooms\" }]}\n/>\n```"
+        ]
+      },
+      "reactComponentMeta": {
+        "displayName": "AppHeader",
+        "exportName": "AppHeader",
+        "filePath": "src/components/AppHeader/AppHeader.tsx",
+        "props": {
+          "hideDisconnect": {
+            "name": "hideDisconnect",
+            "required": false,
+            "type": {
+              "name": "boolean"
+            },
+            "description": "Hides Disconnect while a lost-connection banner already offers the way out.",
+            "defaultValue": {
+              "value": "false"
+            },
+            "parent": {
+              "name": "AppHeaderProps",
+              "fileName": "src/components/AppHeader/AppHeader.tsx"
+            },
+            "declarations": [
+              {
+                "name": "AppHeaderProps",
+                "fileName": "src/components/AppHeader/AppHeader.tsx"
+              }
+            ]
+          },
+          "logo": {
+            "name": "logo",
+            "required": true,
+            "type": {
+              "name": "ImageSource"
+            },
+            "description": "The wordmark (`ddpro-ivory.svg`): its URL, or an `<img />`.",
+            "defaultValue": null,
+            "parent": {
+              "name": "AppHeaderProps",
+              "fileName": "src/components/AppHeader/AppHeader.tsx"
+            },
+            "declarations": [
+              {
+                "name": "AppHeaderProps",
+                "fileName": "src/components/AppHeader/AppHeader.tsx"
+              }
+            ]
+          },
+          "homeHref": {
+            "name": "homeHref",
+            "required": false,
+            "type": {
+              "name": "string"
+            },
+            "description": "Where the wordmark leads: the lobby. Without it the wordmark is not a link.",
+            "defaultValue": null,
+            "parent": {
+              "name": "AppHeaderProps",
+              "fileName": "src/components/AppHeader/AppHeader.tsx"
+            },
+            "declarations": [
+              {
+                "name": "AppHeaderProps",
+                "fileName": "src/components/AppHeader/AppHeader.tsx"
+              }
+            ]
+          },
+          "avatar": {
+            "name": "avatar",
+            "required": false,
+            "type": {
+              "name": "ImageSource | undefined"
+            },
+            "description": "The player's picture: a URL, or an `<img />` or `<Character />`.",
+            "defaultValue": null,
+            "parent": {
+              "name": "AppHeaderProps",
+              "fileName": "src/components/AppHeader/AppHeader.tsx"
+            },
+            "declarations": [
+              {
+                "name": "AppHeaderProps",
+                "fileName": "src/components/AppHeader/AppHeader.tsx"
+              }
+            ]
+          },
+          "nickname": {
+            "name": "nickname",
+            "required": true,
+            "type": {
+              "name": "string"
+            },
+            "description": "The player's name, beside the avatar.",
+            "defaultValue": null,
+            "parent": {
+              "name": "AppHeaderProps",
+              "fileName": "src/components/AppHeader/AppHeader.tsx"
+            },
+            "declarations": [
+              {
+                "name": "AppHeaderProps",
+                "fileName": "src/components/AppHeader/AppHeader.tsx"
+              }
+            ]
+          },
+          "server": {
+            "name": "server",
+            "required": false,
+            "type": {
+              "name": "string"
+            },
+            "description": "The server the player is on, in mono after the name.",
+            "defaultValue": null,
+            "parent": {
+              "name": "AppHeaderProps",
+              "fileName": "src/components/AppHeader/AppHeader.tsx"
+            },
+            "declarations": [
+              {
+                "name": "AppHeaderProps",
+                "fileName": "src/components/AppHeader/AppHeader.tsx"
+              }
+            ]
+          },
+          "links": {
+            "name": "links",
+            "required": false,
+            "type": {
+              "name": "AppHeaderLink[]",
+              "element": {
+                "name": "AppHeaderLink"
+              }
+            },
+            "description": "The other screens, never the current one.",
+            "defaultValue": {
+              "value": "[]"
+            },
+            "parent": {
+              "name": "AppHeaderProps",
+              "fileName": "src/components/AppHeader/AppHeader.tsx"
+            },
+            "declarations": [
+              {
+                "name": "AppHeaderProps",
+                "fileName": "src/components/AppHeader/AppHeader.tsx"
+              }
+            ]
+          },
+          "onDisconnect": {
+            "name": "onDisconnect",
+            "required": false,
+            "type": {
+              "name": "MouseEventHandler<HTMLAnchorElement>"
+            },
+            "description": "Called when the player picks Disconnect.",
+            "defaultValue": null,
+            "parent": {
+              "name": "AppHeaderProps",
+              "fileName": "src/components/AppHeader/AppHeader.tsx"
+            },
+            "declarations": [
+              {
+                "name": "AppHeaderProps",
+                "fileName": "src/components/AppHeader/AppHeader.tsx"
+              }
+            ]
+          },
+          "disconnectHref": {
+            "name": "disconnectHref",
+            "required": false,
+            "type": {
+              "name": "string"
+            },
+            "description": "Where Disconnect goes, when it is a plain link.",
+            "defaultValue": null,
+            "parent": {
+              "name": "AppHeaderProps",
+              "fileName": "src/components/AppHeader/AppHeader.tsx"
+            },
+            "declarations": [
+              {
+                "name": "AppHeaderProps",
+                "fileName": "src/components/AppHeader/AppHeader.tsx"
+              }
+            ]
+          },
+          "disconnectLabel": {
+            "name": "disconnectLabel",
+            "required": false,
+            "type": {
+              "name": "string"
+            },
+            "description": "The word on Disconnect.",
+            "defaultValue": {
+              "value": "\"Disconnect\""
+            },
+            "parent": {
+              "name": "AppHeaderProps",
+              "fileName": "src/components/AppHeader/AppHeader.tsx"
+            },
+            "declarations": [
+              {
+                "name": "AppHeaderProps",
+                "fileName": "src/components/AppHeader/AppHeader.tsx"
+              }
+            ]
+          },
+          "layout": {
+            "name": "layout",
+            "required": false,
+            "type": {
+              "name": "enum",
+              "raw": "\"row\" | \"stacked\" | \"phone\"",
+              "value": [
+                {
+                  "value": "\"row\""
+                },
+                {
+                  "value": "\"stacked\""
+                },
+                {
+                  "value": "\"phone\""
+                }
+              ]
+            },
+            "description": "Forces two rows (`stacked`: tablet padding, `phone`: phone padding); below 1000px it stacks by itself.",
+            "defaultValue": {
+              "value": "\"row\""
+            },
+            "parent": {
+              "name": "AppHeaderProps",
+              "fileName": "src/components/AppHeader/AppHeader.tsx"
+            },
+            "declarations": [
+              {
+                "name": "AppHeaderProps",
+                "fileName": "src/components/AppHeader/AppHeader.tsx"
+              }
+            ]
+          },
+          "className": {
+            "name": "className",
+            "required": false,
+            "type": {
+              "name": "string"
+            },
+            "description": "Extra classes, merged with `cn`.",
+            "defaultValue": null,
+            "parent": {
+              "name": "AppHeaderProps",
+              "fileName": "src/components/AppHeader/AppHeader.tsx"
+            },
+            "declarations": [
+              {
+                "name": "AppHeaderProps",
+                "fileName": "src/components/AppHeader/AppHeader.tsx"
+              }
+            ]
+          }
+        }
+      },
+      "argTypes": {
+        "hideDisconnect": {
+          "name": "hideDisconnect",
+          "description": "Hides Disconnect while a lost-connection banner already offers the way out.",
+          "type": {
+            "required": false,
+            "name": "boolean"
+          },
+          "table": {
+            "type": {
+              "summary": "boolean"
+            },
+            "defaultValue": {
+              "summary": "false"
+            }
+          }
+        },
+        "logo": {
+          "name": "logo",
+          "description": "The wordmark (`ddpro-ivory.svg`): its URL, or an `<img />`.",
+          "type": {
+            "required": true,
+            "name": "other",
+            "value": "ImageSource"
+          },
+          "table": {
+            "type": {
+              "summary": "ImageSource"
+            }
+          }
+        },
+        "homeHref": {
+          "name": "homeHref",
+          "description": "Where the wordmark leads: the lobby. Without it the wordmark is not a link.",
+          "type": {
+            "required": false,
+            "name": "string"
+          },
+          "table": {
+            "type": {
+              "summary": "string"
+            }
+          }
+        },
+        "avatar": {
+          "name": "avatar",
+          "description": "The player's picture: a URL, or an `<img />` or `<Character />`.",
+          "type": {
+            "required": false,
+            "name": "other",
+            "value": "ImageSource | undefined"
+          },
+          "table": {
+            "type": {
+              "summary": "ImageSource | undefined"
+            }
+          }
+        },
+        "nickname": {
+          "name": "nickname",
+          "description": "The player's name, beside the avatar.",
+          "type": {
+            "required": true,
+            "name": "string"
+          },
+          "table": {
+            "type": {
+              "summary": "string"
+            }
+          }
+        },
+        "server": {
+          "name": "server",
+          "description": "The server the player is on, in mono after the name.",
+          "type": {
+            "required": false,
+            "name": "string"
+          },
+          "table": {
+            "type": {
+              "summary": "string"
+            }
+          }
+        },
+        "links": {
+          "name": "links",
+          "description": "The other screens, never the current one.",
+          "type": {
+            "required": false,
+            "raw": "AppHeaderLink[]",
+            "name": "array",
+            "value": {
+              "name": "other",
+              "value": "AppHeaderLink"
+            }
+          },
+          "table": {
+            "type": {
+              "summary": "AppHeaderLink[]"
+            },
+            "defaultValue": {
+              "summary": "[]"
+            }
+          }
+        },
+        "onDisconnect": {
+          "name": "onDisconnect",
+          "description": "Called when the player picks Disconnect.",
+          "type": {
+            "required": false,
+            "name": "other",
+            "value": "MouseEventHandler<HTMLAnchorElement>"
+          },
+          "table": {
+            "type": {
+              "summary": "MouseEventHandler<HTMLAnchorElement>"
+            }
+          }
+        },
+        "disconnectHref": {
+          "name": "disconnectHref",
+          "description": "Where Disconnect goes, when it is a plain link.",
+          "type": {
+            "required": false,
+            "name": "string"
+          },
+          "table": {
+            "type": {
+              "summary": "string"
+            }
+          }
+        },
+        "disconnectLabel": {
+          "name": "disconnectLabel",
+          "description": "The word on Disconnect.",
+          "type": {
+            "required": false,
+            "name": "string"
+          },
+          "table": {
+            "type": {
+              "summary": "string"
+            },
+            "defaultValue": {
+              "summary": "\"Disconnect\""
+            }
+          }
+        },
+        "layout": {
+          "name": "layout",
+          "description": "Forces two rows (`stacked`: tablet padding, `phone`: phone padding); below 1000px it stacks by itself.",
+          "type": {
+            "required": false,
+            "raw": "\"row\" | \"stacked\" | \"phone\"",
+            "name": "enum",
+            "value": [
+              "row",
+              "stacked",
+              "phone"
+            ]
+          },
+          "table": {
+            "type": {
+              "summary": "\"row\" | \"stacked\" | \"phone\""
+            },
+            "defaultValue": {
+              "summary": "\"row\""
+            }
+          }
+        },
+        "className": {
+          "name": "className",
+          "description": "Extra classes, merged with `cn`.",
+          "type": {
+            "required": false,
+            "name": "string"
+          },
+          "table": {
+            "type": {
+              "summary": "string"
+            }
+          }
+        }
+      }
+    }
+  }
+}

@@ -1,0 +1,381 @@
+{
+  "components": {
+    "data-display-avatar": {
+      "id": "data-display-avatar",
+      "name": "Avatar",
+      "path": "./src/components/Avatar/Avatar.stories.tsx",
+      "import": "import { Avatar } from '@devduelists/ds';\nimport { loopAvatar as PICTURE } from '@/foundations/storyAssets';",
+      "stories": {
+        "data-display-avatar--default": {
+          "id": "data-display-avatar--default",
+          "name": "Default",
+          "snippet": "const Default = () => <Avatar src={PICTURE} name=\"loopjs\" size={32} />;",
+          "template": [
+            "const Default = () => <Avatar",
+            {
+              "kind": "attr",
+              "arg": "src",
+              "text": " src={PICTURE}",
+              "space": " "
+            },
+            {
+              "kind": "attr",
+              "arg": "name",
+              "text": " name=\"loopjs\"",
+              "space": " "
+            },
+            {
+              "kind": "attr",
+              "arg": "size",
+              "text": " size={32}",
+              "space": " "
+            },
+            {
+              "kind": "attrs",
+              "spread": true,
+              "except": [
+                "src",
+                "name",
+                "size"
+              ],
+              "separator": " ",
+              "text": "",
+              "space": " "
+            },
+            " />;"
+          ]
+        },
+        "data-display-avatar--sizes": {
+          "id": "data-display-avatar--sizes",
+          "name": "Sizes",
+          "snippet": "const Sizes = () => <div className=\"ds:flex ds:items-end ds:gap-12\">\n  <Avatar src={PICTURE} name=\"loopjs\" size={24} />\n  <Avatar src={PICTURE} name=\"loopjs\" size={32} />\n  <Avatar src={PICTURE} name=\"loopjs\" size={48} />\n  <Avatar src={PICTURE} name=\"loopjs\" size={96} />\n</div>;",
+          "template": [
+            "const Sizes = () => <div className=\"ds:flex ds:items-end ds:gap-12\">\n  <Avatar",
+            {
+              "kind": "attr",
+              "arg": "src",
+              "text": " src={PICTURE}",
+              "space": " "
+            },
+            {
+              "kind": "attr",
+              "arg": "name",
+              "text": " name=\"loopjs\"",
+              "space": " "
+            },
+            {
+              "kind": "attrs",
+              "spread": true,
+              "except": [
+                "size",
+                "src",
+                "name"
+              ],
+              "separator": " ",
+              "text": "",
+              "space": " "
+            },
+            " size={24} />\n  <Avatar",
+            {
+              "kind": "attr",
+              "arg": "src",
+              "text": " src={PICTURE}",
+              "space": " "
+            },
+            {
+              "kind": "attr",
+              "arg": "name",
+              "text": " name=\"loopjs\"",
+              "space": " "
+            },
+            {
+              "kind": "attrs",
+              "spread": true,
+              "except": [
+                "size",
+                "src",
+                "name"
+              ],
+              "separator": " ",
+              "text": "",
+              "space": " "
+            },
+            " size={32} />\n  <Avatar",
+            {
+              "kind": "attr",
+              "arg": "src",
+              "text": " src={PICTURE}",
+              "space": " "
+            },
+            {
+              "kind": "attr",
+              "arg": "name",
+              "text": " name=\"loopjs\"",
+              "space": " "
+            },
+            {
+              "kind": "attrs",
+              "spread": true,
+              "except": [
+                "size",
+                "src",
+                "name"
+              ],
+              "separator": " ",
+              "text": "",
+              "space": " "
+            },
+            " size={48} />\n  <Avatar",
+            {
+              "kind": "attr",
+              "arg": "src",
+              "text": " src={PICTURE}",
+              "space": " "
+            },
+            {
+              "kind": "attr",
+              "arg": "name",
+              "text": " name=\"loopjs\"",
+              "space": " "
+            },
+            {
+              "kind": "attrs",
+              "spread": true,
+              "except": [
+                "size",
+                "src",
+                "name"
+              ],
+              "separator": " ",
+              "text": "",
+              "space": " "
+            },
+            " size={96} />\n</div>;"
+          ]
+        },
+        "data-display-avatar--ruled": {
+          "id": "data-display-avatar--ruled",
+          "name": "Ruled",
+          "snippet": "const Ruled = () => <Avatar src={PICTURE} name=\"loopjs\" size={48} ruled />;",
+          "template": [
+            "const Ruled = () => <Avatar",
+            {
+              "kind": "attr",
+              "arg": "src",
+              "text": " src={PICTURE}",
+              "space": " "
+            },
+            {
+              "kind": "attr",
+              "arg": "name",
+              "text": " name=\"loopjs\"",
+              "space": " "
+            },
+            {
+              "kind": "attr",
+              "arg": "size",
+              "text": " size={48}",
+              "space": " "
+            },
+            {
+              "kind": "attr",
+              "arg": "ruled",
+              "text": " ruled",
+              "space": " "
+            },
+            {
+              "kind": "attrs",
+              "spread": true,
+              "except": [
+                "src",
+                "name",
+                "size",
+                "ruled"
+              ],
+              "separator": " ",
+              "text": "",
+              "space": " "
+            },
+            " />;"
+          ]
+        },
+        "data-display-avatar--fallback": {
+          "id": "data-display-avatar--fallback",
+          "name": "Fallback",
+          "snippet": "const Fallback = () => <Avatar src=\"\" name=\"loopjs\" size={48} />;",
+          "template": [
+            "const Fallback = () => <Avatar",
+            {
+              "kind": "attr",
+              "arg": "src",
+              "text": " src=\"\"",
+              "space": " "
+            },
+            {
+              "kind": "attr",
+              "arg": "name",
+              "text": " name=\"loopjs\"",
+              "space": " "
+            },
+            {
+              "kind": "attr",
+              "arg": "size",
+              "text": " size={48}",
+              "space": " "
+            },
+            {
+              "kind": "attrs",
+              "spread": true,
+              "except": [
+                "src",
+                "name",
+                "size"
+              ],
+              "separator": " ",
+              "text": "",
+              "space": " "
+            },
+            " />;"
+          ]
+        },
+        "data-display-avatar--fallback-sizes": {
+          "id": "data-display-avatar--fallback-sizes",
+          "name": "Fallback Sizes",
+          "snippet": "const FallbackSizes = () => <div className=\"ds:flex ds:items-end ds:gap-12\">\n  <Avatar name=\"loopjs\" src=\"\" size={24} />\n  <Avatar name=\"loopjs\" src=\"\" size={32} />\n  <Avatar name=\"loopjs\" src=\"\" size={48} />\n  <Avatar name=\"loopjs\" src=\"\" size={96} />\n</div>;",
+          "template": [
+            "const FallbackSizes = () => <div className=\"ds:flex ds:items-end ds:gap-12\">\n  <Avatar",
+            {
+              "kind": "attr",
+              "arg": "name",
+              "text": " name=\"loopjs\"",
+              "space": " "
+            },
+            {
+              "kind": "attrs",
+              "spread": true,
+              "except": [
+                "src",
+                "size",
+                "name"
+              ],
+              "separator": " ",
+              "text": "",
+              "space": " "
+            },
+            " src=\"\" size={24} />\n  <Avatar",
+            {
+              "kind": "attr",
+              "arg": "name",
+              "text": " name=\"loopjs\"",
+              "space": " "
+            },
+            {
+              "kind": "attrs",
+              "spread": true,
+              "except": [
+                "src",
+                "size",
+                "name"
+              ],
+              "separator": " ",
+              "text": "",
+              "space": " "
+            },
+            " src=\"\" size={32} />\n  <Avatar",
+            {
+              "kind": "attr",
+              "arg": "name",
+              "text": " name=\"loopjs\"",
+              "space": " "
+            },
+            {
+              "kind": "attrs",
+              "spread": true,
+              "except": [
+                "src",
+                "size",
+                "name"
+              ],
+              "separator": " ",
+              "text": "",
+              "space": " "
+            },
+            " src=\"\" size={48} />\n  <Avatar",
+            {
+              "kind": "attr",
+              "arg": "name",
+              "text": " name=\"loopjs\"",
+              "space": " "
+            },
+            {
+              "kind": "attrs",
+              "spread": true,
+              "except": [
+                "src",
+                "size",
+                "name"
+              ],
+              "separator": " ",
+              "text": "",
+              "space": " "
+            },
+            " src=\"\" size={96} />\n</div>;"
+          ]
+        },
+        "data-display-avatar--on-light-panel": {
+          "id": "data-display-avatar--on-light-panel",
+          "name": "On Light Panel",
+          "snippet": "const OnLightPanel = () => <div data-theme=\"light\" className=\"ds:surface ds:flex ds:gap-12 ds:p-24\">\n  <Avatar src={PICTURE} name=\"loopjs\" size={48} />\n  <Avatar name=\"loopjs\" src=\"\" size={48} />\n</div>;",
+          "template": [
+            "const OnLightPanel = () => <div data-theme=\"light\" className=\"ds:surface ds:flex ds:gap-12 ds:p-24\">\n  <Avatar",
+            {
+              "kind": "attr",
+              "arg": "src",
+              "text": " src={PICTURE}",
+              "space": " "
+            },
+            {
+              "kind": "attr",
+              "arg": "name",
+              "text": " name=\"loopjs\"",
+              "space": " "
+            },
+            {
+              "kind": "attrs",
+              "spread": true,
+              "except": [
+                "size",
+                "src",
+                "name"
+              ],
+              "separator": " ",
+              "text": "",
+              "space": " "
+            },
+            " size={48} />\n  <Avatar",
+            {
+              "kind": "attr",
+              "arg": "name",
+              "text": " name=\"loopjs\"",
+              "space": " "
+            },
+            {
+              "kind": "attrs",
+              "spread": true,
+              "except": [
+                "src",
+                "size",
+                "name"
+              ],
+              "separator": " ",
+              "text": "",
+              "space": " "
+            },
+            " src=\"\" size={48} />\n</div>;"
+          ]
+        }
+      }
+    }
+  },
+  "nonManifestStories": {}
+}

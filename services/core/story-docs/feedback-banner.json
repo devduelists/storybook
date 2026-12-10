@@ -1,0 +1,554 @@
+{
+  "components": {
+    "feedback-banner": {
+      "id": "feedback-banner",
+      "name": "Banner",
+      "path": "./src/components/Banner/Banner.stories.tsx",
+      "import": "import { Banner, Button } from '@devduelists/ds';\nimport { patchLost as CHARACTER } from '@/foundations/storyAssets';",
+      "stories": {
+        "feedback-banner--info": {
+          "id": "feedback-banner--info",
+          "name": "Info",
+          "snippet": "const Info = () => (\n  <Banner>\n    Your opponent left the room. The duel is saved until they come back.\n  </Banner>\n);",
+          "template": [
+            "const Info = () => (\n  <Banner",
+            {
+              "kind": "attrs",
+              "spread": true,
+              "except": [
+                "children"
+              ],
+              "separator": " ",
+              "text": "",
+              "space": " "
+            },
+            ">",
+            {
+              "kind": "text",
+              "arg": "children",
+              "text": "\n    Your opponent left the room. The duel is saved until they come back.",
+              "space": "\n    "
+            },
+            "\n  </Banner>\n);"
+          ]
+        },
+        "feedback-banner--warning": {
+          "id": "feedback-banner--warning",
+          "name": "Warning",
+          "snippet": "const Warning = () => (\n  <Banner tone=\"warning\">\n    Your deck uses a card banned next month. It still plays until then.\n  </Banner>\n);",
+          "template": [
+            "const Warning = () => (\n  <Banner",
+            {
+              "kind": "attr",
+              "arg": "tone",
+              "text": " tone=\"warning\"",
+              "space": " "
+            },
+            {
+              "kind": "attrs",
+              "spread": true,
+              "except": [
+                "tone",
+                "children"
+              ],
+              "separator": " ",
+              "text": "",
+              "space": " "
+            },
+            ">",
+            {
+              "kind": "text",
+              "arg": "children",
+              "text": "\n    Your deck uses a card banned next month. It still plays until then.",
+              "space": "\n    "
+            },
+            "\n  </Banner>\n);"
+          ]
+        },
+        "feedback-banner--danger": {
+          "id": "feedback-banner--danger",
+          "name": "Danger",
+          "snippet": "const Danger = () => (\n  <Banner tone=\"danger\">\n    Leaving now forfeits the duel and counts as a loss.\n  </Banner>\n);",
+          "template": [
+            "const Danger = () => (\n  <Banner",
+            {
+              "kind": "attr",
+              "arg": "tone",
+              "text": " tone=\"danger\"",
+              "space": " "
+            },
+            {
+              "kind": "attrs",
+              "spread": true,
+              "except": [
+                "tone",
+                "children"
+              ],
+              "separator": " ",
+              "text": "",
+              "space": " "
+            },
+            ">",
+            {
+              "kind": "text",
+              "arg": "children",
+              "text": "\n    Leaving now forfeits the duel and counts as a loss.",
+              "space": "\n    "
+            },
+            "\n  </Banner>\n);"
+          ]
+        },
+        "feedback-banner--info-dismissible": {
+          "id": "feedback-banner--info-dismissible",
+          "name": "Info Dismissible",
+          "snippet": "const InfoDismissible = () => (\n  <Banner onDismiss={() => {}}>\n    Your opponent left the room. The duel is saved until they come back.\n  </Banner>\n);",
+          "template": [
+            "const InfoDismissible = () => (\n  <Banner",
+            {
+              "kind": "attr",
+              "arg": "onDismiss",
+              "text": " onDismiss={() => {}}",
+              "space": " "
+            },
+            {
+              "kind": "attrs",
+              "spread": true,
+              "except": [
+                "onDismiss",
+                "children"
+              ],
+              "separator": " ",
+              "text": "",
+              "space": " "
+            },
+            ">",
+            {
+              "kind": "text",
+              "arg": "children",
+              "text": "\n    Your opponent left the room. The duel is saved until they come back.",
+              "space": "\n    "
+            },
+            "\n  </Banner>\n);"
+          ]
+        },
+        "feedback-banner--error-message": {
+          "id": "feedback-banner--error-message",
+          "name": "Error Message",
+          "snippet": "const ErrorMessage = () => (\n  <Banner tone=\"fail\">\n    The server refused the deck: it has 61 cards. Remove one, then Save deck.\n  </Banner>\n);",
+          "template": [
+            "const ErrorMessage = () => (\n  <Banner",
+            {
+              "kind": "attr",
+              "arg": "tone",
+              "text": " tone=\"fail\"",
+              "space": " "
+            },
+            {
+              "kind": "attrs",
+              "spread": true,
+              "except": [
+                "tone",
+                "children"
+              ],
+              "separator": " ",
+              "text": "",
+              "space": " "
+            },
+            ">",
+            {
+              "kind": "text",
+              "arg": "children",
+              "text": "\n    The server refused the deck: it has 61 cards. Remove one, then Save deck.",
+              "space": "\n    "
+            },
+            "\n  </Banner>\n);"
+          ]
+        },
+        "feedback-banner--success": {
+          "id": "feedback-banner--success",
+          "name": "Success",
+          "snippet": "const Success = () => (\n  <Banner tone=\"success\" onDismiss={() => {}}>\n    Deck saved.\n  </Banner>\n);",
+          "template": [
+            "const Success = () => (\n  <Banner",
+            {
+              "kind": "attr",
+              "arg": "tone",
+              "text": " tone=\"success\"",
+              "space": " "
+            },
+            {
+              "kind": "attr",
+              "arg": "onDismiss",
+              "text": " onDismiss={() => {}}",
+              "space": " "
+            },
+            {
+              "kind": "attrs",
+              "spread": true,
+              "except": [
+                "tone",
+                "onDismiss",
+                "children"
+              ],
+              "separator": " ",
+              "text": "",
+              "space": " "
+            },
+            ">",
+            {
+              "kind": "text",
+              "arg": "children",
+              "text": "\n    Deck saved.",
+              "space": "\n    "
+            },
+            "\n  </Banner>\n);"
+          ]
+        },
+        "feedback-banner--success-with-actions": {
+          "id": "feedback-banner--success-with-actions",
+          "name": "Success With Actions",
+          "snippet": "const SuccessWithActions = () => (\n  <Banner\n    tone=\"success\"\n    actions={<>\n      <Button size=\"sm\">Open deck</Button>\n      <Button size=\"sm\" variant=\"secondary\">\n        Import another\n      </Button>\n    </>}\n  >\n    Deck imported.\n  </Banner>\n);",
+          "template": [
+            "const SuccessWithActions = () => (\n  <Banner",
+            {
+              "kind": "attr",
+              "arg": "tone",
+              "text": "\n    tone=\"success\"",
+              "space": "\n    "
+            },
+            {
+              "kind": "attr",
+              "arg": "actions",
+              "text": "\n    actions={<>\n      <Button size=\"sm\">Open deck</Button>\n      <Button size=\"sm\" variant=\"secondary\">\n        Import another\n      </Button>\n    </>}",
+              "space": "\n    "
+            },
+            {
+              "kind": "attrs",
+              "spread": true,
+              "except": [
+                "tone",
+                "actions",
+                "children"
+              ],
+              "separator": "\n    ",
+              "text": "",
+              "space": "\n    "
+            },
+            "\n  >",
+            {
+              "kind": "text",
+              "arg": "children",
+              "text": "\n    Deck imported.",
+              "space": "\n    "
+            },
+            "\n  </Banner>\n);"
+          ]
+        },
+        "feedback-banner--with-actions": {
+          "id": "feedback-banner--with-actions",
+          "name": "With Actions",
+          "snippet": "const WithActions = () => (\n  <Banner\n    tone=\"fail\"\n    title=\"Connection lost.\"\n    actions={<Button>Reconnect</Button>}\n  >\n    The server stopped answering. Check that it is running, then Reconnect.\n  </Banner>\n);",
+          "template": [
+            "const WithActions = () => (\n  <Banner",
+            {
+              "kind": "attr",
+              "arg": "tone",
+              "text": "\n    tone=\"fail\"",
+              "space": "\n    "
+            },
+            {
+              "kind": "attr",
+              "arg": "title",
+              "text": "\n    title=\"Connection lost.\"",
+              "space": "\n    "
+            },
+            {
+              "kind": "attr",
+              "arg": "actions",
+              "text": "\n    actions={<Button>Reconnect</Button>}",
+              "space": "\n    "
+            },
+            {
+              "kind": "attrs",
+              "spread": true,
+              "except": [
+                "tone",
+                "title",
+                "actions",
+                "children"
+              ],
+              "separator": "\n    ",
+              "text": "",
+              "space": "\n    "
+            },
+            "\n  >",
+            {
+              "kind": "text",
+              "arg": "children",
+              "text": "\n    The server stopped answering. Check that it is running, then Reconnect.",
+              "space": "\n    "
+            },
+            "\n  </Banner>\n);"
+          ]
+        },
+        "feedback-banner--small": {
+          "id": "feedback-banner--small",
+          "name": "Small",
+          "snippet": "const Small = () => (\n  <Banner size=\"sm\" tone=\"fail\">\n    A room needs a name. Type one, then Create room.\n  </Banner>\n);",
+          "template": [
+            "const Small = () => (\n  <Banner",
+            {
+              "kind": "attr",
+              "arg": "size",
+              "text": " size=\"sm\"",
+              "space": " "
+            },
+            {
+              "kind": "attr",
+              "arg": "tone",
+              "text": " tone=\"fail\"",
+              "space": " "
+            },
+            {
+              "kind": "attrs",
+              "spread": true,
+              "except": [
+                "size",
+                "tone",
+                "children"
+              ],
+              "separator": " ",
+              "text": "",
+              "space": " "
+            },
+            ">",
+            {
+              "kind": "text",
+              "arg": "children",
+              "text": "\n    A room needs a name. Type one, then Create room.",
+              "space": "\n    "
+            },
+            "\n  </Banner>\n);"
+          ]
+        },
+        "feedback-banner--page-error": {
+          "id": "feedback-banner--page-error",
+          "name": "Page Error",
+          "snippet": "const PageError = () => (\n  <Banner\n    layout=\"page\"\n    tone=\"fail\"\n    title=\"Connection lost.\"\n    actions={<Button>Reconnect</Button>}\n  >\n    The server stopped answering. Check that it is running, then Reconnect.\n  </Banner>\n);",
+          "template": [
+            "const PageError = () => (\n  <Banner",
+            {
+              "kind": "attr",
+              "arg": "layout",
+              "text": "\n    layout=\"page\"",
+              "space": "\n    "
+            },
+            {
+              "kind": "attr",
+              "arg": "tone",
+              "text": "\n    tone=\"fail\"",
+              "space": "\n    "
+            },
+            {
+              "kind": "attr",
+              "arg": "title",
+              "text": "\n    title=\"Connection lost.\"",
+              "space": "\n    "
+            },
+            {
+              "kind": "attr",
+              "arg": "actions",
+              "text": "\n    actions={<Button>Reconnect</Button>}",
+              "space": "\n    "
+            },
+            {
+              "kind": "attrs",
+              "spread": true,
+              "except": [
+                "layout",
+                "tone",
+                "title",
+                "actions",
+                "children"
+              ],
+              "separator": "\n    ",
+              "text": "",
+              "space": "\n    "
+            },
+            "\n  >",
+            {
+              "kind": "text",
+              "arg": "children",
+              "text": "\n    The server stopped answering. Check that it is running, then Reconnect.",
+              "space": "\n    "
+            },
+            "\n  </Banner>\n);"
+          ]
+        },
+        "feedback-banner--page-info-with-media": {
+          "id": "feedback-banner--page-info-with-media",
+          "name": "Page Info With Media",
+          "snippet": "const PageInfoWithMedia = () => (\n  <Banner\n    layout=\"page\"\n    title=\"No saved deck yet.\"\n    media={<img src={CHARACTER} alt=\"\" width={60} height={90} />}\n    actions={<>\n      <Button>Build a deck</Button>\n      <Button variant=\"secondary\">Import deck</Button>\n    </>}\n  >\n    Build one in the Deck Builder, or import a list you already have.\n  </Banner>\n);",
+          "template": [
+            "const PageInfoWithMedia = () => (\n  <Banner",
+            {
+              "kind": "attr",
+              "arg": "layout",
+              "text": "\n    layout=\"page\"",
+              "space": "\n    "
+            },
+            {
+              "kind": "attr",
+              "arg": "title",
+              "text": "\n    title=\"No saved deck yet.\"",
+              "space": "\n    "
+            },
+            {
+              "kind": "attr",
+              "arg": "media",
+              "text": "\n    media={<img src={CHARACTER} alt=\"\" width={60} height={90} />}",
+              "space": "\n    "
+            },
+            {
+              "kind": "attr",
+              "arg": "actions",
+              "text": "\n    actions={<>\n      <Button>Build a deck</Button>\n      <Button variant=\"secondary\">Import deck</Button>\n    </>}",
+              "space": "\n    "
+            },
+            {
+              "kind": "attrs",
+              "spread": true,
+              "except": [
+                "layout",
+                "title",
+                "media",
+                "actions",
+                "children"
+              ],
+              "separator": "\n    ",
+              "text": "",
+              "space": "\n    "
+            },
+            "\n  >",
+            {
+              "kind": "text",
+              "arg": "children",
+              "text": "\n    Build one in the Deck Builder, or import a list you already have.",
+              "space": "\n    "
+            },
+            "\n  </Banner>\n);"
+          ]
+        },
+        "feedback-banner--page-stacked": {
+          "id": "feedback-banner--page-stacked",
+          "name": "Page Stacked",
+          "snippet": "const PageStacked = () => (\n  <Banner\n    layout=\"page\"\n    title=\"No saved deck yet.\"\n    media={<img src={CHARACTER} alt=\"\" width={60} height={90} />}\n    actions={<>\n      <Button>Build a deck</Button>\n      <Button variant=\"secondary\">Import deck</Button>\n    </>}\n    stacked\n  >\n    Build one in the Deck Builder, or import a list you already have.\n  </Banner>\n);",
+          "template": [
+            "const PageStacked = () => (\n  <Banner",
+            {
+              "kind": "attr",
+              "arg": "layout",
+              "text": "\n    layout=\"page\"",
+              "space": "\n    "
+            },
+            {
+              "kind": "attr",
+              "arg": "title",
+              "text": "\n    title=\"No saved deck yet.\"",
+              "space": "\n    "
+            },
+            {
+              "kind": "attr",
+              "arg": "media",
+              "text": "\n    media={<img src={CHARACTER} alt=\"\" width={60} height={90} />}",
+              "space": "\n    "
+            },
+            {
+              "kind": "attr",
+              "arg": "actions",
+              "text": "\n    actions={<>\n      <Button>Build a deck</Button>\n      <Button variant=\"secondary\">Import deck</Button>\n    </>}",
+              "space": "\n    "
+            },
+            {
+              "kind": "attr",
+              "arg": "stacked",
+              "text": "\n    stacked",
+              "space": "\n    "
+            },
+            {
+              "kind": "attrs",
+              "spread": true,
+              "except": [
+                "layout",
+                "title",
+                "media",
+                "actions",
+                "stacked",
+                "children"
+              ],
+              "separator": "\n    ",
+              "text": "",
+              "space": "\n    "
+            },
+            "\n  >",
+            {
+              "kind": "text",
+              "arg": "children",
+              "text": "\n    Build one in the Deck Builder, or import a list you already have.",
+              "space": "\n    "
+            },
+            "\n  </Banner>\n);"
+          ]
+        },
+        "feedback-banner--floating": {
+          "id": "feedback-banner--floating",
+          "name": "Floating",
+          "snippet": "const Floating = () => (\n  <Banner floating tone=\"success\" onDismiss={() => {}}>\n    Link copied.\n  </Banner>\n);",
+          "template": [
+            "const Floating = () => (\n  <Banner",
+            {
+              "kind": "attr",
+              "arg": "floating",
+              "text": " floating",
+              "space": " "
+            },
+            {
+              "kind": "attr",
+              "arg": "tone",
+              "text": " tone=\"success\"",
+              "space": " "
+            },
+            {
+              "kind": "attr",
+              "arg": "onDismiss",
+              "text": " onDismiss={() => {}}",
+              "space": " "
+            },
+            {
+              "kind": "attrs",
+              "spread": true,
+              "except": [
+                "floating",
+                "tone",
+                "onDismiss",
+                "children"
+              ],
+              "separator": " ",
+              "text": "",
+              "space": " "
+            },
+            ">",
+            {
+              "kind": "text",
+              "arg": "children",
+              "text": "\n    Link copied.",
+              "space": "\n    "
+            },
+            "\n  </Banner>\n);"
+          ]
+        }
+      }
+    }
+  },
+  "nonManifestStories": {}
+}

@@ -1,0 +1,368 @@
+{
+  "components": {
+    "overlays-dialog": {
+      "id": "overlays-dialog",
+      "path": "./src/components/Dialog/Dialog.stories.tsx",
+      "name": "Dialog",
+      "description": "A short form or choice over the scrim. Tab stays inside; Escape, Close and the scrim close it; focus returns.",
+      "jsDocTags": {
+        "example": [
+          "```tsx\n<Dialog open={open} title=\"Rename the deck.\" onClose={close}>\n  <Input label=\"Name\" />\n</Dialog>\n```"
+        ]
+      },
+      "reactComponentMeta": {
+        "displayName": "Dialog",
+        "exportName": "Dialog",
+        "filePath": "src/components/Dialog/Dialog.tsx",
+        "props": {
+          "open": {
+            "name": "open",
+            "required": true,
+            "type": {
+              "name": "boolean"
+            },
+            "description": "Shows the dialog.",
+            "defaultValue": null,
+            "parent": {
+              "name": "DialogProps",
+              "fileName": "src/components/Dialog/Dialog.tsx"
+            },
+            "declarations": [
+              {
+                "name": "DialogProps",
+                "fileName": "src/components/Dialog/Dialog.tsx"
+              }
+            ]
+          },
+          "title": {
+            "name": "title",
+            "required": true,
+            "type": {
+              "name": "ReactNode"
+            },
+            "description": "A heading in the `title` style, ending with a full stop.",
+            "defaultValue": null,
+            "parent": {
+              "name": "DialogProps",
+              "fileName": "src/components/Dialog/Dialog.tsx"
+            },
+            "declarations": [
+              {
+                "name": "DialogProps",
+                "fileName": "src/components/Dialog/Dialog.tsx"
+              }
+            ]
+          },
+          "onClose": {
+            "name": "onClose",
+            "required": false,
+            "type": {
+              "name": "() => void"
+            },
+            "description": "Called on Close, Escape or a click on the scrim.",
+            "defaultValue": null,
+            "parent": {
+              "name": "DialogProps",
+              "fileName": "src/components/Dialog/Dialog.tsx"
+            },
+            "declarations": [
+              {
+                "name": "DialogProps",
+                "fileName": "src/components/Dialog/Dialog.tsx"
+              }
+            ]
+          },
+          "closeLabel": {
+            "name": "closeLabel",
+            "required": false,
+            "type": {
+              "name": "string"
+            },
+            "description": "The word on the close button.",
+            "defaultValue": {
+              "value": "\"Close\""
+            },
+            "parent": {
+              "name": "DialogProps",
+              "fileName": "src/components/Dialog/Dialog.tsx"
+            },
+            "declarations": [
+              {
+                "name": "DialogProps",
+                "fileName": "src/components/Dialog/Dialog.tsx"
+              }
+            ]
+          },
+          "busy": {
+            "name": "busy",
+            "required": false,
+            "type": {
+              "name": "boolean"
+            },
+            "description": "Waiting on the server: Escape and the scrim do nothing.",
+            "defaultValue": {
+              "value": "false"
+            },
+            "parent": {
+              "name": "DialogProps",
+              "fileName": "src/components/Dialog/Dialog.tsx"
+            },
+            "declarations": [
+              {
+                "name": "DialogProps",
+                "fileName": "src/components/Dialog/Dialog.tsx"
+              }
+            ]
+          },
+          "cancelDisabled": {
+            "name": "cancelDisabled",
+            "required": false,
+            "type": {
+              "name": "boolean"
+            },
+            "description": "Disables the close button, Escape and the scrim, so the dialog must be finished.",
+            "defaultValue": null,
+            "parent": {
+              "name": "DialogProps",
+              "fileName": "src/components/Dialog/Dialog.tsx"
+            },
+            "declarations": [
+              {
+                "name": "DialogProps",
+                "fileName": "src/components/Dialog/Dialog.tsx"
+              }
+            ]
+          },
+          "fullScreen": {
+            "name": "fullScreen",
+            "required": false,
+            "type": {
+              "name": "boolean"
+            },
+            "description": "Fills the screen at any width. Below 600px every Dialog does so by itself.",
+            "defaultValue": {
+              "value": "false"
+            },
+            "parent": {
+              "name": "DialogProps",
+              "fileName": "src/components/Dialog/Dialog.tsx"
+            },
+            "declarations": [
+              {
+                "name": "DialogProps",
+                "fileName": "src/components/Dialog/Dialog.tsx"
+              }
+            ]
+          },
+          "width": {
+            "name": "width",
+            "required": false,
+            "type": {
+              "name": "string | number | undefined"
+            },
+            "description": "Width: a number of pixels or any CSS length.",
+            "defaultValue": {
+              "value": "the `--dialog-w` token (440px)"
+            },
+            "parent": {
+              "name": "DialogProps",
+              "fileName": "src/components/Dialog/Dialog.tsx"
+            },
+            "declarations": [
+              {
+                "name": "DialogProps",
+                "fileName": "src/components/Dialog/Dialog.tsx"
+              }
+            ]
+          },
+          "className": {
+            "name": "className",
+            "required": false,
+            "type": {
+              "name": "string"
+            },
+            "description": "Extra classes, merged with `cn`.",
+            "defaultValue": null,
+            "parent": {
+              "name": "DialogProps",
+              "fileName": "src/components/Dialog/Dialog.tsx"
+            },
+            "declarations": [
+              {
+                "name": "DialogProps",
+                "fileName": "src/components/Dialog/Dialog.tsx"
+              }
+            ]
+          },
+          "children": {
+            "name": "children",
+            "required": false,
+            "type": {
+              "name": "ReactNode"
+            },
+            "description": "The form or the choice.",
+            "defaultValue": null,
+            "parent": {
+              "name": "DialogProps",
+              "fileName": "src/components/Dialog/Dialog.tsx"
+            },
+            "declarations": [
+              {
+                "name": "DialogProps",
+                "fileName": "src/components/Dialog/Dialog.tsx"
+              }
+            ]
+          }
+        }
+      },
+      "argTypes": {
+        "open": {
+          "name": "open",
+          "description": "Shows the dialog.",
+          "type": {
+            "required": true,
+            "name": "boolean"
+          },
+          "table": {
+            "type": {
+              "summary": "boolean"
+            }
+          }
+        },
+        "title": {
+          "name": "title",
+          "description": "A heading in the `title` style, ending with a full stop.",
+          "type": {
+            "required": true,
+            "name": "other",
+            "value": "ReactNode"
+          },
+          "table": {
+            "type": {
+              "summary": "ReactNode"
+            }
+          }
+        },
+        "onClose": {
+          "name": "onClose",
+          "description": "Called on Close, Escape or a click on the scrim.",
+          "type": {
+            "required": false,
+            "name": "function",
+            "value": "() => void"
+          },
+          "table": {
+            "type": {
+              "summary": "() => void"
+            }
+          }
+        },
+        "closeLabel": {
+          "name": "closeLabel",
+          "description": "The word on the close button.",
+          "type": {
+            "required": false,
+            "name": "string"
+          },
+          "table": {
+            "type": {
+              "summary": "string"
+            },
+            "defaultValue": {
+              "summary": "\"Close\""
+            }
+          }
+        },
+        "busy": {
+          "name": "busy",
+          "description": "Waiting on the server: Escape and the scrim do nothing.",
+          "type": {
+            "required": false,
+            "name": "boolean"
+          },
+          "table": {
+            "type": {
+              "summary": "boolean"
+            },
+            "defaultValue": {
+              "summary": "false"
+            }
+          }
+        },
+        "cancelDisabled": {
+          "name": "cancelDisabled",
+          "description": "Disables the close button, Escape and the scrim, so the dialog must be finished.",
+          "type": {
+            "required": false,
+            "name": "boolean"
+          },
+          "table": {
+            "type": {
+              "summary": "boolean"
+            }
+          }
+        },
+        "fullScreen": {
+          "name": "fullScreen",
+          "description": "Fills the screen at any width. Below 600px every Dialog does so by itself.",
+          "type": {
+            "required": false,
+            "name": "boolean"
+          },
+          "table": {
+            "type": {
+              "summary": "boolean"
+            },
+            "defaultValue": {
+              "summary": "false"
+            }
+          }
+        },
+        "width": {
+          "name": "width",
+          "description": "Width: a number of pixels or any CSS length.",
+          "type": {
+            "required": false,
+            "name": "other",
+            "value": "string | number | undefined"
+          },
+          "table": {
+            "type": {
+              "summary": "string | number | undefined"
+            },
+            "defaultValue": {
+              "summary": "the `--dialog-w` token (440px)"
+            }
+          }
+        },
+        "className": {
+          "name": "className",
+          "description": "Extra classes, merged with `cn`.",
+          "type": {
+            "required": false,
+            "name": "string"
+          },
+          "table": {
+            "type": {
+              "summary": "string"
+            }
+          }
+        },
+        "children": {
+          "name": "children",
+          "description": "The form or the choice.",
+          "type": {
+            "required": false,
+            "name": "other",
+            "value": "ReactNode"
+          },
+          "table": {
+            "type": {
+              "summary": "ReactNode"
+            }
+          }
+        }
+      }
+    }
+  }
+}

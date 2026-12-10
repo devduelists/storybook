@@ -1,0 +1,182 @@
+{
+  "components": {
+    "learning-article": {
+      "id": "learning-article",
+      "name": "Article",
+      "path": "./src/components/Article/Article.stories.tsx",
+      "import": "import { Article, Button, CodeSample } from '@devduelists/ds';",
+      "stories": {
+        "learning-article--lesson": {
+          "id": "learning-article--lesson",
+          "name": "Lesson",
+          "snippet": "const Lesson = () => (\n  <Article\n    eyebrow=\"Lesson · 6 min · by friday_dev\"\n    title=\"A card is already an object.\"\n    lead=\"Every card has a name, a type and numbers. Code groups the same facts the same way.\"\n    footer={<Button variant=\"secondary\">Next: a deck is an array</Button>}\n  >\n    <>\n      <p>\n        An <em>object</em> groups values under names. You have read hundreds of them: each card\n        lists its facts under the same labels, in the same order.\n      </p>\n      <CodeSample\n        code={'const card = {\\n  name: \"Ember Wyrm\",\\n  attack: 1800,\\n};'}\n        language=\"JavaScript\"\n        card={{ name: \"Ember Wyrm\", type: \"Dragon\", stats: \"ATK 1800\" }}\n      >\n        The label on the card becomes the key; the number becomes the value.\n      </CodeSample>\n      <h2>Reading a value back</h2>\n      <p>\n        Write the object, a dot and the key: <code>card.attack</code> gives <code>1800</code>. The{\" \"}\n        <a href=\"#glossary\">glossary</a> lists every term from this lesson.\n      </p>\n    </>\n  </Article>\n);",
+          "template": [
+            "const Lesson = () => (\n  <Article",
+            {
+              "kind": "attr",
+              "arg": "eyebrow",
+              "text": "\n    eyebrow=\"Lesson · 6 min · by friday_dev\"",
+              "space": "\n    "
+            },
+            {
+              "kind": "attr",
+              "arg": "title",
+              "text": "\n    title=\"A card is already an object.\"",
+              "space": "\n    "
+            },
+            {
+              "kind": "attr",
+              "arg": "lead",
+              "text": "\n    lead=\"Every card has a name, a type and numbers. Code groups the same facts the same way.\"",
+              "space": "\n    "
+            },
+            {
+              "kind": "attr",
+              "arg": "footer",
+              "text": "\n    footer={<Button variant=\"secondary\">Next: a deck is an array</Button>}",
+              "space": "\n    "
+            },
+            {
+              "kind": "attrs",
+              "spread": true,
+              "except": [
+                "eyebrow",
+                "title",
+                "lead",
+                "footer",
+                "children"
+              ],
+              "separator": "\n    ",
+              "text": "",
+              "space": "\n    "
+            },
+            "\n  >",
+            {
+              "kind": "text",
+              "arg": "children",
+              "text": "\n    <>\n      <p>\n        An <em>object</em> groups values under names. You have read hundreds of them: each card\n        lists its facts under the same labels, in the same order.\n      </p>\n      <CodeSample\n        code={'const card = {\\n  name: \"Ember Wyrm\",\\n  attack: 1800,\\n};'}\n        language=\"JavaScript\"\n        card={{ name: \"Ember Wyrm\", type: \"Dragon\", stats: \"ATK 1800\" }}\n      >\n        The label on the card becomes the key; the number becomes the value.\n      </CodeSample>\n      <h2>Reading a value back</h2>\n      <p>\n        Write the object, a dot and the key: <code>card.attack</code> gives <code>1800</code>. The{\" \"}\n        <a href=\"#glossary\">glossary</a> lists every term from this lesson.\n      </p>\n    </>",
+              "space": "\n    "
+            },
+            "\n  </Article>\n);"
+          ]
+        },
+        "learning-article--title-and-text": {
+          "id": "learning-article--title-and-text",
+          "name": "Title And Text",
+          "snippet": "const TitleAndText = () => (\n  <Article\n    eyebrow={undefined}\n    title=\"A card is already an object.\"\n    lead={undefined}\n    footer={undefined}\n  >\n    <>\n      <p>\n        An <em>object</em> groups values under names. You have read hundreds of them: each card\n        lists its facts under the same labels, in the same order.\n      </p>\n      <CodeSample\n        code={'const card = {\\n  name: \"Ember Wyrm\",\\n  attack: 1800,\\n};'}\n        language=\"JavaScript\"\n        card={{ name: \"Ember Wyrm\", type: \"Dragon\", stats: \"ATK 1800\" }}\n      >\n        The label on the card becomes the key; the number becomes the value.\n      </CodeSample>\n      <h2>Reading a value back</h2>\n      <p>\n        Write the object, a dot and the key: <code>card.attack</code> gives <code>1800</code>. The{\" \"}\n        <a href=\"#glossary\">glossary</a> lists every term from this lesson.\n      </p>\n    </>\n  </Article>\n);",
+          "template": [
+            "const TitleAndText = () => (\n  <Article",
+            {
+              "kind": "attr",
+              "arg": "eyebrow",
+              "text": "\n    eyebrow={undefined}",
+              "space": "\n    "
+            },
+            {
+              "kind": "attr",
+              "arg": "title",
+              "text": "\n    title=\"A card is already an object.\"",
+              "space": "\n    "
+            },
+            {
+              "kind": "attr",
+              "arg": "lead",
+              "text": "\n    lead={undefined}",
+              "space": "\n    "
+            },
+            {
+              "kind": "attr",
+              "arg": "footer",
+              "text": "\n    footer={undefined}",
+              "space": "\n    "
+            },
+            {
+              "kind": "attrs",
+              "spread": true,
+              "except": [
+                "eyebrow",
+                "title",
+                "lead",
+                "footer",
+                "children"
+              ],
+              "separator": "\n    ",
+              "text": "",
+              "space": "\n    "
+            },
+            "\n  >",
+            {
+              "kind": "text",
+              "arg": "children",
+              "text": "\n    <>\n      <p>\n        An <em>object</em> groups values under names. You have read hundreds of them: each card\n        lists its facts under the same labels, in the same order.\n      </p>\n      <CodeSample\n        code={'const card = {\\n  name: \"Ember Wyrm\",\\n  attack: 1800,\\n};'}\n        language=\"JavaScript\"\n        card={{ name: \"Ember Wyrm\", type: \"Dragon\", stats: \"ATK 1800\" }}\n      >\n        The label on the card becomes the key; the number becomes the value.\n      </CodeSample>\n      <h2>Reading a value back</h2>\n      <p>\n        Write the object, a dot and the key: <code>card.attack</code> gives <code>1800</code>. The{\" \"}\n        <a href=\"#glossary\">glossary</a> lists every term from this lesson.\n      </p>\n    </>",
+              "space": "\n    "
+            },
+            "\n  </Article>\n);"
+          ]
+        },
+        "learning-article--as-section": {
+          "id": "learning-article--as-section",
+          "name": "As Section",
+          "snippet": "const AsSection = () => (\n  <Article\n    eyebrow=\"Lesson · 6 min · by friday_dev\"\n    title=\"A card is already an object.\"\n    lead=\"Every card has a name, a type and numbers. Code groups the same facts the same way.\"\n    footer={<Button variant=\"secondary\">Next: a deck is an array</Button>}\n    headingLevel={2}\n  >\n    <>\n      <p>\n        An <em>object</em> groups values under names. You have read hundreds of them: each card\n        lists its facts under the same labels, in the same order.\n      </p>\n      <CodeSample\n        code={'const card = {\\n  name: \"Ember Wyrm\",\\n  attack: 1800,\\n};'}\n        language=\"JavaScript\"\n        card={{ name: \"Ember Wyrm\", type: \"Dragon\", stats: \"ATK 1800\" }}\n      >\n        The label on the card becomes the key; the number becomes the value.\n      </CodeSample>\n      <h2>Reading a value back</h2>\n      <p>\n        Write the object, a dot and the key: <code>card.attack</code> gives <code>1800</code>. The{\" \"}\n        <a href=\"#glossary\">glossary</a> lists every term from this lesson.\n      </p>\n    </>\n  </Article>\n);",
+          "template": [
+            "const AsSection = () => (\n  <Article",
+            {
+              "kind": "attr",
+              "arg": "eyebrow",
+              "text": "\n    eyebrow=\"Lesson · 6 min · by friday_dev\"",
+              "space": "\n    "
+            },
+            {
+              "kind": "attr",
+              "arg": "title",
+              "text": "\n    title=\"A card is already an object.\"",
+              "space": "\n    "
+            },
+            {
+              "kind": "attr",
+              "arg": "lead",
+              "text": "\n    lead=\"Every card has a name, a type and numbers. Code groups the same facts the same way.\"",
+              "space": "\n    "
+            },
+            {
+              "kind": "attr",
+              "arg": "footer",
+              "text": "\n    footer={<Button variant=\"secondary\">Next: a deck is an array</Button>}",
+              "space": "\n    "
+            },
+            {
+              "kind": "attr",
+              "arg": "headingLevel",
+              "text": "\n    headingLevel={2}",
+              "space": "\n    "
+            },
+            {
+              "kind": "attrs",
+              "spread": true,
+              "except": [
+                "eyebrow",
+                "title",
+                "lead",
+                "footer",
+                "headingLevel",
+                "children"
+              ],
+              "separator": "\n    ",
+              "text": "",
+              "space": "\n    "
+            },
+            "\n  >",
+            {
+              "kind": "text",
+              "arg": "children",
+              "text": "\n    <>\n      <p>\n        An <em>object</em> groups values under names. You have read hundreds of them: each card\n        lists its facts under the same labels, in the same order.\n      </p>\n      <CodeSample\n        code={'const card = {\\n  name: \"Ember Wyrm\",\\n  attack: 1800,\\n};'}\n        language=\"JavaScript\"\n        card={{ name: \"Ember Wyrm\", type: \"Dragon\", stats: \"ATK 1800\" }}\n      >\n        The label on the card becomes the key; the number becomes the value.\n      </CodeSample>\n      <h2>Reading a value back</h2>\n      <p>\n        Write the object, a dot and the key: <code>card.attack</code> gives <code>1800</code>. The{\" \"}\n        <a href=\"#glossary\">glossary</a> lists every term from this lesson.\n      </p>\n    </>",
+              "space": "\n    "
+            },
+            "\n  </Article>\n);"
+          ]
+        }
+      }
+    }
+  },
+  "nonManifestStories": {}
+}

@@ -1,0 +1,381 @@
+{
+  "components": {
+    "feedback-emptystate": {
+      "id": "feedback-emptystate",
+      "path": "./src/components/EmptyState/EmptyState.stories.tsx",
+      "name": "EmptyState",
+      "description": "Nothing to show, said in words, with the way forward.",
+      "jsDocTags": {
+        "example": [
+          "```tsx\n<EmptyState title=\"No rooms yet.\" action={<Button>Open a room</Button>}>\n  Open one and share its code.\n</EmptyState>\n```"
+        ]
+      },
+      "reactComponentMeta": {
+        "displayName": "EmptyState",
+        "exportName": "EmptyState",
+        "filePath": "src/components/EmptyState/EmptyState.tsx",
+        "props": {
+          "title": {
+            "name": "title",
+            "required": true,
+            "type": {
+              "name": "ReactNode"
+            },
+            "description": "A short sentence with a full stop.",
+            "defaultValue": null,
+            "parent": {
+              "name": "EmptyStateProps",
+              "fileName": "src/components/EmptyState/EmptyState.tsx"
+            },
+            "declarations": [
+              {
+                "name": "EmptyStateProps",
+                "fileName": "src/components/EmptyState/EmptyState.tsx"
+              }
+            ]
+          },
+          "children": {
+            "name": "children",
+            "required": false,
+            "type": {
+              "name": "ReactNode"
+            },
+            "description": "Why it is empty and what to do next.",
+            "defaultValue": null,
+            "parent": {
+              "name": "EmptyStateProps",
+              "fileName": "src/components/EmptyState/EmptyState.tsx"
+            },
+            "declarations": [
+              {
+                "name": "EmptyStateProps",
+                "fileName": "src/components/EmptyState/EmptyState.tsx"
+              }
+            ]
+          },
+          "action": {
+            "name": "action",
+            "required": false,
+            "type": {
+              "name": "ReactNode"
+            },
+            "description": "One Button or Link.",
+            "defaultValue": null,
+            "parent": {
+              "name": "EmptyStateProps",
+              "fileName": "src/components/EmptyState/EmptyState.tsx"
+            },
+            "declarations": [
+              {
+                "name": "EmptyStateProps",
+                "fileName": "src/components/EmptyState/EmptyState.tsx"
+              }
+            ]
+          },
+          "media": {
+            "name": "media",
+            "required": false,
+            "type": {
+              "name": "ImageSource | undefined"
+            },
+            "description": "A character picture: the URL of a `-ui.webp` file, or an `<img />` or `<Character />`.",
+            "defaultValue": null,
+            "parent": {
+              "name": "EmptyStateProps",
+              "fileName": "src/components/EmptyState/EmptyState.tsx"
+            },
+            "declarations": [
+              {
+                "name": "EmptyStateProps",
+                "fileName": "src/components/EmptyState/EmptyState.tsx"
+              }
+            ]
+          },
+          "mediaAlt": {
+            "name": "mediaAlt",
+            "required": false,
+            "type": {
+              "name": "string"
+            },
+            "description": "Alt text for a URL `media`. An element brings its own.",
+            "defaultValue": {
+              "value": "\"\""
+            },
+            "parent": {
+              "name": "EmptyStateProps",
+              "fileName": "src/components/EmptyState/EmptyState.tsx"
+            },
+            "declarations": [
+              {
+                "name": "EmptyStateProps",
+                "fileName": "src/components/EmptyState/EmptyState.tsx"
+              }
+            ]
+          },
+          "variant": {
+            "name": "variant",
+            "required": false,
+            "type": {
+              "name": "enum",
+              "raw": "\"compact\" | \"panel\" | \"plain\"",
+              "value": [
+                {
+                  "value": "\"compact\""
+                },
+                {
+                  "value": "\"panel\""
+                },
+                {
+                  "value": "\"plain\""
+                }
+              ]
+            },
+            "description": "`plain`: text and one action. `panel`: the character on a bordered surface beside the text. `compact`: a small character beside the text, straight on the ground.",
+            "defaultValue": {
+              "value": "\"plain\""
+            },
+            "parent": {
+              "name": "EmptyStateProps",
+              "fileName": "src/components/EmptyState/EmptyState.tsx"
+            },
+            "declarations": [
+              {
+                "name": "EmptyStateProps",
+                "fileName": "src/components/EmptyState/EmptyState.tsx"
+              }
+            ]
+          },
+          "theme": {
+            "name": "theme",
+            "required": false,
+            "type": {
+              "name": "enum",
+              "raw": "\"light\" | \"dark\"",
+              "value": [
+                {
+                  "value": "\"light\""
+                },
+                {
+                  "value": "\"dark\""
+                }
+              ]
+            },
+            "description": "Flips the pairing inside: `light` makes the ivory panel.",
+            "defaultValue": null,
+            "parent": {
+              "name": "EmptyStateProps",
+              "fileName": "src/components/EmptyState/EmptyState.tsx"
+            },
+            "declarations": [
+              {
+                "name": "EmptyStateProps",
+                "fileName": "src/components/EmptyState/EmptyState.tsx"
+              }
+            ]
+          },
+          "headingLevel": {
+            "name": "headingLevel",
+            "required": false,
+            "type": {
+              "name": "enum",
+              "raw": "2 | 3 | 4",
+              "value": [
+                {
+                  "value": "2"
+                },
+                {
+                  "value": "3"
+                },
+                {
+                  "value": "4"
+                }
+              ]
+            },
+            "description": "Heading level for `title`.",
+            "defaultValue": {
+              "value": "2"
+            },
+            "parent": {
+              "name": "EmptyStateProps",
+              "fileName": "src/components/EmptyState/EmptyState.tsx"
+            },
+            "declarations": [
+              {
+                "name": "EmptyStateProps",
+                "fileName": "src/components/EmptyState/EmptyState.tsx"
+              }
+            ]
+          },
+          "className": {
+            "name": "className",
+            "required": false,
+            "type": {
+              "name": "string"
+            },
+            "description": "Extra classes, merged with `cn`.",
+            "defaultValue": null,
+            "parent": {
+              "name": "EmptyStateProps",
+              "fileName": "src/components/EmptyState/EmptyState.tsx"
+            },
+            "declarations": [
+              {
+                "name": "EmptyStateProps",
+                "fileName": "src/components/EmptyState/EmptyState.tsx"
+              }
+            ]
+          }
+        }
+      },
+      "argTypes": {
+        "title": {
+          "name": "title",
+          "description": "A short sentence with a full stop.",
+          "type": {
+            "required": true,
+            "name": "other",
+            "value": "ReactNode"
+          },
+          "table": {
+            "type": {
+              "summary": "ReactNode"
+            }
+          }
+        },
+        "children": {
+          "name": "children",
+          "description": "Why it is empty and what to do next.",
+          "type": {
+            "required": false,
+            "name": "other",
+            "value": "ReactNode"
+          },
+          "table": {
+            "type": {
+              "summary": "ReactNode"
+            }
+          }
+        },
+        "action": {
+          "name": "action",
+          "description": "One Button or Link.",
+          "type": {
+            "required": false,
+            "name": "other",
+            "value": "ReactNode"
+          },
+          "table": {
+            "type": {
+              "summary": "ReactNode"
+            }
+          }
+        },
+        "media": {
+          "name": "media",
+          "description": "A character picture: the URL of a `-ui.webp` file, or an `<img />` or `<Character />`.",
+          "type": {
+            "required": false,
+            "name": "other",
+            "value": "ImageSource | undefined"
+          },
+          "table": {
+            "type": {
+              "summary": "ImageSource | undefined"
+            }
+          }
+        },
+        "mediaAlt": {
+          "name": "mediaAlt",
+          "description": "Alt text for a URL `media`. An element brings its own.",
+          "type": {
+            "required": false,
+            "name": "string"
+          },
+          "table": {
+            "type": {
+              "summary": "string"
+            },
+            "defaultValue": {
+              "summary": "\"\""
+            }
+          }
+        },
+        "variant": {
+          "name": "variant",
+          "description": "`plain`: text and one action. `panel`: the character on a bordered surface beside the text. `compact`: a small character beside the text, straight on the ground.",
+          "type": {
+            "required": false,
+            "raw": "\"compact\" | \"panel\" | \"plain\"",
+            "name": "enum",
+            "value": [
+              "compact",
+              "panel",
+              "plain"
+            ]
+          },
+          "table": {
+            "type": {
+              "summary": "\"compact\" | \"panel\" | \"plain\""
+            },
+            "defaultValue": {
+              "summary": "\"plain\""
+            }
+          }
+        },
+        "theme": {
+          "name": "theme",
+          "description": "Flips the pairing inside: `light` makes the ivory panel.",
+          "type": {
+            "required": false,
+            "raw": "\"light\" | \"dark\"",
+            "name": "enum",
+            "value": [
+              "light",
+              "dark"
+            ]
+          },
+          "table": {
+            "type": {
+              "summary": "\"light\" | \"dark\""
+            }
+          }
+        },
+        "headingLevel": {
+          "name": "headingLevel",
+          "description": "Heading level for `title`.",
+          "type": {
+            "required": false,
+            "raw": "2 | 3 | 4",
+            "name": "enum",
+            "value": [
+              2,
+              3,
+              4
+            ]
+          },
+          "table": {
+            "type": {
+              "summary": "2 | 3 | 4"
+            },
+            "defaultValue": {
+              "summary": "2"
+            }
+          }
+        },
+        "className": {
+          "name": "className",
+          "description": "Extra classes, merged with `cn`.",
+          "type": {
+            "required": false,
+            "name": "string"
+          },
+          "table": {
+            "type": {
+              "summary": "string"
+            }
+          }
+        }
+      }
+    }
+  }
+}

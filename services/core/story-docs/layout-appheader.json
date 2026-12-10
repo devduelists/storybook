@@ -1,0 +1,570 @@
+{
+  "components": {
+    "layout-appheader": {
+      "id": "layout-appheader",
+      "name": "AppHeader",
+      "path": "./src/components/AppHeader/AppHeader.stories.tsx",
+      "import": "import { AppHeader } from '@devduelists/ds';\nimport { wordmarkInverse as LOGO, loopAvatar as PICTURE } from '@/foundations/storyAssets';",
+      "stories": {
+        "layout-appheader--lobby": {
+          "id": "layout-appheader--lobby",
+          "name": "Lobby",
+          "snippet": "const Lobby = () => (\n  <AppHeader\n    logo={LOGO}\n    homeHref=\"#lobby\"\n    avatar={PICTURE}\n    nickname=\"friday_dev\"\n    server=\"localhost:7911\"\n    links={[{ label: \"Decks\", href: \"#decks\" }]}\n    disconnectHref=\"#connect\"\n  />\n);",
+          "template": [
+            "const Lobby = () => (\n  <AppHeader",
+            {
+              "kind": "attr",
+              "arg": "logo",
+              "text": "\n    logo={LOGO}",
+              "space": "\n    "
+            },
+            {
+              "kind": "attr",
+              "arg": "homeHref",
+              "text": "\n    homeHref=\"#lobby\"",
+              "space": "\n    "
+            },
+            {
+              "kind": "attr",
+              "arg": "avatar",
+              "text": "\n    avatar={PICTURE}",
+              "space": "\n    "
+            },
+            {
+              "kind": "attr",
+              "arg": "nickname",
+              "text": "\n    nickname=\"friday_dev\"",
+              "space": "\n    "
+            },
+            {
+              "kind": "attr",
+              "arg": "server",
+              "text": "\n    server=\"localhost:7911\"",
+              "space": "\n    "
+            },
+            {
+              "kind": "attr",
+              "arg": "links",
+              "text": "\n    links={[{ label: \"Decks\", href: \"#decks\" }]}",
+              "space": "\n    "
+            },
+            {
+              "kind": "attr",
+              "arg": "disconnectHref",
+              "text": "\n    disconnectHref=\"#connect\"",
+              "space": "\n    "
+            },
+            {
+              "kind": "attrs",
+              "spread": true,
+              "except": [
+                "logo",
+                "homeHref",
+                "avatar",
+                "nickname",
+                "server",
+                "links",
+                "disconnectHref"
+              ],
+              "separator": "\n    ",
+              "text": "",
+              "space": "\n    "
+            },
+            "\n  />\n);"
+          ]
+        },
+        "layout-appheader--deck-builder": {
+          "id": "layout-appheader--deck-builder",
+          "name": "Deck Builder",
+          "snippet": "const DeckBuilder = () => (\n  <AppHeader\n    logo={LOGO}\n    homeHref=\"#lobby\"\n    avatar={PICTURE}\n    nickname=\"friday_dev\"\n    server=\"localhost:7911\"\n    links={[{ label: \"Lobby\", href: \"#lobby\" }]}\n    disconnectHref=\"#connect\"\n  />\n);",
+          "template": [
+            "const DeckBuilder = () => (\n  <AppHeader",
+            {
+              "kind": "attr",
+              "arg": "logo",
+              "text": "\n    logo={LOGO}",
+              "space": "\n    "
+            },
+            {
+              "kind": "attr",
+              "arg": "homeHref",
+              "text": "\n    homeHref=\"#lobby\"",
+              "space": "\n    "
+            },
+            {
+              "kind": "attr",
+              "arg": "avatar",
+              "text": "\n    avatar={PICTURE}",
+              "space": "\n    "
+            },
+            {
+              "kind": "attr",
+              "arg": "nickname",
+              "text": "\n    nickname=\"friday_dev\"",
+              "space": "\n    "
+            },
+            {
+              "kind": "attr",
+              "arg": "server",
+              "text": "\n    server=\"localhost:7911\"",
+              "space": "\n    "
+            },
+            {
+              "kind": "attr",
+              "arg": "links",
+              "text": "\n    links={[{ label: \"Lobby\", href: \"#lobby\" }]}",
+              "space": "\n    "
+            },
+            {
+              "kind": "attr",
+              "arg": "disconnectHref",
+              "text": "\n    disconnectHref=\"#connect\"",
+              "space": "\n    "
+            },
+            {
+              "kind": "attrs",
+              "spread": true,
+              "except": [
+                "logo",
+                "homeHref",
+                "avatar",
+                "nickname",
+                "server",
+                "links",
+                "disconnectHref"
+              ],
+              "separator": "\n    ",
+              "text": "",
+              "space": "\n    "
+            },
+            "\n  />\n);"
+          ]
+        },
+        "layout-appheader--room": {
+          "id": "layout-appheader--room",
+          "name": "Room",
+          "snippet": "const Room = () => (\n  <AppHeader\n    logo={LOGO}\n    homeHref=\"#lobby\"\n    avatar={PICTURE}\n    nickname=\"friday_dev\"\n    server=\"localhost:7911\"\n    links={[]}\n    disconnectHref=\"#connect\"\n  />\n);",
+          "template": [
+            "const Room = () => (\n  <AppHeader",
+            {
+              "kind": "attr",
+              "arg": "logo",
+              "text": "\n    logo={LOGO}",
+              "space": "\n    "
+            },
+            {
+              "kind": "attr",
+              "arg": "homeHref",
+              "text": "\n    homeHref=\"#lobby\"",
+              "space": "\n    "
+            },
+            {
+              "kind": "attr",
+              "arg": "avatar",
+              "text": "\n    avatar={PICTURE}",
+              "space": "\n    "
+            },
+            {
+              "kind": "attr",
+              "arg": "nickname",
+              "text": "\n    nickname=\"friday_dev\"",
+              "space": "\n    "
+            },
+            {
+              "kind": "attr",
+              "arg": "server",
+              "text": "\n    server=\"localhost:7911\"",
+              "space": "\n    "
+            },
+            {
+              "kind": "attr",
+              "arg": "links",
+              "text": "\n    links={[]}",
+              "space": "\n    "
+            },
+            {
+              "kind": "attr",
+              "arg": "disconnectHref",
+              "text": "\n    disconnectHref=\"#connect\"",
+              "space": "\n    "
+            },
+            {
+              "kind": "attrs",
+              "spread": true,
+              "except": [
+                "logo",
+                "homeHref",
+                "avatar",
+                "nickname",
+                "server",
+                "links",
+                "disconnectHref"
+              ],
+              "separator": "\n    ",
+              "text": "",
+              "space": "\n    "
+            },
+            "\n  />\n);"
+          ]
+        },
+        "layout-appheader--without-disconnect": {
+          "id": "layout-appheader--without-disconnect",
+          "name": "Without Disconnect",
+          "snippet": "const WithoutDisconnect = () => (\n  <AppHeader\n    logo={LOGO}\n    homeHref=\"#lobby\"\n    avatar={PICTURE}\n    nickname=\"friday_dev\"\n    server=\"localhost:7911\"\n    links={[{ label: \"Decks\", href: \"#decks\" }]}\n    disconnectHref=\"#connect\"\n    hideDisconnect\n  />\n);",
+          "template": [
+            "const WithoutDisconnect = () => (\n  <AppHeader",
+            {
+              "kind": "attr",
+              "arg": "logo",
+              "text": "\n    logo={LOGO}",
+              "space": "\n    "
+            },
+            {
+              "kind": "attr",
+              "arg": "homeHref",
+              "text": "\n    homeHref=\"#lobby\"",
+              "space": "\n    "
+            },
+            {
+              "kind": "attr",
+              "arg": "avatar",
+              "text": "\n    avatar={PICTURE}",
+              "space": "\n    "
+            },
+            {
+              "kind": "attr",
+              "arg": "nickname",
+              "text": "\n    nickname=\"friday_dev\"",
+              "space": "\n    "
+            },
+            {
+              "kind": "attr",
+              "arg": "server",
+              "text": "\n    server=\"localhost:7911\"",
+              "space": "\n    "
+            },
+            {
+              "kind": "attr",
+              "arg": "links",
+              "text": "\n    links={[{ label: \"Decks\", href: \"#decks\" }]}",
+              "space": "\n    "
+            },
+            {
+              "kind": "attr",
+              "arg": "disconnectHref",
+              "text": "\n    disconnectHref=\"#connect\"",
+              "space": "\n    "
+            },
+            {
+              "kind": "attr",
+              "arg": "hideDisconnect",
+              "text": "\n    hideDisconnect",
+              "space": "\n    "
+            },
+            {
+              "kind": "attrs",
+              "spread": true,
+              "except": [
+                "logo",
+                "homeHref",
+                "avatar",
+                "nickname",
+                "server",
+                "links",
+                "disconnectHref",
+                "hideDisconnect"
+              ],
+              "separator": "\n    ",
+              "text": "",
+              "space": "\n    "
+            },
+            "\n  />\n);"
+          ]
+        },
+        "layout-appheader--stacked": {
+          "id": "layout-appheader--stacked",
+          "name": "Stacked",
+          "snippet": "const Stacked = () => (\n  <AppHeader\n    logo={LOGO}\n    homeHref=\"#lobby\"\n    avatar={PICTURE}\n    nickname=\"friday_dev\"\n    server=\"localhost:7911\"\n    links={[{ label: \"Decks\", href: \"#decks\" }]}\n    disconnectHref=\"#connect\"\n    layout=\"stacked\"\n  />\n);",
+          "template": [
+            "const Stacked = () => (\n  <AppHeader",
+            {
+              "kind": "attr",
+              "arg": "logo",
+              "text": "\n    logo={LOGO}",
+              "space": "\n    "
+            },
+            {
+              "kind": "attr",
+              "arg": "homeHref",
+              "text": "\n    homeHref=\"#lobby\"",
+              "space": "\n    "
+            },
+            {
+              "kind": "attr",
+              "arg": "avatar",
+              "text": "\n    avatar={PICTURE}",
+              "space": "\n    "
+            },
+            {
+              "kind": "attr",
+              "arg": "nickname",
+              "text": "\n    nickname=\"friday_dev\"",
+              "space": "\n    "
+            },
+            {
+              "kind": "attr",
+              "arg": "server",
+              "text": "\n    server=\"localhost:7911\"",
+              "space": "\n    "
+            },
+            {
+              "kind": "attr",
+              "arg": "links",
+              "text": "\n    links={[{ label: \"Decks\", href: \"#decks\" }]}",
+              "space": "\n    "
+            },
+            {
+              "kind": "attr",
+              "arg": "disconnectHref",
+              "text": "\n    disconnectHref=\"#connect\"",
+              "space": "\n    "
+            },
+            {
+              "kind": "attr",
+              "arg": "layout",
+              "text": "\n    layout=\"stacked\"",
+              "space": "\n    "
+            },
+            {
+              "kind": "attrs",
+              "spread": true,
+              "except": [
+                "logo",
+                "homeHref",
+                "avatar",
+                "nickname",
+                "server",
+                "links",
+                "disconnectHref",
+                "layout"
+              ],
+              "separator": "\n    ",
+              "text": "",
+              "space": "\n    "
+            },
+            "\n  />\n);"
+          ]
+        },
+        "layout-appheader--phone": {
+          "id": "layout-appheader--phone",
+          "name": "Phone",
+          "snippet": "const Phone = () => (\n  <AppHeader\n    logo={LOGO}\n    homeHref=\"#lobby\"\n    avatar={PICTURE}\n    nickname=\"friday_dev\"\n    server=\"localhost:7911\"\n    links={[{ label: \"Decks\", href: \"#decks\" }]}\n    disconnectHref=\"#connect\"\n    layout=\"phone\"\n  />\n);",
+          "template": [
+            "const Phone = () => (\n  <AppHeader",
+            {
+              "kind": "attr",
+              "arg": "logo",
+              "text": "\n    logo={LOGO}",
+              "space": "\n    "
+            },
+            {
+              "kind": "attr",
+              "arg": "homeHref",
+              "text": "\n    homeHref=\"#lobby\"",
+              "space": "\n    "
+            },
+            {
+              "kind": "attr",
+              "arg": "avatar",
+              "text": "\n    avatar={PICTURE}",
+              "space": "\n    "
+            },
+            {
+              "kind": "attr",
+              "arg": "nickname",
+              "text": "\n    nickname=\"friday_dev\"",
+              "space": "\n    "
+            },
+            {
+              "kind": "attr",
+              "arg": "server",
+              "text": "\n    server=\"localhost:7911\"",
+              "space": "\n    "
+            },
+            {
+              "kind": "attr",
+              "arg": "links",
+              "text": "\n    links={[{ label: \"Decks\", href: \"#decks\" }]}",
+              "space": "\n    "
+            },
+            {
+              "kind": "attr",
+              "arg": "disconnectHref",
+              "text": "\n    disconnectHref=\"#connect\"",
+              "space": "\n    "
+            },
+            {
+              "kind": "attr",
+              "arg": "layout",
+              "text": "\n    layout=\"phone\"",
+              "space": "\n    "
+            },
+            {
+              "kind": "attrs",
+              "spread": true,
+              "except": [
+                "logo",
+                "homeHref",
+                "avatar",
+                "nickname",
+                "server",
+                "links",
+                "disconnectHref",
+                "layout"
+              ],
+              "separator": "\n    ",
+              "text": "",
+              "space": "\n    "
+            },
+            "\n  />\n);"
+          ]
+        },
+        "layout-appheader--long-names": {
+          "id": "layout-appheader--long-names",
+          "name": "Long Names",
+          "snippet": "const LongNames = () => (\n  <AppHeader\n    logo={LOGO}\n    homeHref=\"#lobby\"\n    avatar={PICTURE}\n    nickname=\"the_longest_nickname_in_the_room\"\n    server=\"duel-night.community-server.example.org:7911\"\n    links={[{ label: \"Decks\", href: \"#decks\" }]}\n    disconnectHref=\"#connect\"\n  />\n);",
+          "template": [
+            "const LongNames = () => (\n  <AppHeader",
+            {
+              "kind": "attr",
+              "arg": "logo",
+              "text": "\n    logo={LOGO}",
+              "space": "\n    "
+            },
+            {
+              "kind": "attr",
+              "arg": "homeHref",
+              "text": "\n    homeHref=\"#lobby\"",
+              "space": "\n    "
+            },
+            {
+              "kind": "attr",
+              "arg": "avatar",
+              "text": "\n    avatar={PICTURE}",
+              "space": "\n    "
+            },
+            {
+              "kind": "attr",
+              "arg": "nickname",
+              "text": "\n    nickname=\"the_longest_nickname_in_the_room\"",
+              "space": "\n    "
+            },
+            {
+              "kind": "attr",
+              "arg": "server",
+              "text": "\n    server=\"duel-night.community-server.example.org:7911\"",
+              "space": "\n    "
+            },
+            {
+              "kind": "attr",
+              "arg": "links",
+              "text": "\n    links={[{ label: \"Decks\", href: \"#decks\" }]}",
+              "space": "\n    "
+            },
+            {
+              "kind": "attr",
+              "arg": "disconnectHref",
+              "text": "\n    disconnectHref=\"#connect\"",
+              "space": "\n    "
+            },
+            {
+              "kind": "attrs",
+              "spread": true,
+              "except": [
+                "logo",
+                "homeHref",
+                "avatar",
+                "nickname",
+                "server",
+                "links",
+                "disconnectHref"
+              ],
+              "separator": "\n    ",
+              "text": "",
+              "space": "\n    "
+            },
+            "\n  />\n);"
+          ]
+        },
+        "layout-appheader--without-avatar": {
+          "id": "layout-appheader--without-avatar",
+          "name": "Without Avatar",
+          "snippet": "const WithoutAvatar = () => (\n  <AppHeader\n    logo={LOGO}\n    homeHref=\"#lobby\"\n    avatar={undefined}\n    nickname=\"friday_dev\"\n    server=\"localhost:7911\"\n    links={[{ label: \"Decks\", href: \"#decks\" }]}\n    disconnectHref=\"#connect\"\n  />\n);",
+          "template": [
+            "const WithoutAvatar = () => (\n  <AppHeader",
+            {
+              "kind": "attr",
+              "arg": "logo",
+              "text": "\n    logo={LOGO}",
+              "space": "\n    "
+            },
+            {
+              "kind": "attr",
+              "arg": "homeHref",
+              "text": "\n    homeHref=\"#lobby\"",
+              "space": "\n    "
+            },
+            {
+              "kind": "attr",
+              "arg": "avatar",
+              "text": "\n    avatar={undefined}",
+              "space": "\n    "
+            },
+            {
+              "kind": "attr",
+              "arg": "nickname",
+              "text": "\n    nickname=\"friday_dev\"",
+              "space": "\n    "
+            },
+            {
+              "kind": "attr",
+              "arg": "server",
+              "text": "\n    server=\"localhost:7911\"",
+              "space": "\n    "
+            },
+            {
+              "kind": "attr",
+              "arg": "links",
+              "text": "\n    links={[{ label: \"Decks\", href: \"#decks\" }]}",
+              "space": "\n    "
+            },
+            {
+              "kind": "attr",
+              "arg": "disconnectHref",
+              "text": "\n    disconnectHref=\"#connect\"",
+              "space": "\n    "
+            },
+            {
+              "kind": "attrs",
+              "spread": true,
+              "except": [
+                "logo",
+                "homeHref",
+                "avatar",
+                "nickname",
+                "server",
+                "links",
+                "disconnectHref"
+              ],
+              "separator": "\n    ",
+              "text": "",
+              "space": "\n    "
+            },
+            "\n  />\n);"
+          ]
+        }
+      }
+    }
+  },
+  "nonManifestStories": {}
+}

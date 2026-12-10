@@ -1,0 +1,382 @@
+{
+  "components": {
+    "lists-listrow": {
+      "id": "lists-listrow",
+      "name": "ListRow",
+      "path": "./src/components/ListRow/ListRow.stories.tsx",
+      "import": "import { Button, ListRow, Seats } from '@devduelists/ds';",
+      "stories": {
+        "lists-listrow--default": {
+          "id": "lists-listrow--default",
+          "name": "Default",
+          "snippet": "const Default = () => (\n  <ListRow\n    title=\"Friday night locals\"\n    meta=\"Hosted by friday_dev\"\n    action={<Button variant=\"secondary\">Join</Button>}\n  />\n);",
+          "template": [
+            "const Default = () => (\n  <ListRow",
+            {
+              "kind": "attr",
+              "arg": "title",
+              "text": "\n    title=\"Friday night locals\"",
+              "space": "\n    "
+            },
+            {
+              "kind": "attr",
+              "arg": "meta",
+              "text": "\n    meta=\"Hosted by friday_dev\"",
+              "space": "\n    "
+            },
+            {
+              "kind": "attr",
+              "arg": "action",
+              "text": "\n    action={<Button variant=\"secondary\">Join</Button>}",
+              "space": "\n    "
+            },
+            {
+              "kind": "attrs",
+              "spread": true,
+              "except": [
+                "title",
+                "meta",
+                "action"
+              ],
+              "separator": "\n    ",
+              "text": "",
+              "space": "\n    "
+            },
+            "\n  />\n);"
+          ]
+        },
+        "lists-listrow--with-seats-in-meta": {
+          "id": "lists-listrow--with-seats-in-meta",
+          "name": "With Seats In Meta",
+          "snippet": "const WithSeatsInMeta = () => (\n  <ListRow\n    title=\"Friday night locals\"\n    meta={<>\n      friday_dev <Seats taken={1} />\n    </>}\n    action={<Button variant=\"secondary\">Join</Button>}\n  />\n);",
+          "template": [
+            "const WithSeatsInMeta = () => (\n  <ListRow",
+            {
+              "kind": "attr",
+              "arg": "title",
+              "text": "\n    title=\"Friday night locals\"",
+              "space": "\n    "
+            },
+            {
+              "kind": "attr",
+              "arg": "meta",
+              "text": "\n    meta={<>\n      friday_dev <Seats taken={1} />\n    </>}",
+              "space": "\n    "
+            },
+            {
+              "kind": "attr",
+              "arg": "action",
+              "text": "\n    action={<Button variant=\"secondary\">Join</Button>}",
+              "space": "\n    "
+            },
+            {
+              "kind": "attrs",
+              "spread": true,
+              "except": [
+                "title",
+                "meta",
+                "action"
+              ],
+              "separator": "\n    ",
+              "text": "",
+              "space": "\n    "
+            },
+            "\n  />\n);"
+          ]
+        },
+        "lists-listrow--with-lead": {
+          "id": "lists-listrow--with-lead",
+          "name": "With Lead",
+          "snippet": "const WithLead = () => (\n  <ListRow\n    title=\"Friday night locals\"\n    meta=\"Hosted by friday_dev\"\n    action={<Button variant=\"secondary\">Join</Button>}\n    lead={<Seats size=\"lg\" taken={1} hideCount />}\n    fixedAction\n  />\n);",
+          "template": [
+            "const WithLead = () => (\n  <ListRow",
+            {
+              "kind": "attr",
+              "arg": "title",
+              "text": "\n    title=\"Friday night locals\"",
+              "space": "\n    "
+            },
+            {
+              "kind": "attr",
+              "arg": "meta",
+              "text": "\n    meta=\"Hosted by friday_dev\"",
+              "space": "\n    "
+            },
+            {
+              "kind": "attr",
+              "arg": "action",
+              "text": "\n    action={<Button variant=\"secondary\">Join</Button>}",
+              "space": "\n    "
+            },
+            {
+              "kind": "attr",
+              "arg": "lead",
+              "text": "\n    lead={<Seats size=\"lg\" taken={1} hideCount />}",
+              "space": "\n    "
+            },
+            {
+              "kind": "attr",
+              "arg": "fixedAction",
+              "text": "\n    fixedAction",
+              "space": "\n    "
+            },
+            {
+              "kind": "attrs",
+              "spread": true,
+              "except": [
+                "title",
+                "meta",
+                "action",
+                "lead",
+                "fixedAction"
+              ],
+              "separator": "\n    ",
+              "text": "",
+              "space": "\n    "
+            },
+            "\n  />\n);"
+          ]
+        },
+        "lists-listrow--fixed-action": {
+          "id": "lists-listrow--fixed-action",
+          "name": "Fixed Action",
+          "snippet": "const FixedAction = () => (\n  <ListRow\n    title=\"Friday night locals\"\n    meta=\"Hosted by friday_dev\"\n    action={<Button variant=\"secondary\" size=\"sm\">\n      Join\n    </Button>}\n    fixedAction\n  />\n);",
+          "template": [
+            "const FixedAction = () => (\n  <ListRow",
+            {
+              "kind": "attr",
+              "arg": "title",
+              "text": "\n    title=\"Friday night locals\"",
+              "space": "\n    "
+            },
+            {
+              "kind": "attr",
+              "arg": "meta",
+              "text": "\n    meta=\"Hosted by friday_dev\"",
+              "space": "\n    "
+            },
+            {
+              "kind": "attr",
+              "arg": "action",
+              "text": "\n    action={<Button variant=\"secondary\" size=\"sm\">\n      Join\n    </Button>}",
+              "space": "\n    "
+            },
+            {
+              "kind": "attr",
+              "arg": "fixedAction",
+              "text": "\n    fixedAction",
+              "space": "\n    "
+            },
+            {
+              "kind": "attrs",
+              "spread": true,
+              "except": [
+                "title",
+                "meta",
+                "action",
+                "fixedAction"
+              ],
+              "separator": "\n    ",
+              "text": "",
+              "space": "\n    "
+            },
+            "\n  />\n);"
+          ]
+        },
+        "lists-listrow--joining": {
+          "id": "lists-listrow--joining",
+          "name": "Joining",
+          "snippet": "const Joining = () => (\n  <ListRow\n    title=\"Friday night locals\"\n    meta=\"Hosted by friday_dev\"\n    action={<Button variant=\"secondary\" size=\"sm\" loading loadingLabel=\"Joining…\">\n      Join\n    </Button>}\n    fixedAction\n  />\n);",
+          "template": [
+            "const Joining = () => (\n  <ListRow",
+            {
+              "kind": "attr",
+              "arg": "title",
+              "text": "\n    title=\"Friday night locals\"",
+              "space": "\n    "
+            },
+            {
+              "kind": "attr",
+              "arg": "meta",
+              "text": "\n    meta=\"Hosted by friday_dev\"",
+              "space": "\n    "
+            },
+            {
+              "kind": "attr",
+              "arg": "action",
+              "text": "\n    action={<Button variant=\"secondary\" size=\"sm\" loading loadingLabel=\"Joining…\">\n      Join\n    </Button>}",
+              "space": "\n    "
+            },
+            {
+              "kind": "attr",
+              "arg": "fixedAction",
+              "text": "\n    fixedAction",
+              "space": "\n    "
+            },
+            {
+              "kind": "attrs",
+              "spread": true,
+              "except": [
+                "title",
+                "meta",
+                "action",
+                "fixedAction"
+              ],
+              "separator": "\n    ",
+              "text": "",
+              "space": "\n    "
+            },
+            "\n  />\n);"
+          ]
+        },
+        "lists-listrow--muted": {
+          "id": "lists-listrow--muted",
+          "name": "Muted",
+          "snippet": "const Muted = () => (\n  <ListRow title=\"Friday night locals\" meta=\"Full\" action={undefined} muted />\n);",
+          "template": [
+            "const Muted = () => (\n  <ListRow",
+            {
+              "kind": "attr",
+              "arg": "title",
+              "text": " title=\"Friday night locals\"",
+              "space": " "
+            },
+            {
+              "kind": "attr",
+              "arg": "meta",
+              "text": " meta=\"Full\"",
+              "space": " "
+            },
+            {
+              "kind": "attr",
+              "arg": "action",
+              "text": " action={undefined}",
+              "space": " "
+            },
+            {
+              "kind": "attr",
+              "arg": "muted",
+              "text": " muted",
+              "space": " "
+            },
+            {
+              "kind": "attrs",
+              "spread": true,
+              "except": [
+                "title",
+                "meta",
+                "action",
+                "muted"
+              ],
+              "separator": " ",
+              "text": "",
+              "space": " "
+            },
+            " />\n);"
+          ]
+        },
+        "lists-listrow--with-note": {
+          "id": "lists-listrow--with-note",
+          "name": "With Note",
+          "snippet": "const WithNote = () => (\n  <ListRow\n    title=\"Friday night locals\"\n    meta=\"Hosted by friday_dev\"\n    action={undefined}\n    note=\"That room filled up. Try another room.\"\n    muted\n  />\n);",
+          "template": [
+            "const WithNote = () => (\n  <ListRow",
+            {
+              "kind": "attr",
+              "arg": "title",
+              "text": "\n    title=\"Friday night locals\"",
+              "space": "\n    "
+            },
+            {
+              "kind": "attr",
+              "arg": "meta",
+              "text": "\n    meta=\"Hosted by friday_dev\"",
+              "space": "\n    "
+            },
+            {
+              "kind": "attr",
+              "arg": "action",
+              "text": "\n    action={undefined}",
+              "space": "\n    "
+            },
+            {
+              "kind": "attr",
+              "arg": "note",
+              "text": "\n    note=\"That room filled up. Try another room.\"",
+              "space": "\n    "
+            },
+            {
+              "kind": "attr",
+              "arg": "muted",
+              "text": "\n    muted",
+              "space": "\n    "
+            },
+            {
+              "kind": "attrs",
+              "spread": true,
+              "except": [
+                "title",
+                "meta",
+                "action",
+                "note",
+                "muted"
+              ],
+              "separator": "\n    ",
+              "text": "",
+              "space": "\n    "
+            },
+            "\n  />\n);"
+          ]
+        },
+        "lists-listrow--long-title": {
+          "id": "lists-listrow--long-title",
+          "name": "Long Title",
+          "snippet": "const LongTitle = () => (\n  <ListRow\n    title=\"Branded Despia mirror matches, best of three, side deck allowed, judges on call\"\n    meta=\"Hosted by friday_dev\"\n    action={<Button variant=\"secondary\">Join</Button>}\n  />\n);",
+          "template": [
+            "const LongTitle = () => (\n  <ListRow",
+            {
+              "kind": "attr",
+              "arg": "title",
+              "text": "\n    title=\"Branded Despia mirror matches, best of three, side deck allowed, judges on call\"",
+              "space": "\n    "
+            },
+            {
+              "kind": "attr",
+              "arg": "meta",
+              "text": "\n    meta=\"Hosted by friday_dev\"",
+              "space": "\n    "
+            },
+            {
+              "kind": "attr",
+              "arg": "action",
+              "text": "\n    action={<Button variant=\"secondary\">Join</Button>}",
+              "space": "\n    "
+            },
+            {
+              "kind": "attrs",
+              "spread": true,
+              "except": [
+                "title",
+                "meta",
+                "action"
+              ],
+              "separator": "\n    ",
+              "text": "",
+              "space": "\n    "
+            },
+            "\n  />\n);"
+          ]
+        },
+        "lists-listrow--a-list": {
+          "id": "lists-listrow--a-list",
+          "name": "A List",
+          "snippet": "const AList = () => (\n  <>\n    <ListRow\n      title=\"Friday night locals\"\n      meta=\"friday_dev\"\n      lead={<Seats size=\"lg\" taken={1} hideCount />}\n      fixedAction\n      action={\n        <Button variant=\"secondary\" size=\"sm\">\n          Join\n        </Button>\n      }\n    />\n    <ListRow\n      title=\"Snake-Eye testing\"\n      meta=\"loop · In a duel\"\n      lead={<Seats size=\"lg\" taken={2} hideCount />}\n      muted\n    />\n    <ListRow\n      title=\"Tenpai ladder\"\n      meta=\"patch\"\n      lead={<Seats size=\"lg\" taken={0} hideCount />}\n      fixedAction\n      action={\n        <Button variant=\"secondary\" size=\"sm\">\n          Join\n        </Button>\n      }\n    />\n  </>\n);",
+          "template": [
+            "const AList = () => (\n  <>\n    <ListRow\n      title=\"Friday night locals\"\n      meta=\"friday_dev\"\n      lead={<Seats size=\"lg\" taken={1} hideCount />}\n      fixedAction\n      action={\n        <Button variant=\"secondary\" size=\"sm\">\n          Join\n        </Button>\n      }\n    />\n    <ListRow\n      title=\"Snake-Eye testing\"\n      meta=\"loop · In a duel\"\n      lead={<Seats size=\"lg\" taken={2} hideCount />}\n      muted\n    />\n    <ListRow\n      title=\"Tenpai ladder\"\n      meta=\"patch\"\n      lead={<Seats size=\"lg\" taken={0} hideCount />}\n      fixedAction\n      action={\n        <Button variant=\"secondary\" size=\"sm\">\n          Join\n        </Button>\n      }\n    />\n  </>\n);"
+          ]
+        }
+      }
+    }
+  },
+  "nonManifestStories": {}
+}

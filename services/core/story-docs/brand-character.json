@@ -1,0 +1,270 @@
+{
+  "components": {
+    "brand-character": {
+      "id": "brand-character",
+      "name": "Character",
+      "path": "./src/components/Character/Character.stories.tsx",
+      "import": "import { Avatar, Character, EmptyState } from '@devduelists/ds';",
+      "stories": {
+        "brand-character--loop-invite-outline": {
+          "id": "brand-character--loop-invite-outline",
+          "name": "Loop Invite Outline",
+          "snippet": "const LoopInviteOutline = () => (\n  <Character name=\"loop\" pose=\"invite\" outline className=\"ds:w-[240px]\" />\n);",
+          "template": [
+            "const LoopInviteOutline = () => (\n  <Character",
+            {
+              "kind": "attr",
+              "arg": "name",
+              "text": " name=\"loop\"",
+              "space": " "
+            },
+            {
+              "kind": "attr",
+              "arg": "pose",
+              "text": " pose=\"invite\"",
+              "space": " "
+            },
+            {
+              "kind": "attr",
+              "arg": "outline",
+              "text": " outline",
+              "space": " "
+            },
+            {
+              "kind": "attr",
+              "arg": "className",
+              "text": " className=\"ds:w-[240px]\"",
+              "space": " "
+            },
+            {
+              "kind": "attrs",
+              "spread": true,
+              "except": [
+                "name",
+                "pose",
+                "outline",
+                "className"
+              ],
+              "separator": " ",
+              "text": "",
+              "space": " "
+            },
+            " />\n);"
+          ],
+          "description": "An outline cut goes straight on charcoal."
+        },
+        "brand-character--loop-invite": {
+          "id": "brand-character--loop-invite",
+          "name": "Loop Invite",
+          "snippet": "const LoopInvite = () => (\n  <Character\n    name=\"loop\"\n    pose=\"invite\"\n    outline={false}\n    className=\"ds:w-[240px]\"\n  />\n);",
+          "template": [
+            "const LoopInvite = () => (\n  <Character",
+            {
+              "kind": "attr",
+              "arg": "name",
+              "text": "\n    name=\"loop\"",
+              "space": "\n    "
+            },
+            {
+              "kind": "attr",
+              "arg": "pose",
+              "text": "\n    pose=\"invite\"",
+              "space": "\n    "
+            },
+            {
+              "kind": "attr",
+              "arg": "outline",
+              "text": "\n    outline={false}",
+              "space": "\n    "
+            },
+            {
+              "kind": "attr",
+              "arg": "className",
+              "text": "\n    className=\"ds:w-[240px]\"",
+              "space": "\n    "
+            },
+            {
+              "kind": "attrs",
+              "spread": true,
+              "except": [
+                "name",
+                "pose",
+                "outline",
+                "className"
+              ],
+              "separator": "\n    ",
+              "text": "",
+              "space": "\n    "
+            },
+            "\n  />\n);"
+          ]
+        },
+        "brand-character--loop-shuffle": {
+          "id": "brand-character--loop-shuffle",
+          "name": "Loop Shuffle",
+          "snippet": "const LoopShuffle = () => (\n  <Character\n    name=\"loop\"\n    pose=\"shuffle\"\n    outline={false}\n    className=\"ds:w-[240px]\"\n  />\n);",
+          "template": [
+            "const LoopShuffle = () => (\n  <Character",
+            {
+              "kind": "attr",
+              "arg": "name",
+              "text": "\n    name=\"loop\"",
+              "space": "\n    "
+            },
+            {
+              "kind": "attr",
+              "arg": "pose",
+              "text": "\n    pose=\"shuffle\"",
+              "space": "\n    "
+            },
+            {
+              "kind": "attr",
+              "arg": "outline",
+              "text": "\n    outline={false}",
+              "space": "\n    "
+            },
+            {
+              "kind": "attr",
+              "arg": "className",
+              "text": "\n    className=\"ds:w-[240px]\"",
+              "space": "\n    "
+            },
+            {
+              "kind": "attrs",
+              "spread": true,
+              "except": [
+                "name",
+                "pose",
+                "outline",
+                "className"
+              ],
+              "separator": "\n    ",
+              "text": "",
+              "space": "\n    "
+            },
+            "\n  />\n);"
+          ]
+        },
+        "brand-character--patch-search": {
+          "id": "brand-character--patch-search",
+          "name": "Patch Search",
+          "snippet": "const PatchSearch = () => (\n  <Character\n    name=\"patch\"\n    pose=\"search\"\n    outline={false}\n    className=\"ds:w-[240px]\"\n  />\n);",
+          "template": [
+            "const PatchSearch = () => (\n  <Character",
+            {
+              "kind": "attr",
+              "arg": "name",
+              "text": "\n    name=\"patch\"",
+              "space": "\n    "
+            },
+            {
+              "kind": "attr",
+              "arg": "pose",
+              "text": "\n    pose=\"search\"",
+              "space": "\n    "
+            },
+            {
+              "kind": "attr",
+              "arg": "outline",
+              "text": "\n    outline={false}",
+              "space": "\n    "
+            },
+            {
+              "kind": "attr",
+              "arg": "className",
+              "text": "\n    className=\"ds:w-[240px]\"",
+              "space": "\n    "
+            },
+            {
+              "kind": "attrs",
+              "spread": true,
+              "except": [
+                "name",
+                "pose",
+                "outline",
+                "className"
+              ],
+              "separator": "\n    ",
+              "text": "",
+              "space": "\n    "
+            },
+            "\n  />\n);"
+          ]
+        },
+        "brand-character--patch-solved": {
+          "id": "brand-character--patch-solved",
+          "name": "Patch Solved",
+          "snippet": "const PatchSolved = () => (\n  <Character\n    name=\"patch\"\n    pose=\"solved\"\n    outline={false}\n    className=\"ds:w-[240px]\"\n  />\n);",
+          "template": [
+            "const PatchSolved = () => (\n  <Character",
+            {
+              "kind": "attr",
+              "arg": "name",
+              "text": "\n    name=\"patch\"",
+              "space": "\n    "
+            },
+            {
+              "kind": "attr",
+              "arg": "pose",
+              "text": "\n    pose=\"solved\"",
+              "space": "\n    "
+            },
+            {
+              "kind": "attr",
+              "arg": "outline",
+              "text": "\n    outline={false}",
+              "space": "\n    "
+            },
+            {
+              "kind": "attr",
+              "arg": "className",
+              "text": "\n    className=\"ds:w-[240px]\"",
+              "space": "\n    "
+            },
+            {
+              "kind": "attrs",
+              "spread": true,
+              "except": [
+                "name",
+                "pose",
+                "outline",
+                "className"
+              ],
+              "separator": "\n    ",
+              "text": "",
+              "space": "\n    "
+            },
+            "\n  />\n);"
+          ]
+        },
+        "brand-character--all-poses": {
+          "id": "brand-character--all-poses",
+          "name": "All Poses",
+          "snippet": "const AllPoses = () => (\n  <div className=\"ds:flex ds:flex-col ds:gap-16\">\n    {[false, true].map((outline) => (\n      <div\n        key={String(outline)}\n        data-theme={outline ? \"dark\" : \"light\"}\n        className=\"ds:surface ds:flex ds:flex-wrap ds:items-end ds:gap-12 ds:p-16\"\n      >\n        {POSES.map(([name, pose]) => (\n          <Character\n            key={`${name}-${pose}`}\n            {...({ name, pose, outline } as CharacterPicture)}\n            alt={`${name} ${pose}`}\n            className=\"ds:w-[96px]\"\n          />\n        ))}\n      </div>\n    ))}\n  </div>\n);",
+          "template": [
+            "const AllPoses = () => (\n  <div className=\"ds:flex ds:flex-col ds:gap-16\">\n    {[false, true].map((outline) => (\n      <div\n        key={String(outline)}\n        data-theme={outline ? \"dark\" : \"light\"}\n        className=\"ds:surface ds:flex ds:flex-wrap ds:items-end ds:gap-12 ds:p-16\"\n      >\n        {POSES.map(([name, pose]) => (\n          <Character\n            key={`${name}-${pose}`}\n            {...({ name, pose, outline } as CharacterPicture)}\n            alt={`${name} ${pose}`}\n            className=\"ds:w-[96px]\"\n          />\n        ))}\n      </div>\n    ))}\n  </div>\n);"
+          ],
+          "description": "Every pose: the plain cuts on ivory, the outline cuts on charcoal."
+        },
+        "brand-character--avatars": {
+          "id": "brand-character--avatars",
+          "name": "Avatars",
+          "snippet": "const Avatars = () => (\n  <div className=\"ds:flex ds:gap-12\">\n    <Character name=\"patch\" pose=\"avatar\" className=\"ds:w-[96px]\" alt=\"Patch\" />\n    <Character name=\"loop\" pose=\"avatar\" className=\"ds:w-[96px]\" alt=\"Loop\" />\n  </div>\n);",
+          "template": [
+            "const Avatars = () => (\n  <div className=\"ds:flex ds:gap-12\">\n    <Character name=\"patch\" pose=\"avatar\" className=\"ds:w-[96px]\" alt=\"Patch\" />\n    <Character name=\"loop\" pose=\"avatar\" className=\"ds:w-[96px]\" alt=\"Loop\" />\n  </div>\n);"
+          ]
+        },
+        "brand-character--inside-other-components": {
+          "id": "brand-character--inside-other-components",
+          "name": "Inside Other Components",
+          "snippet": "const InsideOtherComponents = () => (\n  <div className=\"ds:flex ds:flex-col ds:gap-24\">\n    <Avatar src={<Character name=\"patch\" pose=\"avatar\" />} name=\"Patch\" size={48} />\n    <EmptyState\n      variant=\"panel\"\n      theme=\"light\"\n      title=\"No rooms yet.\"\n      media={<Character name=\"loop\" pose=\"invite\" />}\n    >\n      Create one, then share its code.\n    </EmptyState>\n  </div>\n);",
+          "template": [
+            "const InsideOtherComponents = () => (\n  <div className=\"ds:flex ds:flex-col ds:gap-24\">\n    <Avatar src={<Character name=\"patch\" pose=\"avatar\" />} name=\"Patch\" size={48} />\n    <EmptyState\n      variant=\"panel\"\n      theme=\"light\"\n      title=\"No rooms yet.\"\n      media={<Character name=\"loop\" pose=\"invite\" />}\n    >\n      Create one, then share its code.\n    </EmptyState>\n  </div>\n);"
+          ],
+          "description": "A picture prop takes the element in place of a URL."
+        }
+      }
+    }
+  },
+  "nonManifestStories": {}
+}

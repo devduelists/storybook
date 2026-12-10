@@ -1,0 +1,98 @@
+{
+  "components": {
+    "layout-actionbar": {
+      "id": "layout-actionbar",
+      "name": "ActionBar",
+      "path": "./src/components/ActionBar/ActionBar.stories.tsx",
+      "import": "import { ActionBar, Banner, Button } from '@devduelists/ds';",
+      "stories": {
+        "layout-actionbar--default": {
+          "id": "layout-actionbar--default",
+          "name": "Default",
+          "snippet": "const Default = () => (\n  <ActionBar>\n    <Button size=\"lg\">Create room</Button>\n  </ActionBar>\n);",
+          "template": [
+            "const Default = () => (\n  <ActionBar",
+            {
+              "kind": "attrs",
+              "spread": true,
+              "except": [
+                "children"
+              ],
+              "separator": " ",
+              "text": "",
+              "space": " "
+            },
+            ">",
+            {
+              "kind": "text",
+              "arg": "children",
+              "text": "\n    <Button size=\"lg\">Create room</Button>",
+              "space": "\n    "
+            },
+            "\n  </ActionBar>\n);"
+          ]
+        },
+        "layout-actionbar--with-message": {
+          "id": "layout-actionbar--with-message",
+          "name": "With Message",
+          "snippet": "const WithMessage = () => (\n  <ActionBar\n    message={<Banner size=\"sm\" tone=\"error\">\n      The server is full. Wait for a room to close, then Create room.\n    </Banner>}\n  >\n    <Button size=\"lg\">Create room</Button>\n  </ActionBar>\n);",
+          "template": [
+            "const WithMessage = () => (\n  <ActionBar",
+            {
+              "kind": "attr",
+              "arg": "message",
+              "text": "\n    message={<Banner size=\"sm\" tone=\"error\">\n      The server is full. Wait for a room to close, then Create room.\n    </Banner>}",
+              "space": "\n    "
+            },
+            {
+              "kind": "attrs",
+              "spread": true,
+              "except": [
+                "message",
+                "children"
+              ],
+              "separator": "\n    ",
+              "text": "",
+              "space": "\n    "
+            },
+            "\n  >",
+            {
+              "kind": "text",
+              "arg": "children",
+              "text": "\n    <Button size=\"lg\">Create room</Button>",
+              "space": "\n    "
+            },
+            "\n  </ActionBar>\n);"
+          ]
+        },
+        "layout-actionbar--loading": {
+          "id": "layout-actionbar--loading",
+          "name": "Loading",
+          "snippet": "const Loading = () => (\n  <ActionBar>\n    <Button size=\"lg\" loading loadingLabel=\"Creating…\">\n      Create room\n    </Button>\n  </ActionBar>\n);",
+          "template": [
+            "const Loading = () => (\n  <ActionBar",
+            {
+              "kind": "attrs",
+              "spread": true,
+              "except": [
+                "children"
+              ],
+              "separator": " ",
+              "text": "",
+              "space": " "
+            },
+            ">",
+            {
+              "kind": "text",
+              "arg": "children",
+              "text": "\n    <Button size=\"lg\" loading loadingLabel=\"Creating…\">\n      Create room\n    </Button>",
+              "space": "\n    "
+            },
+            "\n  </ActionBar>\n);"
+          ]
+        }
+      }
+    }
+  },
+  "nonManifestStories": {}
+}

@@ -1,0 +1,124 @@
+{
+  "components": {
+    "navigation-link": {
+      "id": "navigation-link",
+      "name": "Link",
+      "path": "./src/components/Link/Link.stories.tsx",
+      "import": "import { Link } from '@devduelists/ds';",
+      "stories": {
+        "navigation-link--inline": {
+          "id": "navigation-link--inline",
+          "name": "Inline",
+          "snippet": "const Inline = () => <p className=\"ds:m-0 ds:text-body\">\n  Read <Link href=\"#patch\">how Patch got his piece</Link>.\n</p>;",
+          "template": [
+            "const Inline = () => <p className=\"ds:m-0 ds:text-body\">\n  Read <Link",
+            {
+              "kind": "attr",
+              "arg": "href",
+              "text": " href=\"#patch\"",
+              "space": " "
+            },
+            {
+              "kind": "attrs",
+              "spread": true,
+              "except": [
+                "href",
+                "children"
+              ],
+              "separator": " ",
+              "text": "",
+              "space": " "
+            },
+            ">",
+            {
+              "kind": "text",
+              "arg": "children",
+              "text": "how Patch got his piece"
+            },
+            "</Link>.\n</p>;"
+          ]
+        },
+        "navigation-link--external": {
+          "id": "navigation-link--external",
+          "name": "External",
+          "snippet": "const External = () => <p className=\"ds:m-0 ds:text-body\">\n  Check <Link href=\"https://example.com\" external>the official rules</Link> before the next duel night.\n</p>;",
+          "template": [
+            "const External = () => <p className=\"ds:m-0 ds:text-body\">\n  Check <Link",
+            {
+              "kind": "attr",
+              "arg": "href",
+              "text": " href=\"https://example.com\"",
+              "space": " "
+            },
+            {
+              "kind": "attr",
+              "arg": "external",
+              "text": " external",
+              "space": " "
+            },
+            {
+              "kind": "attrs",
+              "spread": true,
+              "except": [
+                "href",
+                "external",
+                "children"
+              ],
+              "separator": " ",
+              "text": "",
+              "space": " "
+            },
+            ">",
+            {
+              "kind": "text",
+              "arg": "children",
+              "text": "the official rules"
+            },
+            "</Link> before the next duel night.\n</p>;"
+          ]
+        },
+        "navigation-link--nav": {
+          "id": "navigation-link--nav",
+          "name": "Nav",
+          "snippet": "const Nav = () => <nav aria-label=\"Contents\" className=\"ds:flex ds:gap-x-24 ds:gap-y-12\">\n  <Link href=\"#identity\" variant=\"nav\" current>Identity</Link>\n  <Link variant=\"nav\" href=\"#voice\">\n    Voice\n  </Link>\n  <Link variant=\"nav\" href=\"#colour\">\n    Colour\n  </Link>\n  <Link variant=\"nav\" href=\"#type\">\n    Type\n  </Link>\n</nav>;",
+          "template": [
+            "const Nav = () => <nav aria-label=\"Contents\" className=\"ds:flex ds:gap-x-24 ds:gap-y-12\">\n  <Link",
+            {
+              "kind": "attr",
+              "arg": "href",
+              "text": " href=\"#identity\"",
+              "space": " "
+            },
+            {
+              "kind": "attr",
+              "arg": "variant",
+              "text": " variant=\"nav\"",
+              "space": " "
+            },
+            {
+              "kind": "attrs",
+              "spread": true,
+              "except": [
+                "current",
+                "href",
+                "variant",
+                "children"
+              ],
+              "separator": " ",
+              "text": "",
+              "space": " "
+            },
+            " current>",
+            {
+              "kind": "text",
+              "arg": "children",
+              "text": "Identity"
+            },
+            "</Link>\n  <Link variant=\"nav\" href=\"#voice\">\n    Voice\n  </Link>\n  <Link variant=\"nav\" href=\"#colour\">\n    Colour\n  </Link>\n  <Link variant=\"nav\" href=\"#type\">\n    Type\n  </Link>\n</nav>;"
+          ]
+        }
+      }
+    }
+  },
+  "nonManifestStories": {}
+}

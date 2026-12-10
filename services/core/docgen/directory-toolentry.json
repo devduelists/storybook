@@ -1,0 +1,304 @@
+{
+  "components": {
+    "directory-toolentry": {
+      "id": "directory-toolentry",
+      "path": "./src/components/ToolEntry/ToolEntry.stories.tsx",
+      "name": "ToolEntry",
+      "description": "One tool in the directory, with its builder.",
+      "jsDocTags": {
+        "example": [
+          "```tsx\n<ul>\n  <ToolEntry name=\"Deck diff\" author=\"@yugi\" href=\"https://example.com\" tags={<Tag>CLI</Tag>}>\n    Shows what changed between two decks.\n  </ToolEntry>\n</ul>\n```"
+        ]
+      },
+      "reactComponentMeta": {
+        "displayName": "ToolEntry",
+        "exportName": "ToolEntry",
+        "filePath": "src/components/ToolEntry/ToolEntry.tsx",
+        "props": {
+          "name": {
+            "name": "name",
+            "required": true,
+            "type": {
+              "name": "ReactNode"
+            },
+            "description": "The tool's name.",
+            "defaultValue": null,
+            "parent": {
+              "name": "ToolEntryProps",
+              "fileName": "src/components/ToolEntry/ToolEntry.tsx"
+            },
+            "declarations": [
+              {
+                "name": "ToolEntryProps",
+                "fileName": "src/components/ToolEntry/ToolEntry.tsx"
+              }
+            ]
+          },
+          "author": {
+            "name": "author",
+            "required": true,
+            "type": {
+              "name": "ReactNode"
+            },
+            "description": "The builder, a handle or a name. Every tool credits its builder.",
+            "defaultValue": null,
+            "parent": {
+              "name": "ToolEntryProps",
+              "fileName": "src/components/ToolEntry/ToolEntry.tsx"
+            },
+            "declarations": [
+              {
+                "name": "ToolEntryProps",
+                "fileName": "src/components/ToolEntry/ToolEntry.tsx"
+              }
+            ]
+          },
+          "href": {
+            "name": "href",
+            "required": false,
+            "type": {
+              "name": "string"
+            },
+            "description": "Where the tool lives: makes the name a link.",
+            "defaultValue": null,
+            "parent": {
+              "name": "ToolEntryProps",
+              "fileName": "src/components/ToolEntry/ToolEntry.tsx"
+            },
+            "declarations": [
+              {
+                "name": "ToolEntryProps",
+                "fileName": "src/components/ToolEntry/ToolEntry.tsx"
+              }
+            ]
+          },
+          "tags": {
+            "name": "tags",
+            "required": false,
+            "type": {
+              "name": "ReactNode"
+            },
+            "description": "Tags for the game, the language, the kind of tool.",
+            "defaultValue": null,
+            "parent": {
+              "name": "ToolEntryProps",
+              "fileName": "src/components/ToolEntry/ToolEntry.tsx"
+            },
+            "declarations": [
+              {
+                "name": "ToolEntryProps",
+                "fileName": "src/components/ToolEntry/ToolEntry.tsx"
+              }
+            ]
+          },
+          "action": {
+            "name": "action",
+            "required": false,
+            "type": {
+              "name": "ReactNode"
+            },
+            "description": "One action: `Open` or `See the code`.",
+            "defaultValue": null,
+            "parent": {
+              "name": "ToolEntryProps",
+              "fileName": "src/components/ToolEntry/ToolEntry.tsx"
+            },
+            "declarations": [
+              {
+                "name": "ToolEntryProps",
+                "fileName": "src/components/ToolEntry/ToolEntry.tsx"
+              }
+            ]
+          },
+          "as": {
+            "name": "as",
+            "required": false,
+            "type": {
+              "name": "enum",
+              "raw": "\"li\" | \"div\"",
+              "value": [
+                {
+                  "value": "\"li\""
+                },
+                {
+                  "value": "\"div\""
+                }
+              ]
+            },
+            "description": "Element to render: with `li`, put entries in a `<ul>`.",
+            "defaultValue": {
+              "value": "\"li\""
+            },
+            "parent": {
+              "name": "ToolEntryProps",
+              "fileName": "src/components/ToolEntry/ToolEntry.tsx"
+            },
+            "declarations": [
+              {
+                "name": "ToolEntryProps",
+                "fileName": "src/components/ToolEntry/ToolEntry.tsx"
+              }
+            ]
+          },
+          "children": {
+            "name": "children",
+            "required": false,
+            "type": {
+              "name": "ReactNode"
+            },
+            "description": "What the tool does for the person, in one sentence.",
+            "defaultValue": null,
+            "parent": {
+              "name": "ToolEntryProps",
+              "fileName": "src/components/ToolEntry/ToolEntry.tsx"
+            },
+            "declarations": [
+              {
+                "name": "ToolEntryProps",
+                "fileName": "src/components/ToolEntry/ToolEntry.tsx"
+              }
+            ]
+          },
+          "className": {
+            "name": "className",
+            "required": false,
+            "type": {
+              "name": "string"
+            },
+            "description": "Extra classes, merged with `cn`.",
+            "defaultValue": null,
+            "parent": {
+              "name": "ToolEntryProps",
+              "fileName": "src/components/ToolEntry/ToolEntry.tsx"
+            },
+            "declarations": [
+              {
+                "name": "ToolEntryProps",
+                "fileName": "src/components/ToolEntry/ToolEntry.tsx"
+              }
+            ]
+          }
+        }
+      },
+      "argTypes": {
+        "name": {
+          "name": "name",
+          "description": "The tool's name.",
+          "type": {
+            "required": true,
+            "name": "other",
+            "value": "ReactNode"
+          },
+          "table": {
+            "type": {
+              "summary": "ReactNode"
+            }
+          }
+        },
+        "author": {
+          "name": "author",
+          "description": "The builder, a handle or a name. Every tool credits its builder.",
+          "type": {
+            "required": true,
+            "name": "other",
+            "value": "ReactNode"
+          },
+          "table": {
+            "type": {
+              "summary": "ReactNode"
+            }
+          }
+        },
+        "href": {
+          "name": "href",
+          "description": "Where the tool lives: makes the name a link.",
+          "type": {
+            "required": false,
+            "name": "string"
+          },
+          "table": {
+            "type": {
+              "summary": "string"
+            }
+          }
+        },
+        "tags": {
+          "name": "tags",
+          "description": "Tags for the game, the language, the kind of tool.",
+          "type": {
+            "required": false,
+            "name": "other",
+            "value": "ReactNode"
+          },
+          "table": {
+            "type": {
+              "summary": "ReactNode"
+            }
+          }
+        },
+        "action": {
+          "name": "action",
+          "description": "One action: `Open` or `See the code`.",
+          "type": {
+            "required": false,
+            "name": "other",
+            "value": "ReactNode"
+          },
+          "table": {
+            "type": {
+              "summary": "ReactNode"
+            }
+          }
+        },
+        "as": {
+          "name": "as",
+          "description": "Element to render: with `li`, put entries in a `<ul>`.",
+          "type": {
+            "required": false,
+            "raw": "\"li\" | \"div\"",
+            "name": "enum",
+            "value": [
+              "li",
+              "div"
+            ]
+          },
+          "table": {
+            "type": {
+              "summary": "\"li\" | \"div\""
+            },
+            "defaultValue": {
+              "summary": "\"li\""
+            }
+          }
+        },
+        "children": {
+          "name": "children",
+          "description": "What the tool does for the person, in one sentence.",
+          "type": {
+            "required": false,
+            "name": "other",
+            "value": "ReactNode"
+          },
+          "table": {
+            "type": {
+              "summary": "ReactNode"
+            }
+          }
+        },
+        "className": {
+          "name": "className",
+          "description": "Extra classes, merged with `cn`.",
+          "type": {
+            "required": false,
+            "name": "string"
+          },
+          "table": {
+            "type": {
+              "summary": "string"
+            }
+          }
+        }
+      }
+    }
+  }
+}

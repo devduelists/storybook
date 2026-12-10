@@ -1,0 +1,331 @@
+{
+  "components": {
+    "layout-disclosure": {
+      "id": "layout-disclosure",
+      "path": "./src/components/Disclosure/Disclosure.stories.tsx",
+      "name": "Disclosure",
+      "description": "A group of settings that starts closed and shows its current values in one line.",
+      "jsDocTags": {
+        "example": [
+          "```tsx\n<Disclosure label=\"Rules\" summary=\"Best of three, 40 cards\">\n  <Select label=\"Format\" options={formats} />\n</Disclosure>\n```"
+        ]
+      },
+      "reactComponentMeta": {
+        "displayName": "Disclosure",
+        "exportName": "Disclosure",
+        "filePath": "src/components/Disclosure/Disclosure.tsx",
+        "props": {
+          "label": {
+            "name": "label",
+            "required": true,
+            "type": {
+              "name": "ReactNode"
+            },
+            "description": "Names the group of settings.",
+            "defaultValue": null,
+            "parent": {
+              "name": "DisclosureProps",
+              "fileName": "src/components/Disclosure/Disclosure.tsx"
+            },
+            "declarations": [
+              {
+                "name": "DisclosureProps",
+                "fileName": "src/components/Disclosure/Disclosure.tsx"
+              }
+            ]
+          },
+          "summary": {
+            "name": "summary",
+            "required": false,
+            "type": {
+              "name": "ReactNode"
+            },
+            "description": "The current values as a sentence. A closed group must never hide what will be sent.",
+            "defaultValue": null,
+            "parent": {
+              "name": "DisclosureProps",
+              "fileName": "src/components/Disclosure/Disclosure.tsx"
+            },
+            "declarations": [
+              {
+                "name": "DisclosureProps",
+                "fileName": "src/components/Disclosure/Disclosure.tsx"
+              }
+            ]
+          },
+          "open": {
+            "name": "open",
+            "required": false,
+            "type": {
+              "name": "boolean"
+            },
+            "description": "Controlled open state. Open it when a field inside has an error.",
+            "defaultValue": null,
+            "parent": {
+              "name": "DisclosureProps",
+              "fileName": "src/components/Disclosure/Disclosure.tsx"
+            },
+            "declarations": [
+              {
+                "name": "DisclosureProps",
+                "fileName": "src/components/Disclosure/Disclosure.tsx"
+              }
+            ]
+          },
+          "defaultOpen": {
+            "name": "defaultOpen",
+            "required": false,
+            "type": {
+              "name": "boolean"
+            },
+            "description": "Starting state when uncontrolled.",
+            "defaultValue": {
+              "value": "false"
+            },
+            "parent": {
+              "name": "DisclosureProps",
+              "fileName": "src/components/Disclosure/Disclosure.tsx"
+            },
+            "declarations": [
+              {
+                "name": "DisclosureProps",
+                "fileName": "src/components/Disclosure/Disclosure.tsx"
+              }
+            ]
+          },
+          "openLabel": {
+            "name": "openLabel",
+            "required": false,
+            "type": {
+              "name": "string"
+            },
+            "description": "The toggle's word while closed.",
+            "defaultValue": {
+              "value": "\"Change\""
+            },
+            "parent": {
+              "name": "DisclosureProps",
+              "fileName": "src/components/Disclosure/Disclosure.tsx"
+            },
+            "declarations": [
+              {
+                "name": "DisclosureProps",
+                "fileName": "src/components/Disclosure/Disclosure.tsx"
+              }
+            ]
+          },
+          "closeLabel": {
+            "name": "closeLabel",
+            "required": false,
+            "type": {
+              "name": "string"
+            },
+            "description": "The toggle's word while open.",
+            "defaultValue": {
+              "value": "\"Hide\""
+            },
+            "parent": {
+              "name": "DisclosureProps",
+              "fileName": "src/components/Disclosure/Disclosure.tsx"
+            },
+            "declarations": [
+              {
+                "name": "DisclosureProps",
+                "fileName": "src/components/Disclosure/Disclosure.tsx"
+              }
+            ]
+          },
+          "onToggle": {
+            "name": "onToggle",
+            "required": false,
+            "type": {
+              "name": "ReactEventHandler<HTMLDetailsElement>"
+            },
+            "description": "The native `toggle` event of the `<details>`.",
+            "defaultValue": null,
+            "parent": {
+              "name": "DisclosureProps",
+              "fileName": "src/components/Disclosure/Disclosure.tsx"
+            },
+            "declarations": [
+              {
+                "name": "DisclosureProps",
+                "fileName": "src/components/Disclosure/Disclosure.tsx"
+              }
+            ]
+          },
+          "children": {
+            "name": "children",
+            "required": false,
+            "type": {
+              "name": "ReactNode"
+            },
+            "description": "The fields inside.",
+            "defaultValue": null,
+            "parent": {
+              "name": "DisclosureProps",
+              "fileName": "src/components/Disclosure/Disclosure.tsx"
+            },
+            "declarations": [
+              {
+                "name": "DisclosureProps",
+                "fileName": "src/components/Disclosure/Disclosure.tsx"
+              }
+            ]
+          },
+          "className": {
+            "name": "className",
+            "required": false,
+            "type": {
+              "name": "string"
+            },
+            "description": "Extra classes, merged with `cn`.",
+            "defaultValue": null,
+            "parent": {
+              "name": "DisclosureProps",
+              "fileName": "src/components/Disclosure/Disclosure.tsx"
+            },
+            "declarations": [
+              {
+                "name": "DisclosureProps",
+                "fileName": "src/components/Disclosure/Disclosure.tsx"
+              }
+            ]
+          }
+        }
+      },
+      "argTypes": {
+        "label": {
+          "name": "label",
+          "description": "Names the group of settings.",
+          "type": {
+            "required": true,
+            "name": "other",
+            "value": "ReactNode"
+          },
+          "table": {
+            "type": {
+              "summary": "ReactNode"
+            }
+          }
+        },
+        "summary": {
+          "name": "summary",
+          "description": "The current values as a sentence. A closed group must never hide what will be sent.",
+          "type": {
+            "required": false,
+            "name": "other",
+            "value": "ReactNode"
+          },
+          "table": {
+            "type": {
+              "summary": "ReactNode"
+            }
+          }
+        },
+        "open": {
+          "name": "open",
+          "description": "Controlled open state. Open it when a field inside has an error.",
+          "type": {
+            "required": false,
+            "name": "boolean"
+          },
+          "table": {
+            "type": {
+              "summary": "boolean"
+            }
+          }
+        },
+        "defaultOpen": {
+          "name": "defaultOpen",
+          "description": "Starting state when uncontrolled.",
+          "type": {
+            "required": false,
+            "name": "boolean"
+          },
+          "table": {
+            "type": {
+              "summary": "boolean"
+            },
+            "defaultValue": {
+              "summary": "false"
+            }
+          }
+        },
+        "openLabel": {
+          "name": "openLabel",
+          "description": "The toggle's word while closed.",
+          "type": {
+            "required": false,
+            "name": "string"
+          },
+          "table": {
+            "type": {
+              "summary": "string"
+            },
+            "defaultValue": {
+              "summary": "\"Change\""
+            }
+          }
+        },
+        "closeLabel": {
+          "name": "closeLabel",
+          "description": "The toggle's word while open.",
+          "type": {
+            "required": false,
+            "name": "string"
+          },
+          "table": {
+            "type": {
+              "summary": "string"
+            },
+            "defaultValue": {
+              "summary": "\"Hide\""
+            }
+          }
+        },
+        "onToggle": {
+          "name": "onToggle",
+          "description": "The native `toggle` event of the `<details>`.",
+          "type": {
+            "required": false,
+            "name": "other",
+            "value": "ReactEventHandler<HTMLDetailsElement>"
+          },
+          "table": {
+            "type": {
+              "summary": "ReactEventHandler<HTMLDetailsElement>"
+            }
+          }
+        },
+        "children": {
+          "name": "children",
+          "description": "The fields inside.",
+          "type": {
+            "required": false,
+            "name": "other",
+            "value": "ReactNode"
+          },
+          "table": {
+            "type": {
+              "summary": "ReactNode"
+            }
+          }
+        },
+        "className": {
+          "name": "className",
+          "description": "Extra classes, merged with `cn`.",
+          "type": {
+            "required": false,
+            "name": "string"
+          },
+          "table": {
+            "type": {
+              "summary": "string"
+            }
+          }
+        }
+      }
+    }
+  }
+}

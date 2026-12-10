@@ -1,0 +1,347 @@
+{
+  "components": {
+    "feedback-chat": {
+      "id": "feedback-chat",
+      "path": "./src/components/Chat/Chat.stories.tsx",
+      "name": "Chat",
+      "description": "The room chat: a scrolling log and a one-line composer with Send.",
+      "jsDocTags": {
+        "example": [
+          "```tsx\n<Chat messages={messages} onSend={(text) => socket.send(text)} />\n```"
+        ]
+      },
+      "reactComponentMeta": {
+        "displayName": "Chat",
+        "exportName": "Chat",
+        "filePath": "src/components/Chat/Chat.tsx",
+        "props": {
+          "error": {
+            "name": "error",
+            "required": false,
+            "type": {
+              "name": "ReactNode"
+            },
+            "description": "Shown under the input when a message could not be sent.",
+            "defaultValue": null,
+            "parent": {
+              "name": "ChatProps",
+              "fileName": "src/components/Chat/Chat.tsx"
+            },
+            "declarations": [
+              {
+                "name": "ChatProps",
+                "fileName": "src/components/Chat/Chat.tsx"
+              }
+            ]
+          },
+          "messages": {
+            "name": "messages",
+            "required": true,
+            "type": {
+              "name": "ChatMessage[]",
+              "element": {
+                "name": "ChatMessage"
+              }
+            },
+            "description": "The log, oldest first, from the server.",
+            "defaultValue": null,
+            "parent": {
+              "name": "ChatProps",
+              "fileName": "src/components/Chat/Chat.tsx"
+            },
+            "declarations": [
+              {
+                "name": "ChatProps",
+                "fileName": "src/components/Chat/Chat.tsx"
+              }
+            ]
+          },
+          "onSend": {
+            "name": "onSend",
+            "required": false,
+            "type": {
+              "name": "(text: string) => void"
+            },
+            "description": "Called with the trimmed text when the player sends.",
+            "defaultValue": null,
+            "parent": {
+              "name": "ChatProps",
+              "fileName": "src/components/Chat/Chat.tsx"
+            },
+            "declarations": [
+              {
+                "name": "ChatProps",
+                "fileName": "src/components/Chat/Chat.tsx"
+              }
+            ]
+          },
+          "maxLength": {
+            "name": "maxLength",
+            "required": false,
+            "type": {
+              "name": "number"
+            },
+            "description": "Longest message, in characters.",
+            "defaultValue": {
+              "value": "200"
+            },
+            "parent": {
+              "name": "ChatProps",
+              "fileName": "src/components/Chat/Chat.tsx"
+            },
+            "declarations": [
+              {
+                "name": "ChatProps",
+                "fileName": "src/components/Chat/Chat.tsx"
+              }
+            ]
+          },
+          "disabled": {
+            "name": "disabled",
+            "required": false,
+            "type": {
+              "name": "boolean"
+            },
+            "description": "While disconnected: the field and Send stop.",
+            "defaultValue": {
+              "value": "false"
+            },
+            "parent": {
+              "name": "ChatProps",
+              "fileName": "src/components/Chat/Chat.tsx"
+            },
+            "declarations": [
+              {
+                "name": "ChatProps",
+                "fileName": "src/components/Chat/Chat.tsx"
+              }
+            ]
+          },
+          "placeholder": {
+            "name": "placeholder",
+            "required": false,
+            "type": {
+              "name": "string"
+            },
+            "description": "Placeholder of the composer.",
+            "defaultValue": {
+              "value": "\"Message\""
+            },
+            "parent": {
+              "name": "ChatProps",
+              "fileName": "src/components/Chat/Chat.tsx"
+            },
+            "declarations": [
+              {
+                "name": "ChatProps",
+                "fileName": "src/components/Chat/Chat.tsx"
+              }
+            ]
+          },
+          "emptyText": {
+            "name": "emptyText",
+            "required": false,
+            "type": {
+              "name": "string"
+            },
+            "description": "Shown while the log is empty.",
+            "defaultValue": {
+              "value": "\"No messages yet. Say hello.\""
+            },
+            "parent": {
+              "name": "ChatProps",
+              "fileName": "src/components/Chat/Chat.tsx"
+            },
+            "declarations": [
+              {
+                "name": "ChatProps",
+                "fileName": "src/components/Chat/Chat.tsx"
+              }
+            ]
+          },
+          "label": {
+            "name": "label",
+            "required": false,
+            "type": {
+              "name": "string"
+            },
+            "description": "Section label for screen readers.",
+            "defaultValue": {
+              "value": "\"Room chat\""
+            },
+            "parent": {
+              "name": "ChatProps",
+              "fileName": "src/components/Chat/Chat.tsx"
+            },
+            "declarations": [
+              {
+                "name": "ChatProps",
+                "fileName": "src/components/Chat/Chat.tsx"
+              }
+            ]
+          },
+          "className": {
+            "name": "className",
+            "required": false,
+            "type": {
+              "name": "string"
+            },
+            "description": "Extra classes, merged with `cn`.",
+            "defaultValue": null,
+            "parent": {
+              "name": "ChatProps",
+              "fileName": "src/components/Chat/Chat.tsx"
+            },
+            "declarations": [
+              {
+                "name": "ChatProps",
+                "fileName": "src/components/Chat/Chat.tsx"
+              }
+            ]
+          }
+        }
+      },
+      "argTypes": {
+        "error": {
+          "name": "error",
+          "description": "Shown under the input when a message could not be sent.",
+          "type": {
+            "required": false,
+            "name": "other",
+            "value": "ReactNode"
+          },
+          "table": {
+            "type": {
+              "summary": "ReactNode"
+            }
+          }
+        },
+        "messages": {
+          "name": "messages",
+          "description": "The log, oldest first, from the server.",
+          "type": {
+            "required": true,
+            "raw": "ChatMessage[]",
+            "name": "array",
+            "value": {
+              "name": "other",
+              "value": "ChatMessage"
+            }
+          },
+          "table": {
+            "type": {
+              "summary": "ChatMessage[]"
+            }
+          }
+        },
+        "onSend": {
+          "name": "onSend",
+          "description": "Called with the trimmed text when the player sends.",
+          "type": {
+            "required": false,
+            "name": "function",
+            "value": "(text: string) => void"
+          },
+          "table": {
+            "type": {
+              "summary": "(text: string) => void"
+            }
+          }
+        },
+        "maxLength": {
+          "name": "maxLength",
+          "description": "Longest message, in characters.",
+          "type": {
+            "required": false,
+            "name": "number"
+          },
+          "table": {
+            "type": {
+              "summary": "number"
+            },
+            "defaultValue": {
+              "summary": "200"
+            }
+          }
+        },
+        "disabled": {
+          "name": "disabled",
+          "description": "While disconnected: the field and Send stop.",
+          "type": {
+            "required": false,
+            "name": "boolean"
+          },
+          "table": {
+            "type": {
+              "summary": "boolean"
+            },
+            "defaultValue": {
+              "summary": "false"
+            }
+          }
+        },
+        "placeholder": {
+          "name": "placeholder",
+          "description": "Placeholder of the composer.",
+          "type": {
+            "required": false,
+            "name": "string"
+          },
+          "table": {
+            "type": {
+              "summary": "string"
+            },
+            "defaultValue": {
+              "summary": "\"Message\""
+            }
+          }
+        },
+        "emptyText": {
+          "name": "emptyText",
+          "description": "Shown while the log is empty.",
+          "type": {
+            "required": false,
+            "name": "string"
+          },
+          "table": {
+            "type": {
+              "summary": "string"
+            },
+            "defaultValue": {
+              "summary": "\"No messages yet. Say hello.\""
+            }
+          }
+        },
+        "label": {
+          "name": "label",
+          "description": "Section label for screen readers.",
+          "type": {
+            "required": false,
+            "name": "string"
+          },
+          "table": {
+            "type": {
+              "summary": "string"
+            },
+            "defaultValue": {
+              "summary": "\"Room chat\""
+            }
+          }
+        },
+        "className": {
+          "name": "className",
+          "description": "Extra classes, merged with `cn`.",
+          "type": {
+            "required": false,
+            "name": "string"
+          },
+          "table": {
+            "type": {
+              "summary": "string"
+            }
+          }
+        }
+      }
+    }
+  }
+}

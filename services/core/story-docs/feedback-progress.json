@@ -1,0 +1,285 @@
+{
+  "components": {
+    "feedback-progress": {
+      "id": "feedback-progress",
+      "name": "Progress",
+      "path": "./src/components/Progress/Progress.stories.tsx",
+      "import": "import { Progress } from '@devduelists/ds';",
+      "stories": {
+        "feedback-progress--default": {
+          "id": "feedback-progress--default",
+          "name": "Default",
+          "snippet": "const Default = () => (\n  <Progress\n    label=\"Downloading card data\"\n    value={4210}\n    max={13060}\n    detail=\"4,210 / 13,060 cards\"\n    className=\"ds:w-[360px]\"\n  />\n);",
+          "template": [
+            "const Default = () => (\n  <Progress",
+            {
+              "kind": "attr",
+              "arg": "label",
+              "text": "\n    label=\"Downloading card data\"",
+              "space": "\n    "
+            },
+            {
+              "kind": "attr",
+              "arg": "value",
+              "text": "\n    value={4210}",
+              "space": "\n    "
+            },
+            {
+              "kind": "attr",
+              "arg": "max",
+              "text": "\n    max={13060}",
+              "space": "\n    "
+            },
+            {
+              "kind": "attr",
+              "arg": "detail",
+              "text": "\n    detail=\"4,210 / 13,060 cards\"",
+              "space": "\n    "
+            },
+            {
+              "kind": "attr",
+              "arg": "className",
+              "text": "\n    className=\"ds:w-[360px]\"",
+              "space": "\n    "
+            },
+            {
+              "kind": "attrs",
+              "spread": true,
+              "except": [
+                "label",
+                "value",
+                "max",
+                "detail",
+                "className"
+              ],
+              "separator": "\n    ",
+              "text": "",
+              "space": "\n    "
+            },
+            "\n  />\n);"
+          ]
+        },
+        "feedback-progress--empty": {
+          "id": "feedback-progress--empty",
+          "name": "Empty",
+          "snippet": "const Empty = () => (\n  <Progress\n    label=\"Downloading card data\"\n    value={0}\n    max={13060}\n    detail=\"0 / 13,060 cards\"\n    className=\"ds:w-[360px]\"\n  />\n);",
+          "template": [
+            "const Empty = () => (\n  <Progress",
+            {
+              "kind": "attr",
+              "arg": "label",
+              "text": "\n    label=\"Downloading card data\"",
+              "space": "\n    "
+            },
+            {
+              "kind": "attr",
+              "arg": "value",
+              "text": "\n    value={0}",
+              "space": "\n    "
+            },
+            {
+              "kind": "attr",
+              "arg": "max",
+              "text": "\n    max={13060}",
+              "space": "\n    "
+            },
+            {
+              "kind": "attr",
+              "arg": "detail",
+              "text": "\n    detail=\"0 / 13,060 cards\"",
+              "space": "\n    "
+            },
+            {
+              "kind": "attr",
+              "arg": "className",
+              "text": "\n    className=\"ds:w-[360px]\"",
+              "space": "\n    "
+            },
+            {
+              "kind": "attrs",
+              "spread": true,
+              "except": [
+                "label",
+                "value",
+                "max",
+                "detail",
+                "className"
+              ],
+              "separator": "\n    ",
+              "text": "",
+              "space": "\n    "
+            },
+            "\n  />\n);"
+          ]
+        },
+        "feedback-progress--complete": {
+          "id": "feedback-progress--complete",
+          "name": "Complete",
+          "snippet": "const Complete = () => (\n  <Progress\n    label=\"Downloading card data\"\n    value={13060}\n    max={13060}\n    detail=\"13,060 / 13,060 cards\"\n    className=\"ds:w-[360px]\"\n  />\n);",
+          "template": [
+            "const Complete = () => (\n  <Progress",
+            {
+              "kind": "attr",
+              "arg": "label",
+              "text": "\n    label=\"Downloading card data\"",
+              "space": "\n    "
+            },
+            {
+              "kind": "attr",
+              "arg": "value",
+              "text": "\n    value={13060}",
+              "space": "\n    "
+            },
+            {
+              "kind": "attr",
+              "arg": "max",
+              "text": "\n    max={13060}",
+              "space": "\n    "
+            },
+            {
+              "kind": "attr",
+              "arg": "detail",
+              "text": "\n    detail=\"13,060 / 13,060 cards\"",
+              "space": "\n    "
+            },
+            {
+              "kind": "attr",
+              "arg": "className",
+              "text": "\n    className=\"ds:w-[360px]\"",
+              "space": "\n    "
+            },
+            {
+              "kind": "attrs",
+              "spread": true,
+              "except": [
+                "label",
+                "value",
+                "max",
+                "detail",
+                "className"
+              ],
+              "separator": "\n    ",
+              "text": "",
+              "space": "\n    "
+            },
+            "\n  />\n);"
+          ]
+        },
+        "feedback-progress--unknown-size": {
+          "id": "feedback-progress--unknown-size",
+          "name": "Unknown Size",
+          "snippet": "const UnknownSize = () => (\n  <Progress\n    label=\"Checking the ban list\"\n    value={undefined}\n    max={undefined}\n    detail=\"Step 2 of 3\"\n    className=\"ds:w-[360px]\"\n  />\n);",
+          "template": [
+            "const UnknownSize = () => (\n  <Progress",
+            {
+              "kind": "attr",
+              "arg": "label",
+              "text": "\n    label=\"Checking the ban list\"",
+              "space": "\n    "
+            },
+            {
+              "kind": "attr",
+              "arg": "value",
+              "text": "\n    value={undefined}",
+              "space": "\n    "
+            },
+            {
+              "kind": "attr",
+              "arg": "max",
+              "text": "\n    max={undefined}",
+              "space": "\n    "
+            },
+            {
+              "kind": "attr",
+              "arg": "detail",
+              "text": "\n    detail=\"Step 2 of 3\"",
+              "space": "\n    "
+            },
+            {
+              "kind": "attr",
+              "arg": "className",
+              "text": "\n    className=\"ds:w-[360px]\"",
+              "space": "\n    "
+            },
+            {
+              "kind": "attrs",
+              "spread": true,
+              "except": [
+                "label",
+                "value",
+                "max",
+                "detail",
+                "className"
+              ],
+              "separator": "\n    ",
+              "text": "",
+              "space": "\n    "
+            },
+            "\n  />\n);"
+          ]
+        },
+        "feedback-progress--with-error": {
+          "id": "feedback-progress--with-error",
+          "name": "With Error",
+          "snippet": "const WithError = () => (\n  <Progress\n    label=\"Downloading card data\"\n    value={4210}\n    max={13060}\n    detail=\"4,210 / 13,060 cards\"\n    className=\"ds:w-[360px]\"\n    error=\"The download stopped. Check your connection and try again.\"\n  />\n);",
+          "template": [
+            "const WithError = () => (\n  <Progress",
+            {
+              "kind": "attr",
+              "arg": "label",
+              "text": "\n    label=\"Downloading card data\"",
+              "space": "\n    "
+            },
+            {
+              "kind": "attr",
+              "arg": "value",
+              "text": "\n    value={4210}",
+              "space": "\n    "
+            },
+            {
+              "kind": "attr",
+              "arg": "max",
+              "text": "\n    max={13060}",
+              "space": "\n    "
+            },
+            {
+              "kind": "attr",
+              "arg": "detail",
+              "text": "\n    detail=\"4,210 / 13,060 cards\"",
+              "space": "\n    "
+            },
+            {
+              "kind": "attr",
+              "arg": "className",
+              "text": "\n    className=\"ds:w-[360px]\"",
+              "space": "\n    "
+            },
+            {
+              "kind": "attr",
+              "arg": "error",
+              "text": "\n    error=\"The download stopped. Check your connection and try again.\"",
+              "space": "\n    "
+            },
+            {
+              "kind": "attrs",
+              "spread": true,
+              "except": [
+                "label",
+                "value",
+                "max",
+                "detail",
+                "className",
+                "error"
+              ],
+              "separator": "\n    ",
+              "text": "",
+              "space": "\n    "
+            },
+            "\n  />\n);"
+          ]
+        }
+      }
+    }
+  },
+  "nonManifestStories": {}
+}

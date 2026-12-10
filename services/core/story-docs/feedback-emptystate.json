@@ -1,0 +1,262 @@
+{
+  "components": {
+    "feedback-emptystate": {
+      "id": "feedback-emptystate",
+      "name": "EmptyState",
+      "path": "./src/components/EmptyState/EmptyState.stories.tsx",
+      "import": "import { Button, EmptyState } from '@devduelists/ds';\nimport { loopInvite as CHARACTER } from '@/foundations/storyAssets';",
+      "stories": {
+        "feedback-emptystate--plain": {
+          "id": "feedback-emptystate--plain",
+          "name": "Plain",
+          "snippet": "const Plain = () => (\n  <EmptyState\n    title=\"No rooms match.\"\n    action={<Button variant=\"secondary\">Show all rooms</Button>}\n  >\n    4 rooms are full or in a duel. Turn off Open rooms only to see them.\n  </EmptyState>\n);",
+          "template": [
+            "const Plain = () => (\n  <EmptyState",
+            {
+              "kind": "attr",
+              "arg": "title",
+              "text": "\n    title=\"No rooms match.\"",
+              "space": "\n    "
+            },
+            {
+              "kind": "attr",
+              "arg": "action",
+              "text": "\n    action={<Button variant=\"secondary\">Show all rooms</Button>}",
+              "space": "\n    "
+            },
+            {
+              "kind": "attrs",
+              "spread": true,
+              "except": [
+                "title",
+                "action",
+                "children"
+              ],
+              "separator": "\n    ",
+              "text": "",
+              "space": "\n    "
+            },
+            "\n  >",
+            {
+              "kind": "text",
+              "arg": "children",
+              "text": "\n    4 rooms are full or in a duel. Turn off Open rooms only to see them.",
+              "space": "\n    "
+            },
+            "\n  </EmptyState>\n);"
+          ]
+        },
+        "feedback-emptystate--text-only": {
+          "id": "feedback-emptystate--text-only",
+          "name": "Text Only",
+          "snippet": "const TextOnly = () => (\n  <EmptyState title=\"No rooms match.\" action={undefined}>\n    4 rooms are full or in a duel. Turn off Open rooms only to see them.\n  </EmptyState>\n);",
+          "template": [
+            "const TextOnly = () => (\n  <EmptyState",
+            {
+              "kind": "attr",
+              "arg": "title",
+              "text": " title=\"No rooms match.\"",
+              "space": " "
+            },
+            {
+              "kind": "attr",
+              "arg": "action",
+              "text": " action={undefined}",
+              "space": " "
+            },
+            {
+              "kind": "attrs",
+              "spread": true,
+              "except": [
+                "title",
+                "action",
+                "children"
+              ],
+              "separator": " ",
+              "text": "",
+              "space": " "
+            },
+            ">",
+            {
+              "kind": "text",
+              "arg": "children",
+              "text": "\n    4 rooms are full or in a duel. Turn off Open rooms only to see them.",
+              "space": "\n    "
+            },
+            "\n  </EmptyState>\n);"
+          ]
+        },
+        "feedback-emptystate--panel": {
+          "id": "feedback-emptystate--panel",
+          "name": "Panel",
+          "snippet": "const Panel = () => (\n  <EmptyState\n    title=\"No rooms yet.\"\n    action={<Button>Create room</Button>}\n    variant=\"panel\"\n    media={CHARACTER}\n  >\n    Open the first one and share the link with your group.\n  </EmptyState>\n);",
+          "template": [
+            "const Panel = () => (\n  <EmptyState",
+            {
+              "kind": "attr",
+              "arg": "title",
+              "text": "\n    title=\"No rooms yet.\"",
+              "space": "\n    "
+            },
+            {
+              "kind": "attr",
+              "arg": "action",
+              "text": "\n    action={<Button>Create room</Button>}",
+              "space": "\n    "
+            },
+            {
+              "kind": "attr",
+              "arg": "variant",
+              "text": "\n    variant=\"panel\"",
+              "space": "\n    "
+            },
+            {
+              "kind": "attr",
+              "arg": "media",
+              "text": "\n    media={CHARACTER}",
+              "space": "\n    "
+            },
+            {
+              "kind": "attrs",
+              "spread": true,
+              "except": [
+                "title",
+                "action",
+                "variant",
+                "media",
+                "children"
+              ],
+              "separator": "\n    ",
+              "text": "",
+              "space": "\n    "
+            },
+            "\n  >",
+            {
+              "kind": "text",
+              "arg": "children",
+              "text": "\n    Open the first one and share the link with your group.",
+              "space": "\n    "
+            },
+            "\n  </EmptyState>\n);"
+          ]
+        },
+        "feedback-emptystate--panel-light": {
+          "id": "feedback-emptystate--panel-light",
+          "name": "Panel Light",
+          "snippet": "const PanelLight = () => (\n  <EmptyState\n    title=\"No rooms yet.\"\n    action={<Button>Create room</Button>}\n    variant=\"panel\"\n    media={CHARACTER}\n    theme=\"light\"\n  >\n    Open the first one and share the link with your group.\n  </EmptyState>\n);",
+          "template": [
+            "const PanelLight = () => (\n  <EmptyState",
+            {
+              "kind": "attr",
+              "arg": "title",
+              "text": "\n    title=\"No rooms yet.\"",
+              "space": "\n    "
+            },
+            {
+              "kind": "attr",
+              "arg": "action",
+              "text": "\n    action={<Button>Create room</Button>}",
+              "space": "\n    "
+            },
+            {
+              "kind": "attr",
+              "arg": "variant",
+              "text": "\n    variant=\"panel\"",
+              "space": "\n    "
+            },
+            {
+              "kind": "attr",
+              "arg": "media",
+              "text": "\n    media={CHARACTER}",
+              "space": "\n    "
+            },
+            {
+              "kind": "attr",
+              "arg": "theme",
+              "text": "\n    theme=\"light\"",
+              "space": "\n    "
+            },
+            {
+              "kind": "attrs",
+              "spread": true,
+              "except": [
+                "title",
+                "action",
+                "variant",
+                "media",
+                "theme",
+                "children"
+              ],
+              "separator": "\n    ",
+              "text": "",
+              "space": "\n    "
+            },
+            "\n  >",
+            {
+              "kind": "text",
+              "arg": "children",
+              "text": "\n    Open the first one and share the link with your group.",
+              "space": "\n    "
+            },
+            "\n  </EmptyState>\n);"
+          ]
+        },
+        "feedback-emptystate--compact": {
+          "id": "feedback-emptystate--compact",
+          "name": "Compact",
+          "snippet": "const Compact = () => (\n  <EmptyState\n    title=\"No decks yet.\"\n    action={<Button size=\"sm\">Build a deck</Button>}\n    variant=\"compact\"\n    media={CHARACTER}\n  >\n    Build one in the Deck Builder or import a list.\n  </EmptyState>\n);",
+          "template": [
+            "const Compact = () => (\n  <EmptyState",
+            {
+              "kind": "attr",
+              "arg": "title",
+              "text": "\n    title=\"No decks yet.\"",
+              "space": "\n    "
+            },
+            {
+              "kind": "attr",
+              "arg": "action",
+              "text": "\n    action={<Button size=\"sm\">Build a deck</Button>}",
+              "space": "\n    "
+            },
+            {
+              "kind": "attr",
+              "arg": "variant",
+              "text": "\n    variant=\"compact\"",
+              "space": "\n    "
+            },
+            {
+              "kind": "attr",
+              "arg": "media",
+              "text": "\n    media={CHARACTER}",
+              "space": "\n    "
+            },
+            {
+              "kind": "attrs",
+              "spread": true,
+              "except": [
+                "title",
+                "action",
+                "variant",
+                "media",
+                "children"
+              ],
+              "separator": "\n    ",
+              "text": "",
+              "space": "\n    "
+            },
+            "\n  >",
+            {
+              "kind": "text",
+              "arg": "children",
+              "text": "\n    Build one in the Deck Builder or import a list.",
+              "space": "\n    "
+            },
+            "\n  </EmptyState>\n);"
+          ]
+        }
+      }
+    }
+  },
+  "nonManifestStories": {}
+}

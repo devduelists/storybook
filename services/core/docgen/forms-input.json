@@ -1,0 +1,337 @@
+{
+  "components": {
+    "forms-input": {
+      "id": "forms-input",
+      "path": "./src/components/Input/Input.stories.tsx",
+      "name": "Input",
+      "description": "A labelled single-line field with an optional hint and error. `type` picks the native input type, `mono` the mono face, `action` a button inside its right end. With `maxLength` it shows a live counter under it.",
+      "jsDocTags": {
+        "example": [
+          "```tsx\n<Input label=\"Room code\" mono maxLength={6} error={error} />\n```"
+        ]
+      },
+      "reactComponentMeta": {
+        "displayName": "Input",
+        "exportName": "Input",
+        "filePath": "src/components/Input/Input.tsx",
+        "props": {
+          "label": {
+            "name": "label",
+            "required": true,
+            "type": {
+              "name": "ReactNode"
+            },
+            "description": "Visible label. Required: never rely on a placeholder alone.",
+            "defaultValue": null,
+            "parent": {
+              "name": "InputProps",
+              "fileName": "src/components/Input/Input.tsx"
+            },
+            "declarations": [
+              {
+                "name": "InputProps",
+                "fileName": "src/components/Input/Input.tsx"
+              }
+            ]
+          },
+          "hint": {
+            "name": "hint",
+            "required": false,
+            "type": {
+              "name": "ReactNode"
+            },
+            "description": "Help text under the label, linked by aria-describedby.",
+            "defaultValue": null,
+            "parent": {
+              "name": "InputProps",
+              "fileName": "src/components/Input/Input.tsx"
+            },
+            "declarations": [
+              {
+                "name": "InputProps",
+                "fileName": "src/components/Input/Input.tsx"
+              }
+            ]
+          },
+          "error": {
+            "name": "error",
+            "required": false,
+            "type": {
+              "name": "ReactNode"
+            },
+            "description": "Error message. Sets aria-invalid, a danger border and \"Error:\" before the text.",
+            "defaultValue": null,
+            "parent": {
+              "name": "InputProps",
+              "fileName": "src/components/Input/Input.tsx"
+            },
+            "declarations": [
+              {
+                "name": "InputProps",
+                "fileName": "src/components/Input/Input.tsx"
+              }
+            ]
+          },
+          "required": {
+            "name": "required",
+            "required": false,
+            "type": {
+              "name": "boolean"
+            },
+            "description": "Appends \"(required)\" to the label and sets the native attribute.",
+            "defaultValue": null,
+            "parent": {
+              "name": "InputProps",
+              "fileName": "src/components/Input/Input.tsx"
+            },
+            "declarations": [
+              {
+                "name": "InputProps",
+                "fileName": "src/components/Input/Input.tsx"
+              }
+            ]
+          },
+          "requiredMark": {
+            "name": "requiredMark",
+            "required": false,
+            "type": {
+              "name": "enum",
+              "raw": "\"text\" | \"none\"",
+              "value": [
+                {
+                  "value": "\"text\""
+                },
+                {
+                  "value": "\"none\""
+                }
+              ]
+            },
+            "description": "`none` hides the visible \"(required)\" when every field of the form is required.",
+            "defaultValue": null,
+            "parent": {
+              "name": "InputProps",
+              "fileName": "src/components/Input/Input.tsx"
+            },
+            "declarations": [
+              {
+                "name": "InputProps",
+                "fileName": "src/components/Input/Input.tsx"
+              }
+            ]
+          },
+          "action": {
+            "name": "action",
+            "required": false,
+            "type": {
+              "name": "ReactNode"
+            },
+            "description": "A control inside the field, at its right end: an `InputButton` (an icon or a short word with an `onClick`) or a small `Button`. The text never runs under it.",
+            "defaultValue": null,
+            "parent": {
+              "name": "InputProps",
+              "fileName": "src/components/Input/Input.tsx"
+            },
+            "declarations": [
+              {
+                "name": "InputProps",
+                "fileName": "src/components/Input/Input.tsx"
+              }
+            ]
+          },
+          "mono": {
+            "name": "mono",
+            "required": false,
+            "type": {
+              "name": "boolean"
+            },
+            "description": "Sets the value in the mono face: codes, hosts, numbers, anything copied exactly.",
+            "defaultValue": null,
+            "parent": {
+              "name": "InputProps",
+              "fileName": "src/components/Input/Input.tsx"
+            },
+            "declarations": [
+              {
+                "name": "InputProps",
+                "fileName": "src/components/Input/Input.tsx"
+              }
+            ]
+          },
+          "type": {
+            "name": "type",
+            "required": false,
+            "type": {
+              "name": "HTMLInputTypeAttribute | undefined"
+            },
+            "description": "The native input type. `number` hides the browser's spinner arrows; the arrow keys still step the value.",
+            "defaultValue": {
+              "value": "\"text\""
+            },
+            "parent": {
+              "name": "InputProps",
+              "fileName": "src/components/Input/Input.tsx"
+            },
+            "declarations": [
+              {
+                "name": "InputProps",
+                "fileName": "src/components/Input/Input.tsx"
+              }
+            ]
+          },
+          "ref": {
+            "name": "ref",
+            "required": false,
+            "type": {
+              "name": "Ref<HTMLInputElement> | undefined"
+            },
+            "description": "Forwarded to the native `<input>`.",
+            "defaultValue": null,
+            "parent": {
+              "name": "InputProps",
+              "fileName": "src/components/Input/Input.tsx"
+            },
+            "declarations": [
+              {
+                "name": "InputProps",
+                "fileName": "src/components/Input/Input.tsx"
+              }
+            ]
+          }
+        }
+      },
+      "argTypes": {
+        "label": {
+          "name": "label",
+          "description": "Visible label. Required: never rely on a placeholder alone.",
+          "type": {
+            "required": true,
+            "name": "other",
+            "value": "ReactNode"
+          },
+          "table": {
+            "type": {
+              "summary": "ReactNode"
+            }
+          }
+        },
+        "hint": {
+          "name": "hint",
+          "description": "Help text under the label, linked by aria-describedby.",
+          "type": {
+            "required": false,
+            "name": "other",
+            "value": "ReactNode"
+          },
+          "table": {
+            "type": {
+              "summary": "ReactNode"
+            }
+          }
+        },
+        "error": {
+          "name": "error",
+          "description": "Error message. Sets aria-invalid, a danger border and \"Error:\" before the text.",
+          "type": {
+            "required": false,
+            "name": "other",
+            "value": "ReactNode"
+          },
+          "table": {
+            "type": {
+              "summary": "ReactNode"
+            }
+          }
+        },
+        "required": {
+          "name": "required",
+          "description": "Appends \"(required)\" to the label and sets the native attribute.",
+          "type": {
+            "required": false,
+            "name": "boolean"
+          },
+          "table": {
+            "type": {
+              "summary": "boolean"
+            }
+          }
+        },
+        "requiredMark": {
+          "name": "requiredMark",
+          "description": "`none` hides the visible \"(required)\" when every field of the form is required.",
+          "type": {
+            "required": false,
+            "raw": "\"text\" | \"none\"",
+            "name": "enum",
+            "value": [
+              "text",
+              "none"
+            ]
+          },
+          "table": {
+            "type": {
+              "summary": "\"text\" | \"none\""
+            }
+          }
+        },
+        "action": {
+          "name": "action",
+          "description": "A control inside the field, at its right end: an `InputButton` (an icon or a short word with an `onClick`) or a small `Button`. The text never runs under it.",
+          "type": {
+            "required": false,
+            "name": "other",
+            "value": "ReactNode"
+          },
+          "table": {
+            "type": {
+              "summary": "ReactNode"
+            }
+          }
+        },
+        "mono": {
+          "name": "mono",
+          "description": "Sets the value in the mono face: codes, hosts, numbers, anything copied exactly.",
+          "type": {
+            "required": false,
+            "name": "boolean"
+          },
+          "table": {
+            "type": {
+              "summary": "boolean"
+            }
+          }
+        },
+        "type": {
+          "name": "type",
+          "description": "The native input type. `number` hides the browser's spinner arrows; the arrow keys still step the value.",
+          "type": {
+            "required": false,
+            "name": "other",
+            "value": "HTMLInputTypeAttribute | undefined"
+          },
+          "table": {
+            "type": {
+              "summary": "HTMLInputTypeAttribute | undefined"
+            },
+            "defaultValue": {
+              "summary": "\"text\""
+            }
+          }
+        },
+        "ref": {
+          "name": "ref",
+          "description": "Forwarded to the native `<input>`.",
+          "type": {
+            "required": false,
+            "name": "other",
+            "value": "Ref<HTMLInputElement> | undefined"
+          },
+          "table": {
+            "type": {
+              "summary": "Ref<HTMLInputElement> | undefined"
+            }
+          }
+        }
+      }
+    }
+  }
+}

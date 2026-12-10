@@ -1,0 +1,301 @@
+{
+  "components": {
+    "lists-listrow": {
+      "id": "lists-listrow",
+      "path": "./src/components/ListRow/ListRow.stories.tsx",
+      "name": "ListRow",
+      "description": "One row of a list: title, mono meta, action on the right.",
+      "jsDocTags": {
+        "example": [
+          "```tsx\n<ul>\n  <ListRow title=\"Friday locals\" meta=\"kaiba · 1/2\" action={<Button size=\"sm\">Join</Button>} />\n</ul>\n```"
+        ]
+      },
+      "reactComponentMeta": {
+        "displayName": "ListRow",
+        "exportName": "ListRow",
+        "filePath": "src/components/ListRow/ListRow.tsx",
+        "props": {
+          "lead": {
+            "name": "lead",
+            "required": false,
+            "type": {
+              "name": "ReactNode"
+            },
+            "description": "Something before the text, such as large Seats.",
+            "defaultValue": null,
+            "parent": {
+              "name": "ListRowProps",
+              "fileName": "src/components/ListRow/ListRow.tsx"
+            },
+            "declarations": [
+              {
+                "name": "ListRowProps",
+                "fileName": "src/components/ListRow/ListRow.tsx"
+              }
+            ]
+          },
+          "note": {
+            "name": "note",
+            "required": false,
+            "type": {
+              "name": "ReactNode"
+            },
+            "description": "A third line for what the server said about this row.",
+            "defaultValue": null,
+            "parent": {
+              "name": "ListRowProps",
+              "fileName": "src/components/ListRow/ListRow.tsx"
+            },
+            "declarations": [
+              {
+                "name": "ListRowProps",
+                "fileName": "src/components/ListRow/ListRow.tsx"
+              }
+            ]
+          },
+          "fixedAction": {
+            "name": "fixedAction",
+            "required": false,
+            "type": {
+              "name": "boolean"
+            },
+            "description": "Gives the action a fixed column (`row-action-w`).",
+            "defaultValue": {
+              "value": "false"
+            },
+            "parent": {
+              "name": "ListRowProps",
+              "fileName": "src/components/ListRow/ListRow.tsx"
+            },
+            "declarations": [
+              {
+                "name": "ListRowProps",
+                "fileName": "src/components/ListRow/ListRow.tsx"
+              }
+            ]
+          },
+          "title": {
+            "name": "title",
+            "required": true,
+            "type": {
+              "name": "ReactNode"
+            },
+            "description": "The row's name.",
+            "defaultValue": null,
+            "parent": {
+              "name": "ListRowProps",
+              "fileName": "src/components/ListRow/ListRow.tsx"
+            },
+            "declarations": [
+              {
+                "name": "ListRowProps",
+                "fileName": "src/components/ListRow/ListRow.tsx"
+              }
+            ]
+          },
+          "meta": {
+            "name": "meta",
+            "required": false,
+            "type": {
+              "name": "ReactNode"
+            },
+            "description": "Mono line under the title: host, Seats, status.",
+            "defaultValue": null,
+            "parent": {
+              "name": "ListRowProps",
+              "fileName": "src/components/ListRow/ListRow.tsx"
+            },
+            "declarations": [
+              {
+                "name": "ListRowProps",
+                "fileName": "src/components/ListRow/ListRow.tsx"
+              }
+            ]
+          },
+          "action": {
+            "name": "action",
+            "required": false,
+            "type": {
+              "name": "ReactNode"
+            },
+            "description": "A Button or Link on the right.",
+            "defaultValue": null,
+            "parent": {
+              "name": "ListRowProps",
+              "fileName": "src/components/ListRow/ListRow.tsx"
+            },
+            "declarations": [
+              {
+                "name": "ListRowProps",
+                "fileName": "src/components/ListRow/ListRow.tsx"
+              }
+            ]
+          },
+          "muted": {
+            "name": "muted",
+            "required": false,
+            "type": {
+              "name": "boolean"
+            },
+            "description": "Dims the row for items that cannot be acted on (full, in duel).",
+            "defaultValue": {
+              "value": "false"
+            },
+            "parent": {
+              "name": "ListRowProps",
+              "fileName": "src/components/ListRow/ListRow.tsx"
+            },
+            "declarations": [
+              {
+                "name": "ListRowProps",
+                "fileName": "src/components/ListRow/ListRow.tsx"
+              }
+            ]
+          },
+          "as": {
+            "name": "as",
+            "required": false,
+            "type": {
+              "name": "ElementType | undefined"
+            },
+            "description": "Element to render: with `li`, wrap rows in a `<ul>`.",
+            "defaultValue": {
+              "value": "\"li\""
+            },
+            "parent": {
+              "name": "ListRowProps",
+              "fileName": "src/components/ListRow/ListRow.tsx"
+            },
+            "declarations": [
+              {
+                "name": "ListRowProps",
+                "fileName": "src/components/ListRow/ListRow.tsx"
+              }
+            ]
+          }
+        }
+      },
+      "argTypes": {
+        "lead": {
+          "name": "lead",
+          "description": "Something before the text, such as large Seats.",
+          "type": {
+            "required": false,
+            "name": "other",
+            "value": "ReactNode"
+          },
+          "table": {
+            "type": {
+              "summary": "ReactNode"
+            }
+          }
+        },
+        "note": {
+          "name": "note",
+          "description": "A third line for what the server said about this row.",
+          "type": {
+            "required": false,
+            "name": "other",
+            "value": "ReactNode"
+          },
+          "table": {
+            "type": {
+              "summary": "ReactNode"
+            }
+          }
+        },
+        "fixedAction": {
+          "name": "fixedAction",
+          "description": "Gives the action a fixed column (`row-action-w`).",
+          "type": {
+            "required": false,
+            "name": "boolean"
+          },
+          "table": {
+            "type": {
+              "summary": "boolean"
+            },
+            "defaultValue": {
+              "summary": "false"
+            }
+          }
+        },
+        "title": {
+          "name": "title",
+          "description": "The row's name.",
+          "type": {
+            "required": true,
+            "name": "other",
+            "value": "ReactNode"
+          },
+          "table": {
+            "type": {
+              "summary": "ReactNode"
+            }
+          }
+        },
+        "meta": {
+          "name": "meta",
+          "description": "Mono line under the title: host, Seats, status.",
+          "type": {
+            "required": false,
+            "name": "other",
+            "value": "ReactNode"
+          },
+          "table": {
+            "type": {
+              "summary": "ReactNode"
+            }
+          }
+        },
+        "action": {
+          "name": "action",
+          "description": "A Button or Link on the right.",
+          "type": {
+            "required": false,
+            "name": "other",
+            "value": "ReactNode"
+          },
+          "table": {
+            "type": {
+              "summary": "ReactNode"
+            }
+          }
+        },
+        "muted": {
+          "name": "muted",
+          "description": "Dims the row for items that cannot be acted on (full, in duel).",
+          "type": {
+            "required": false,
+            "name": "boolean"
+          },
+          "table": {
+            "type": {
+              "summary": "boolean"
+            },
+            "defaultValue": {
+              "summary": "false"
+            }
+          }
+        },
+        "as": {
+          "name": "as",
+          "description": "Element to render: with `li`, wrap rows in a `<ul>`.",
+          "type": {
+            "required": false,
+            "name": "other",
+            "value": "ElementType | undefined"
+          },
+          "table": {
+            "type": {
+              "summary": "ElementType | undefined"
+            },
+            "defaultValue": {
+              "summary": "\"li\""
+            }
+          }
+        }
+      }
+    }
+  }
+}

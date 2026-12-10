@@ -1,0 +1,226 @@
+{
+  "components": {
+    "feedback-chat": {
+      "id": "feedback-chat",
+      "name": "Chat",
+      "path": "./src/components/Chat/Chat.stories.tsx",
+      "import": "import { Chat } from '@devduelists/ds';",
+      "stories": {
+        "feedback-chat--default": {
+          "id": "feedback-chat--default",
+          "name": "Default",
+          "snippet": "const Default = () => (\n  <Chat\n    messages={[\n      { id: \"1\", author: \"loop_bound\", text: \"Ready when you are.\" },\n      { id: \"2\", author: \"friday_dev\", text: \"Siding in two cards, one minute.\", self: true },\n      { id: \"3\", author: \"loop_bound\", text: \"No rush. Best of 3?\" },\n      { id: \"4\", author: \"friday_dev\", text: \"Best of 3. Good luck.\", self: true },\n    ]}\n    className=\"ds:w-[360px] ds:h-[360px]\"\n  />\n);",
+          "template": [
+            "const Default = () => (\n  <Chat",
+            {
+              "kind": "attr",
+              "arg": "messages",
+              "text": "\n    messages={[\n      { id: \"1\", author: \"loop_bound\", text: \"Ready when you are.\" },\n      { id: \"2\", author: \"friday_dev\", text: \"Siding in two cards, one minute.\", self: true },\n      { id: \"3\", author: \"loop_bound\", text: \"No rush. Best of 3?\" },\n      { id: \"4\", author: \"friday_dev\", text: \"Best of 3. Good luck.\", self: true },\n    ]}",
+              "space": "\n    "
+            },
+            {
+              "kind": "attr",
+              "arg": "className",
+              "text": "\n    className=\"ds:w-[360px] ds:h-[360px]\"",
+              "space": "\n    "
+            },
+            {
+              "kind": "attrs",
+              "spread": true,
+              "except": [
+                "messages",
+                "className"
+              ],
+              "separator": "\n    ",
+              "text": "",
+              "space": "\n    "
+            },
+            "\n  />\n);"
+          ]
+        },
+        "feedback-chat--empty": {
+          "id": "feedback-chat--empty",
+          "name": "Empty",
+          "snippet": "const Empty = () => (\n  <Chat messages={[]} className=\"ds:w-[360px] ds:h-[360px]\" />\n);",
+          "template": [
+            "const Empty = () => (\n  <Chat",
+            {
+              "kind": "attr",
+              "arg": "messages",
+              "text": " messages={[]}",
+              "space": " "
+            },
+            {
+              "kind": "attr",
+              "arg": "className",
+              "text": " className=\"ds:w-[360px] ds:h-[360px]\"",
+              "space": " "
+            },
+            {
+              "kind": "attrs",
+              "spread": true,
+              "except": [
+                "messages",
+                "className"
+              ],
+              "separator": " ",
+              "text": "",
+              "space": " "
+            },
+            " />\n);"
+          ]
+        },
+        "feedback-chat--disconnected": {
+          "id": "feedback-chat--disconnected",
+          "name": "Disconnected",
+          "snippet": "const Disconnected = () => (\n  <Chat\n    messages={[\n      { id: \"1\", author: \"loop_bound\", text: \"Ready when you are.\" },\n      { id: \"2\", author: \"friday_dev\", text: \"Siding in two cards, one minute.\", self: true },\n      { id: \"3\", author: \"loop_bound\", text: \"No rush. Best of 3?\" },\n      { id: \"4\", author: \"friday_dev\", text: \"Best of 3. Good luck.\", self: true },\n    ]}\n    className=\"ds:w-[360px] ds:h-[360px]\"\n    disabled\n    placeholder=\"Reconnecting to the room\"\n  />\n);",
+          "template": [
+            "const Disconnected = () => (\n  <Chat",
+            {
+              "kind": "attr",
+              "arg": "messages",
+              "text": "\n    messages={[\n      { id: \"1\", author: \"loop_bound\", text: \"Ready when you are.\" },\n      { id: \"2\", author: \"friday_dev\", text: \"Siding in two cards, one minute.\", self: true },\n      { id: \"3\", author: \"loop_bound\", text: \"No rush. Best of 3?\" },\n      { id: \"4\", author: \"friday_dev\", text: \"Best of 3. Good luck.\", self: true },\n    ]}",
+              "space": "\n    "
+            },
+            {
+              "kind": "attr",
+              "arg": "className",
+              "text": "\n    className=\"ds:w-[360px] ds:h-[360px]\"",
+              "space": "\n    "
+            },
+            {
+              "kind": "attr",
+              "arg": "disabled",
+              "text": "\n    disabled",
+              "space": "\n    "
+            },
+            {
+              "kind": "attr",
+              "arg": "placeholder",
+              "text": "\n    placeholder=\"Reconnecting to the room\"",
+              "space": "\n    "
+            },
+            {
+              "kind": "attrs",
+              "spread": true,
+              "except": [
+                "messages",
+                "className",
+                "disabled",
+                "placeholder"
+              ],
+              "separator": "\n    ",
+              "text": "",
+              "space": "\n    "
+            },
+            "\n  />\n);"
+          ]
+        },
+        "feedback-chat--with-error": {
+          "id": "feedback-chat--with-error",
+          "name": "With Error",
+          "snippet": "const WithError = () => (\n  <Chat\n    messages={[\n      { id: \"1\", author: \"loop_bound\", text: \"Ready when you are.\" },\n      { id: \"2\", author: \"friday_dev\", text: \"Siding in two cards, one minute.\", self: true },\n      { id: \"3\", author: \"loop_bound\", text: \"No rush. Best of 3?\" },\n      { id: \"4\", author: \"friday_dev\", text: \"Best of 3. Good luck.\", self: true },\n    ]}\n    className=\"ds:w-[360px] ds:h-[360px]\"\n    error=\"The message did not send. Check your connection and press Send again.\"\n  />\n);",
+          "template": [
+            "const WithError = () => (\n  <Chat",
+            {
+              "kind": "attr",
+              "arg": "messages",
+              "text": "\n    messages={[\n      { id: \"1\", author: \"loop_bound\", text: \"Ready when you are.\" },\n      { id: \"2\", author: \"friday_dev\", text: \"Siding in two cards, one minute.\", self: true },\n      { id: \"3\", author: \"loop_bound\", text: \"No rush. Best of 3?\" },\n      { id: \"4\", author: \"friday_dev\", text: \"Best of 3. Good luck.\", self: true },\n    ]}",
+              "space": "\n    "
+            },
+            {
+              "kind": "attr",
+              "arg": "className",
+              "text": "\n    className=\"ds:w-[360px] ds:h-[360px]\"",
+              "space": "\n    "
+            },
+            {
+              "kind": "attr",
+              "arg": "error",
+              "text": "\n    error=\"The message did not send. Check your connection and press Send again.\"",
+              "space": "\n    "
+            },
+            {
+              "kind": "attrs",
+              "spread": true,
+              "except": [
+                "messages",
+                "className",
+                "error"
+              ],
+              "separator": "\n    ",
+              "text": "",
+              "space": "\n    "
+            },
+            "\n  />\n);"
+          ]
+        },
+        "feedback-chat--long-log": {
+          "id": "feedback-chat--long-log",
+          "name": "Long Log",
+          "snippet": "const LongLog = () => (\n  <Chat\n    messages={Array.from({ length: 24 }, (_, i) => ({\n      id: String(i),\n      author: i % 2 ? \"friday_dev\" : \"loop_bound\",\n      text: i % 2 ? \"Your turn.\" : \"Passing to battle phase.\",\n      self: i % 2 === 1,\n    }))}\n    className=\"ds:w-[360px] ds:h-[360px]\"\n  />\n);",
+          "template": [
+            "const LongLog = () => (\n  <Chat",
+            {
+              "kind": "attr",
+              "arg": "messages",
+              "text": "\n    messages={Array.from({ length: 24 }, (_, i) => ({\n      id: String(i),\n      author: i % 2 ? \"friday_dev\" : \"loop_bound\",\n      text: i % 2 ? \"Your turn.\" : \"Passing to battle phase.\",\n      self: i % 2 === 1,\n    }))}",
+              "space": "\n    "
+            },
+            {
+              "kind": "attr",
+              "arg": "className",
+              "text": "\n    className=\"ds:w-[360px] ds:h-[360px]\"",
+              "space": "\n    "
+            },
+            {
+              "kind": "attrs",
+              "spread": true,
+              "except": [
+                "messages",
+                "className"
+              ],
+              "separator": "\n    ",
+              "text": "",
+              "space": "\n    "
+            },
+            "\n  />\n);"
+          ]
+        },
+        "feedback-chat--interactive": {
+          "id": "feedback-chat--interactive",
+          "name": "Interactive",
+          "snippet": "const Interactive = () => <InteractiveChat\n  messages={[\n    { id: \"1\", author: \"loop_bound\", text: \"Ready when you are.\" },\n    { id: \"2\", author: \"friday_dev\", text: \"Siding in two cards, one minute.\", self: true },\n    { id: \"3\", author: \"loop_bound\", text: \"No rush. Best of 3?\" },\n    { id: \"4\", author: \"friday_dev\", text: \"Best of 3. Good luck.\", self: true },\n  ]}\n  className=\"ds:w-[360px] ds:h-[360px]\"\n/>;",
+          "template": [
+            "const Interactive = () => <InteractiveChat",
+            {
+              "kind": "attr",
+              "arg": "messages",
+              "text": "\n  messages={[\n    { id: \"1\", author: \"loop_bound\", text: \"Ready when you are.\" },\n    { id: \"2\", author: \"friday_dev\", text: \"Siding in two cards, one minute.\", self: true },\n    { id: \"3\", author: \"loop_bound\", text: \"No rush. Best of 3?\" },\n    { id: \"4\", author: \"friday_dev\", text: \"Best of 3. Good luck.\", self: true },\n  ]}",
+              "space": "\n  "
+            },
+            {
+              "kind": "attr",
+              "arg": "className",
+              "text": "\n  className=\"ds:w-[360px] ds:h-[360px]\"",
+              "space": "\n  "
+            },
+            {
+              "kind": "attrs",
+              "spread": true,
+              "except": [
+                "messages",
+                "className"
+              ],
+              "separator": "\n  ",
+              "text": "",
+              "space": "\n  "
+            },
+            "\n/>;"
+          ]
+        }
+      }
+    }
+  },
+  "nonManifestStories": {}
+}

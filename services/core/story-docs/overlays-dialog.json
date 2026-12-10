@@ -1,0 +1,322 @@
+{
+  "components": {
+    "overlays-dialog": {
+      "id": "overlays-dialog",
+      "name": "Dialog",
+      "path": "./src/components/Dialog/Dialog.stories.tsx",
+      "import": "import { ActionBar, Banner, Button, Dialog, Input } from '@devduelists/ds';",
+      "stories": {
+        "overlays-dialog--default": {
+          "id": "overlays-dialog--default",
+          "name": "Default",
+          "snippet": "const Default = () => <DialogDemo\n  open\n  title=\"Create a room.\"\n  onClose={() => {}}\n/>;",
+          "template": [
+            "const Default = () => <DialogDemo",
+            {
+              "kind": "attr",
+              "arg": "open",
+              "text": "\n  open",
+              "space": "\n  "
+            },
+            {
+              "kind": "attr",
+              "arg": "title",
+              "text": "\n  title=\"Create a room.\"",
+              "space": "\n  "
+            },
+            {
+              "kind": "attr",
+              "arg": "onClose",
+              "text": "\n  onClose={() => {}}",
+              "space": "\n  "
+            },
+            {
+              "kind": "attrs",
+              "spread": true,
+              "except": [
+                "open",
+                "title",
+                "onClose"
+              ],
+              "separator": "\n  ",
+              "text": "",
+              "space": "\n  "
+            },
+            "\n/>;"
+          ]
+        },
+        "overlays-dialog--busy": {
+          "id": "overlays-dialog--busy",
+          "name": "Busy",
+          "snippet": "const Busy = () => <DialogDemo\n  open\n  title=\"Create a room.\"\n  onClose={() => {}}\n  busy\n  cancelDisabled\n/>;",
+          "template": [
+            "const Busy = () => <DialogDemo",
+            {
+              "kind": "attr",
+              "arg": "open",
+              "text": "\n  open",
+              "space": "\n  "
+            },
+            {
+              "kind": "attr",
+              "arg": "title",
+              "text": "\n  title=\"Create a room.\"",
+              "space": "\n  "
+            },
+            {
+              "kind": "attr",
+              "arg": "onClose",
+              "text": "\n  onClose={() => {}}",
+              "space": "\n  "
+            },
+            {
+              "kind": "attr",
+              "arg": "busy",
+              "text": "\n  busy",
+              "space": "\n  "
+            },
+            {
+              "kind": "attr",
+              "arg": "cancelDisabled",
+              "text": "\n  cancelDisabled",
+              "space": "\n  "
+            },
+            {
+              "kind": "attrs",
+              "spread": true,
+              "except": [
+                "open",
+                "title",
+                "onClose",
+                "busy",
+                "cancelDisabled"
+              ],
+              "separator": "\n  ",
+              "text": "",
+              "space": "\n  "
+            },
+            "\n/>;"
+          ]
+        },
+        "overlays-dialog--with-server-error": {
+          "id": "overlays-dialog--with-server-error",
+          "name": "With Server Error",
+          "snippet": "const WithServerError = () => <DialogDemo\n  open title=\"Create a room.\" onClose={() => {}}\n  error=\"The server already has a room with that name. Pick another, then Create room.\"\n/>;",
+          "template": [
+            "const WithServerError = () => <DialogDemo",
+            {
+              "kind": "attr",
+              "arg": "open",
+              "text": "\n  open",
+              "space": "\n  "
+            },
+            {
+              "kind": "attr",
+              "arg": "title",
+              "text": " title=\"Create a room.\"",
+              "space": " "
+            },
+            {
+              "kind": "attr",
+              "arg": "onClose",
+              "text": " onClose={() => {}}",
+              "space": " "
+            },
+            {
+              "kind": "attrs",
+              "spread": true,
+              "except": [
+                "error",
+                "open",
+                "title",
+                "onClose"
+              ],
+              "separator": " ",
+              "text": "",
+              "space": " "
+            },
+            "\n  error=\"The server already has a room with that name. Pick another, then Create room.\"\n/>;"
+          ]
+        },
+        "overlays-dialog--wide": {
+          "id": "overlays-dialog--wide",
+          "name": "Wide",
+          "snippet": "const Wide = () => <DialogDemo\n  open\n  title=\"Create a room.\"\n  onClose={() => {}}\n  width={600}\n/>;",
+          "template": [
+            "const Wide = () => <DialogDemo",
+            {
+              "kind": "attr",
+              "arg": "open",
+              "text": "\n  open",
+              "space": "\n  "
+            },
+            {
+              "kind": "attr",
+              "arg": "title",
+              "text": "\n  title=\"Create a room.\"",
+              "space": "\n  "
+            },
+            {
+              "kind": "attr",
+              "arg": "onClose",
+              "text": "\n  onClose={() => {}}",
+              "space": "\n  "
+            },
+            {
+              "kind": "attr",
+              "arg": "width",
+              "text": "\n  width={600}",
+              "space": "\n  "
+            },
+            {
+              "kind": "attrs",
+              "spread": true,
+              "except": [
+                "open",
+                "title",
+                "onClose",
+                "width"
+              ],
+              "separator": "\n  ",
+              "text": "",
+              "space": "\n  "
+            },
+            "\n/>;"
+          ]
+        },
+        "overlays-dialog--custom-close-label": {
+          "id": "overlays-dialog--custom-close-label",
+          "name": "Custom Close Label",
+          "snippet": "const CustomCloseLabel = () => <DialogDemo\n  open\n  title=\"Create a room.\"\n  onClose={() => {}}\n  closeLabel=\"Cancel\"\n/>;",
+          "template": [
+            "const CustomCloseLabel = () => <DialogDemo",
+            {
+              "kind": "attr",
+              "arg": "open",
+              "text": "\n  open",
+              "space": "\n  "
+            },
+            {
+              "kind": "attr",
+              "arg": "title",
+              "text": "\n  title=\"Create a room.\"",
+              "space": "\n  "
+            },
+            {
+              "kind": "attr",
+              "arg": "onClose",
+              "text": "\n  onClose={() => {}}",
+              "space": "\n  "
+            },
+            {
+              "kind": "attr",
+              "arg": "closeLabel",
+              "text": "\n  closeLabel=\"Cancel\"",
+              "space": "\n  "
+            },
+            {
+              "kind": "attrs",
+              "spread": true,
+              "except": [
+                "open",
+                "title",
+                "onClose",
+                "closeLabel"
+              ],
+              "separator": "\n  ",
+              "text": "",
+              "space": "\n  "
+            },
+            "\n/>;"
+          ]
+        },
+        "overlays-dialog--full-screen": {
+          "id": "overlays-dialog--full-screen",
+          "name": "Full Screen",
+          "snippet": "const FullScreen = () => <FullScreenDemo\n  open\n  title=\"Create a room.\"\n  onClose={() => {}}\n  fullScreen\n/>;",
+          "template": [
+            "const FullScreen = () => <FullScreenDemo",
+            {
+              "kind": "attr",
+              "arg": "open",
+              "text": "\n  open",
+              "space": "\n  "
+            },
+            {
+              "kind": "attr",
+              "arg": "title",
+              "text": "\n  title=\"Create a room.\"",
+              "space": "\n  "
+            },
+            {
+              "kind": "attr",
+              "arg": "onClose",
+              "text": "\n  onClose={() => {}}",
+              "space": "\n  "
+            },
+            {
+              "kind": "attr",
+              "arg": "fullScreen",
+              "text": "\n  fullScreen",
+              "space": "\n  "
+            },
+            {
+              "kind": "attrs",
+              "spread": true,
+              "except": [
+                "open",
+                "title",
+                "onClose",
+                "fullScreen"
+              ],
+              "separator": "\n  ",
+              "text": "",
+              "space": "\n  "
+            },
+            "\n/>;"
+          ]
+        },
+        "overlays-dialog--closed": {
+          "id": "overlays-dialog--closed",
+          "name": "Closed",
+          "snippet": "const Closed = () => <DialogDemo\n  open={false}\n  title=\"Create a room.\"\n  onClose={() => {}}\n/>;",
+          "template": [
+            "const Closed = () => <DialogDemo",
+            {
+              "kind": "attr",
+              "arg": "open",
+              "text": "\n  open={false}",
+              "space": "\n  "
+            },
+            {
+              "kind": "attr",
+              "arg": "title",
+              "text": "\n  title=\"Create a room.\"",
+              "space": "\n  "
+            },
+            {
+              "kind": "attr",
+              "arg": "onClose",
+              "text": "\n  onClose={() => {}}",
+              "space": "\n  "
+            },
+            {
+              "kind": "attrs",
+              "spread": true,
+              "except": [
+                "open",
+                "title",
+                "onClose"
+              ],
+              "separator": "\n  ",
+              "text": "",
+              "space": "\n  "
+            },
+            "\n/>;"
+          ]
+        }
+      }
+    }
+  },
+  "nonManifestStories": {}
+}

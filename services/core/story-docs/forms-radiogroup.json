@@ -1,0 +1,564 @@
+{
+  "components": {
+    "forms-radiogroup": {
+      "id": "forms-radiogroup",
+      "name": "RadioGroup",
+      "path": "./src/components/RadioGroup/RadioGroup.stories.tsx",
+      "import": "import { RadioGroup } from '@devduelists/ds';\nimport { patchAvatar, loopAvatar } from '@/foundations/storyAssets';",
+      "stories": {
+        "forms-radiogroup--list": {
+          "id": "forms-radiogroup--list",
+          "name": "List",
+          "snippet": "const List = () => (\n  <RadioGroup\n    label=\"Who can join\"\n    options={[\n      { value: \"open\", label: \"Open room\", description: \"Anyone in the lobby can take a seat.\" },\n      { value: \"invite\", label: \"Invite only\", description: \"Share the room code with one player.\" },\n      {\n        value: \"watch\",\n        label: \"Watch only\",\n        description: \"Seats stay closed; spectators join.\",\n        disabled: true,\n      },\n    ]}\n    defaultValue=\"open\"\n  />\n);",
+          "template": [
+            "const List = () => (\n  <RadioGroup",
+            {
+              "kind": "attr",
+              "arg": "label",
+              "text": "\n    label=\"Who can join\"",
+              "space": "\n    "
+            },
+            {
+              "kind": "attr",
+              "arg": "options",
+              "text": "\n    options={[\n      { value: \"open\", label: \"Open room\", description: \"Anyone in the lobby can take a seat.\" },\n      { value: \"invite\", label: \"Invite only\", description: \"Share the room code with one player.\" },\n      {\n        value: \"watch\",\n        label: \"Watch only\",\n        description: \"Seats stay closed; spectators join.\",\n        disabled: true,\n      },\n    ]}",
+              "space": "\n    "
+            },
+            {
+              "kind": "attr",
+              "arg": "defaultValue",
+              "text": "\n    defaultValue=\"open\"",
+              "space": "\n    "
+            },
+            {
+              "kind": "attrs",
+              "spread": true,
+              "except": [
+                "label",
+                "options",
+                "defaultValue"
+              ],
+              "separator": "\n    ",
+              "text": "",
+              "space": "\n    "
+            },
+            "\n  />\n);"
+          ]
+        },
+        "forms-radiogroup--normal": {
+          "id": "forms-radiogroup--normal",
+          "name": "Normal",
+          "snippet": "const Normal = () => (\n  <RadioGroup\n    label=\"Who can join\"\n    options={[\n      { value: \"open\", label: \"Open room\", description: \"Anyone in the lobby can take a seat.\" },\n      { value: \"invite\", label: \"Invite only\", description: \"Share the room code with one player.\" },\n      {\n        value: \"watch\",\n        label: \"Watch only\",\n        description: \"Seats stay closed; spectators join.\",\n        disabled: true,\n      },\n    ]}\n    defaultValue=\"open\"\n    variant=\"normal\"\n  />\n);",
+          "template": [
+            "const Normal = () => (\n  <RadioGroup",
+            {
+              "kind": "attr",
+              "arg": "label",
+              "text": "\n    label=\"Who can join\"",
+              "space": "\n    "
+            },
+            {
+              "kind": "attr",
+              "arg": "options",
+              "text": "\n    options={[\n      { value: \"open\", label: \"Open room\", description: \"Anyone in the lobby can take a seat.\" },\n      { value: \"invite\", label: \"Invite only\", description: \"Share the room code with one player.\" },\n      {\n        value: \"watch\",\n        label: \"Watch only\",\n        description: \"Seats stay closed; spectators join.\",\n        disabled: true,\n      },\n    ]}",
+              "space": "\n    "
+            },
+            {
+              "kind": "attr",
+              "arg": "defaultValue",
+              "text": "\n    defaultValue=\"open\"",
+              "space": "\n    "
+            },
+            {
+              "kind": "attr",
+              "arg": "variant",
+              "text": "\n    variant=\"normal\"",
+              "space": "\n    "
+            },
+            {
+              "kind": "attrs",
+              "spread": true,
+              "except": [
+                "label",
+                "options",
+                "defaultValue",
+                "variant"
+              ],
+              "separator": "\n    ",
+              "text": "",
+              "space": "\n    "
+            },
+            "\n  />\n);"
+          ],
+          "description": "Ordinary round radio buttons, for a form that should look like any other form."
+        },
+        "forms-radiogroup--normal-disabled": {
+          "id": "forms-radiogroup--normal-disabled",
+          "name": "Normal Disabled",
+          "snippet": "const NormalDisabled = () => (\n  <RadioGroup\n    label=\"Who can join\"\n    options={[\n      { value: \"open\", label: \"Open room\", description: \"Anyone in the lobby can take a seat.\" },\n      { value: \"invite\", label: \"Invite only\", description: \"Share the room code with one player.\" },\n      {\n        value: \"watch\",\n        label: \"Watch only\",\n        description: \"Seats stay closed; spectators join.\",\n        disabled: true,\n      },\n    ]}\n    defaultValue=\"open\"\n    variant=\"normal\"\n    disabled\n  />\n);",
+          "template": [
+            "const NormalDisabled = () => (\n  <RadioGroup",
+            {
+              "kind": "attr",
+              "arg": "label",
+              "text": "\n    label=\"Who can join\"",
+              "space": "\n    "
+            },
+            {
+              "kind": "attr",
+              "arg": "options",
+              "text": "\n    options={[\n      { value: \"open\", label: \"Open room\", description: \"Anyone in the lobby can take a seat.\" },\n      { value: \"invite\", label: \"Invite only\", description: \"Share the room code with one player.\" },\n      {\n        value: \"watch\",\n        label: \"Watch only\",\n        description: \"Seats stay closed; spectators join.\",\n        disabled: true,\n      },\n    ]}",
+              "space": "\n    "
+            },
+            {
+              "kind": "attr",
+              "arg": "defaultValue",
+              "text": "\n    defaultValue=\"open\"",
+              "space": "\n    "
+            },
+            {
+              "kind": "attr",
+              "arg": "variant",
+              "text": "\n    variant=\"normal\"",
+              "space": "\n    "
+            },
+            {
+              "kind": "attr",
+              "arg": "disabled",
+              "text": "\n    disabled",
+              "space": "\n    "
+            },
+            {
+              "kind": "attrs",
+              "spread": true,
+              "except": [
+                "label",
+                "options",
+                "defaultValue",
+                "variant",
+                "disabled"
+              ],
+              "separator": "\n    ",
+              "text": "",
+              "space": "\n    "
+            },
+            "\n  />\n);"
+          ]
+        },
+        "forms-radiogroup--segmented": {
+          "id": "forms-radiogroup--segmented",
+          "name": "Segmented",
+          "snippet": "const Segmented = () => (\n  <RadioGroup\n    label=\"Match length\"\n    options={[\n      { value: \"single\", label: \"Single duel\" },\n      { value: \"bo3\", label: \"Best of 3\" },\n    ]}\n    defaultValue=\"single\"\n    variant=\"segmented\"\n    className=\"ds:w-[320px]\"\n  />\n);",
+          "template": [
+            "const Segmented = () => (\n  <RadioGroup",
+            {
+              "kind": "attr",
+              "arg": "label",
+              "text": "\n    label=\"Match length\"",
+              "space": "\n    "
+            },
+            {
+              "kind": "attr",
+              "arg": "options",
+              "text": "\n    options={[\n      { value: \"single\", label: \"Single duel\" },\n      { value: \"bo3\", label: \"Best of 3\" },\n    ]}",
+              "space": "\n    "
+            },
+            {
+              "kind": "attr",
+              "arg": "defaultValue",
+              "text": "\n    defaultValue=\"single\"",
+              "space": "\n    "
+            },
+            {
+              "kind": "attr",
+              "arg": "variant",
+              "text": "\n    variant=\"segmented\"",
+              "space": "\n    "
+            },
+            {
+              "kind": "attr",
+              "arg": "className",
+              "text": "\n    className=\"ds:w-[320px]\"",
+              "space": "\n    "
+            },
+            {
+              "kind": "attrs",
+              "spread": true,
+              "except": [
+                "label",
+                "options",
+                "defaultValue",
+                "variant",
+                "className"
+              ],
+              "separator": "\n    ",
+              "text": "",
+              "space": "\n    "
+            },
+            "\n  />\n);"
+          ]
+        },
+        "forms-radiogroup--tile": {
+          "id": "forms-radiogroup--tile",
+          "name": "Tile",
+          "snippet": "const Tile = () => (\n  <RadioGroup\n    label=\"Avatar\"\n    options={[\n      { value: \"patch\", label: \"Patch\", media: patchAvatar },\n      { value: \"loop\", label: \"Loop\", media: loopAvatar },\n    ]}\n    defaultValue=\"patch\"\n    variant=\"tile\"\n    className=\"ds:w-[360px]\"\n  />\n);",
+          "template": [
+            "const Tile = () => (\n  <RadioGroup",
+            {
+              "kind": "attr",
+              "arg": "label",
+              "text": "\n    label=\"Avatar\"",
+              "space": "\n    "
+            },
+            {
+              "kind": "attr",
+              "arg": "options",
+              "text": "\n    options={[\n      { value: \"patch\", label: \"Patch\", media: patchAvatar },\n      { value: \"loop\", label: \"Loop\", media: loopAvatar },\n    ]}",
+              "space": "\n    "
+            },
+            {
+              "kind": "attr",
+              "arg": "defaultValue",
+              "text": "\n    defaultValue=\"patch\"",
+              "space": "\n    "
+            },
+            {
+              "kind": "attr",
+              "arg": "variant",
+              "text": "\n    variant=\"tile\"",
+              "space": "\n    "
+            },
+            {
+              "kind": "attr",
+              "arg": "className",
+              "text": "\n    className=\"ds:w-[360px]\"",
+              "space": "\n    "
+            },
+            {
+              "kind": "attrs",
+              "spread": true,
+              "except": [
+                "label",
+                "options",
+                "defaultValue",
+                "variant",
+                "className"
+              ],
+              "separator": "\n    ",
+              "text": "",
+              "space": "\n    "
+            },
+            "\n  />\n);"
+          ]
+        },
+        "forms-radiogroup--many-tiles": {
+          "id": "forms-radiogroup--many-tiles",
+          "name": "Many Tiles",
+          "snippet": "const ManyTiles = () => (\n  <RadioGroup\n    label=\"Avatars\"\n    options={Array.from({ length: 24 }, (_, i) => ({\n      value: `avatar-${i + 1}`,\n      label: `${avatarNames[i % avatarNames.length]} ${Math.floor(i / avatarNames.length) + 1}`,\n      media: i % 2 === 0 ? patchAvatar : loopAvatar,\n    }))}\n    defaultValue=\"avatar-1\"\n    variant=\"tile\"\n    className=\"ds:w-[560px]\"\n  />\n);",
+          "template": [
+            "const ManyTiles = () => (\n  <RadioGroup",
+            {
+              "kind": "attr",
+              "arg": "label",
+              "text": "\n    label=\"Avatars\"",
+              "space": "\n    "
+            },
+            {
+              "kind": "attr",
+              "arg": "options",
+              "text": "\n    options={Array.from({ length: 24 }, (_, i) => ({\n      value: `avatar-${i + 1}`,\n      label: `${avatarNames[i % avatarNames.length]} ${Math.floor(i / avatarNames.length) + 1}`,\n      media: i % 2 === 0 ? patchAvatar : loopAvatar,\n    }))}",
+              "space": "\n    "
+            },
+            {
+              "kind": "attr",
+              "arg": "defaultValue",
+              "text": "\n    defaultValue=\"avatar-1\"",
+              "space": "\n    "
+            },
+            {
+              "kind": "attr",
+              "arg": "variant",
+              "text": "\n    variant=\"tile\"",
+              "space": "\n    "
+            },
+            {
+              "kind": "attr",
+              "arg": "className",
+              "text": "\n    className=\"ds:w-[560px]\"",
+              "space": "\n    "
+            },
+            {
+              "kind": "attrs",
+              "spread": true,
+              "except": [
+                "label",
+                "options",
+                "defaultValue",
+                "variant",
+                "className"
+              ],
+              "separator": "\n    ",
+              "text": "",
+              "space": "\n    "
+            },
+            "\n  />\n);"
+          ],
+          "warning": "Incomplete snippet: `avatarNames` could not be resolved statically."
+        },
+        "forms-radiogroup--hidden-label": {
+          "id": "forms-radiogroup--hidden-label",
+          "name": "Hidden Label",
+          "snippet": "const HiddenLabel = () => <section className=\"ds:flex ds:w-[560px] ds:flex-col ds:gap-12 ds:font-sans ds:text-text\">\n  <h2 className=\"ds:m-0 ds:text-heading\">Select an avatar.</h2>\n  <RadioGroup\n    label=\"Avatars\"\n    options={Array.from({ length: 24 }, (_, i) => ({\n      value: `avatar-${i + 1}`,\n      label: `${avatarNames[i % avatarNames.length]} ${Math.floor(i / avatarNames.length) + 1}`,\n      media: i % 2 === 0 ? patchAvatar : loopAvatar,\n    }))}\n    defaultValue=\"avatar-1\"\n    variant=\"tile\"\n    className={undefined}\n    hideLabel\n  />\n</section>;",
+          "template": [
+            "const HiddenLabel = () => <section className=\"ds:flex ds:w-[560px] ds:flex-col ds:gap-12 ds:font-sans ds:text-text\">\n  <h2 className=\"ds:m-0 ds:text-heading\">Select an avatar.</h2>\n  <RadioGroup",
+            {
+              "kind": "attr",
+              "arg": "label",
+              "text": "\n    label=\"Avatars\"",
+              "space": "\n    "
+            },
+            {
+              "kind": "attr",
+              "arg": "options",
+              "text": "\n    options={Array.from({ length: 24 }, (_, i) => ({\n      value: `avatar-${i + 1}`,\n      label: `${avatarNames[i % avatarNames.length]} ${Math.floor(i / avatarNames.length) + 1}`,\n      media: i % 2 === 0 ? patchAvatar : loopAvatar,\n    }))}",
+              "space": "\n    "
+            },
+            {
+              "kind": "attr",
+              "arg": "defaultValue",
+              "text": "\n    defaultValue=\"avatar-1\"",
+              "space": "\n    "
+            },
+            {
+              "kind": "attr",
+              "arg": "variant",
+              "text": "\n    variant=\"tile\"",
+              "space": "\n    "
+            },
+            {
+              "kind": "attr",
+              "arg": "className",
+              "text": "\n    className={undefined}",
+              "space": "\n    "
+            },
+            {
+              "kind": "attr",
+              "arg": "hideLabel",
+              "text": "\n    hideLabel",
+              "space": "\n    "
+            },
+            {
+              "kind": "attrs",
+              "spread": true,
+              "except": [
+                "label",
+                "options",
+                "defaultValue",
+                "variant",
+                "className",
+                "hideLabel"
+              ],
+              "separator": "\n    ",
+              "text": "",
+              "space": "\n    "
+            },
+            "\n  />\n</section>;"
+          ],
+          "warning": "Incomplete snippet: `avatarNames` could not be resolved statically."
+        },
+        "forms-radiogroup--nothing-chosen": {
+          "id": "forms-radiogroup--nothing-chosen",
+          "name": "Nothing Chosen",
+          "snippet": "const NothingChosen = () => (\n  <RadioGroup\n    label=\"Who can join\"\n    options={[\n      { value: \"open\", label: \"Open room\", description: \"Anyone in the lobby can take a seat.\" },\n      { value: \"invite\", label: \"Invite only\", description: \"Share the room code with one player.\" },\n      {\n        value: \"watch\",\n        label: \"Watch only\",\n        description: \"Seats stay closed; spectators join.\",\n        disabled: true,\n      },\n    ]}\n    defaultValue={undefined}\n  />\n);",
+          "template": [
+            "const NothingChosen = () => (\n  <RadioGroup",
+            {
+              "kind": "attr",
+              "arg": "label",
+              "text": "\n    label=\"Who can join\"",
+              "space": "\n    "
+            },
+            {
+              "kind": "attr",
+              "arg": "options",
+              "text": "\n    options={[\n      { value: \"open\", label: \"Open room\", description: \"Anyone in the lobby can take a seat.\" },\n      { value: \"invite\", label: \"Invite only\", description: \"Share the room code with one player.\" },\n      {\n        value: \"watch\",\n        label: \"Watch only\",\n        description: \"Seats stay closed; spectators join.\",\n        disabled: true,\n      },\n    ]}",
+              "space": "\n    "
+            },
+            {
+              "kind": "attr",
+              "arg": "defaultValue",
+              "text": "\n    defaultValue={undefined}",
+              "space": "\n    "
+            },
+            {
+              "kind": "attrs",
+              "spread": true,
+              "except": [
+                "label",
+                "options",
+                "defaultValue"
+              ],
+              "separator": "\n    ",
+              "text": "",
+              "space": "\n    "
+            },
+            "\n  />\n);"
+          ]
+        },
+        "forms-radiogroup--with-error": {
+          "id": "forms-radiogroup--with-error",
+          "name": "With Error",
+          "snippet": "const WithError = () => (\n  <RadioGroup\n    label=\"Who can join\"\n    options={[\n      { value: \"open\", label: \"Open room\", description: \"Anyone in the lobby can take a seat.\" },\n      { value: \"invite\", label: \"Invite only\", description: \"Share the room code with one player.\" },\n      {\n        value: \"watch\",\n        label: \"Watch only\",\n        description: \"Seats stay closed; spectators join.\",\n        disabled: true,\n      },\n    ]}\n    defaultValue={undefined}\n    error=\"Choose who can join, then Create room.\"\n  />\n);",
+          "template": [
+            "const WithError = () => (\n  <RadioGroup",
+            {
+              "kind": "attr",
+              "arg": "label",
+              "text": "\n    label=\"Who can join\"",
+              "space": "\n    "
+            },
+            {
+              "kind": "attr",
+              "arg": "options",
+              "text": "\n    options={[\n      { value: \"open\", label: \"Open room\", description: \"Anyone in the lobby can take a seat.\" },\n      { value: \"invite\", label: \"Invite only\", description: \"Share the room code with one player.\" },\n      {\n        value: \"watch\",\n        label: \"Watch only\",\n        description: \"Seats stay closed; spectators join.\",\n        disabled: true,\n      },\n    ]}",
+              "space": "\n    "
+            },
+            {
+              "kind": "attr",
+              "arg": "defaultValue",
+              "text": "\n    defaultValue={undefined}",
+              "space": "\n    "
+            },
+            {
+              "kind": "attr",
+              "arg": "error",
+              "text": "\n    error=\"Choose who can join, then Create room.\"",
+              "space": "\n    "
+            },
+            {
+              "kind": "attrs",
+              "spread": true,
+              "except": [
+                "label",
+                "options",
+                "defaultValue",
+                "error"
+              ],
+              "separator": "\n    ",
+              "text": "",
+              "space": "\n    "
+            },
+            "\n  />\n);"
+          ]
+        },
+        "forms-radiogroup--disabled": {
+          "id": "forms-radiogroup--disabled",
+          "name": "Disabled",
+          "snippet": "const Disabled = () => (\n  <RadioGroup\n    label=\"Who can join\"\n    options={[\n      { value: \"open\", label: \"Open room\", description: \"Anyone in the lobby can take a seat.\" },\n      { value: \"invite\", label: \"Invite only\", description: \"Share the room code with one player.\" },\n      {\n        value: \"watch\",\n        label: \"Watch only\",\n        description: \"Seats stay closed; spectators join.\",\n        disabled: true,\n      },\n    ]}\n    defaultValue=\"open\"\n    disabled\n  />\n);",
+          "template": [
+            "const Disabled = () => (\n  <RadioGroup",
+            {
+              "kind": "attr",
+              "arg": "label",
+              "text": "\n    label=\"Who can join\"",
+              "space": "\n    "
+            },
+            {
+              "kind": "attr",
+              "arg": "options",
+              "text": "\n    options={[\n      { value: \"open\", label: \"Open room\", description: \"Anyone in the lobby can take a seat.\" },\n      { value: \"invite\", label: \"Invite only\", description: \"Share the room code with one player.\" },\n      {\n        value: \"watch\",\n        label: \"Watch only\",\n        description: \"Seats stay closed; spectators join.\",\n        disabled: true,\n      },\n    ]}",
+              "space": "\n    "
+            },
+            {
+              "kind": "attr",
+              "arg": "defaultValue",
+              "text": "\n    defaultValue=\"open\"",
+              "space": "\n    "
+            },
+            {
+              "kind": "attr",
+              "arg": "disabled",
+              "text": "\n    disabled",
+              "space": "\n    "
+            },
+            {
+              "kind": "attrs",
+              "spread": true,
+              "except": [
+                "label",
+                "options",
+                "defaultValue",
+                "disabled"
+              ],
+              "separator": "\n    ",
+              "text": "",
+              "space": "\n    "
+            },
+            "\n  />\n);"
+          ]
+        },
+        "forms-radiogroup--segmented-disabled": {
+          "id": "forms-radiogroup--segmented-disabled",
+          "name": "Segmented Disabled",
+          "snippet": "const SegmentedDisabled = () => (\n  <RadioGroup\n    label=\"Match length\"\n    options={[\n      { value: \"single\", label: \"Single duel\" },\n      { value: \"bo3\", label: \"Best of 3\" },\n    ]}\n    defaultValue=\"single\"\n    variant=\"segmented\"\n    className=\"ds:w-[320px]\"\n    disabled\n  />\n);",
+          "template": [
+            "const SegmentedDisabled = () => (\n  <RadioGroup",
+            {
+              "kind": "attr",
+              "arg": "label",
+              "text": "\n    label=\"Match length\"",
+              "space": "\n    "
+            },
+            {
+              "kind": "attr",
+              "arg": "options",
+              "text": "\n    options={[\n      { value: \"single\", label: \"Single duel\" },\n      { value: \"bo3\", label: \"Best of 3\" },\n    ]}",
+              "space": "\n    "
+            },
+            {
+              "kind": "attr",
+              "arg": "defaultValue",
+              "text": "\n    defaultValue=\"single\"",
+              "space": "\n    "
+            },
+            {
+              "kind": "attr",
+              "arg": "variant",
+              "text": "\n    variant=\"segmented\"",
+              "space": "\n    "
+            },
+            {
+              "kind": "attr",
+              "arg": "className",
+              "text": "\n    className=\"ds:w-[320px]\"",
+              "space": "\n    "
+            },
+            {
+              "kind": "attr",
+              "arg": "disabled",
+              "text": "\n    disabled",
+              "space": "\n    "
+            },
+            {
+              "kind": "attrs",
+              "spread": true,
+              "except": [
+                "label",
+                "options",
+                "defaultValue",
+                "variant",
+                "className",
+                "disabled"
+              ],
+              "separator": "\n    ",
+              "text": "",
+              "space": "\n    "
+            },
+            "\n  />\n);"
+          ]
+        }
+      }
+    }
+  },
+  "nonManifestStories": {}
+}

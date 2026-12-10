@@ -1,0 +1,602 @@
+{
+  "components": {
+    "cards-cardface": {
+      "id": "cards-cardface",
+      "name": "CardFace",
+      "path": "./src/components/CardFace/CardFace.stories.tsx",
+      "import": "import { CardFace } from '@devduelists/ds';\nimport { loopPose } from '@/foundations/storyAssets';\nimport synchroFrame from '../../../public/assets/card/frames/SynchroFrame.webp';",
+      "stories": {
+        "cards-cardface--effect": {
+          "id": "cards-cardface--effect",
+          "name": "Effect",
+          "snippet": "const Effect = () => (\n  <CardFace\n    card={{\n      id: 1001,\n      alias: 0,\n      sameAs: 1001,\n      ot: 3,\n      category: 0,\n      type: 0x21,\n      atk: 2500,\n      def: 2000,\n      level: 7,\n      lscale: 0,\n      rscale: 0,\n      race: 0x2000,\n      attribute: 0x20,\n      setcodes: [],\n      name: \"Lint Dragon\",\n      desc: \"Once per turn: You can target 1 card your opponent controls; return it to the hand. If this card is sent to the Graveyard: draw 1 card.\",\n    }}\n    art={[]}\n    width={320}\n  />\n);",
+          "template": [
+            "const Effect = () => (\n  <CardFace",
+            {
+              "kind": "attr",
+              "arg": "card",
+              "text": "\n    card={{\n      id: 1001,\n      alias: 0,\n      sameAs: 1001,\n      ot: 3,\n      category: 0,\n      type: 0x21,\n      atk: 2500,\n      def: 2000,\n      level: 7,\n      lscale: 0,\n      rscale: 0,\n      race: 0x2000,\n      attribute: 0x20,\n      setcodes: [],\n      name: \"Lint Dragon\",\n      desc: \"Once per turn: You can target 1 card your opponent controls; return it to the hand. If this card is sent to the Graveyard: draw 1 card.\",\n    }}",
+              "space": "\n    "
+            },
+            {
+              "kind": "attr",
+              "arg": "art",
+              "text": "\n    art={[]}",
+              "space": "\n    "
+            },
+            {
+              "kind": "attr",
+              "arg": "width",
+              "text": "\n    width={320}",
+              "space": "\n    "
+            },
+            {
+              "kind": "attrs",
+              "spread": true,
+              "except": [
+                "card",
+                "art",
+                "width"
+              ],
+              "separator": "\n    ",
+              "text": "",
+              "space": "\n    "
+            },
+            "\n  />\n);"
+          ]
+        },
+        "cards-cardface--normal": {
+          "id": "cards-cardface--normal",
+          "name": "Normal",
+          "snippet": "const Normal = () => (\n  <CardFace\n    card={{\n      id: 1002,\n      alias: 0,\n      sameAs: 1001,\n      ot: 3,\n      category: 0,\n      type: 0x11,\n      atk: 1800,\n      def: 0,\n      level: 4,\n      lscale: 0,\n      rscale: 0,\n      race: 0x1000000,\n      attribute: 0x1,\n      setcodes: [],\n      name: \"Null Pointer\",\n      desc: \"It points at nothing, and it has done so with great confidence for years.\",\n    }}\n    art={[]}\n    width={320}\n  />\n);",
+          "template": [
+            "const Normal = () => (\n  <CardFace",
+            {
+              "kind": "attr",
+              "arg": "card",
+              "text": "\n    card={{\n      id: 1002,\n      alias: 0,\n      sameAs: 1001,\n      ot: 3,\n      category: 0,\n      type: 0x11,\n      atk: 1800,\n      def: 0,\n      level: 4,\n      lscale: 0,\n      rscale: 0,\n      race: 0x1000000,\n      attribute: 0x1,\n      setcodes: [],\n      name: \"Null Pointer\",\n      desc: \"It points at nothing, and it has done so with great confidence for years.\",\n    }}",
+              "space": "\n    "
+            },
+            {
+              "kind": "attr",
+              "arg": "art",
+              "text": "\n    art={[]}",
+              "space": "\n    "
+            },
+            {
+              "kind": "attr",
+              "arg": "width",
+              "text": "\n    width={320}",
+              "space": "\n    "
+            },
+            {
+              "kind": "attrs",
+              "spread": true,
+              "except": [
+                "card",
+                "art",
+                "width"
+              ],
+              "separator": "\n    ",
+              "text": "",
+              "space": "\n    "
+            },
+            "\n  />\n);"
+          ]
+        },
+        "cards-cardface--spell": {
+          "id": "cards-cardface--spell",
+          "name": "Spell",
+          "snippet": "const Spell = () => (\n  <CardFace\n    card={{\n      id: 1003,\n      alias: 0,\n      sameAs: 1001,\n      ot: 3,\n      category: 0,\n      type: 0x10002,\n      atk: 2500,\n      def: 2000,\n      level: 0,\n      lscale: 0,\n      rscale: 0,\n      race: 0,\n      attribute: 0,\n      setcodes: [],\n      name: \"Hotfix\",\n      desc: \"Target 1 monster on the field; it gains 800 ATK until the end of this turn.\",\n    }}\n    art={[]}\n    width={320}\n  />\n);",
+          "template": [
+            "const Spell = () => (\n  <CardFace",
+            {
+              "kind": "attr",
+              "arg": "card",
+              "text": "\n    card={{\n      id: 1003,\n      alias: 0,\n      sameAs: 1001,\n      ot: 3,\n      category: 0,\n      type: 0x10002,\n      atk: 2500,\n      def: 2000,\n      level: 0,\n      lscale: 0,\n      rscale: 0,\n      race: 0,\n      attribute: 0,\n      setcodes: [],\n      name: \"Hotfix\",\n      desc: \"Target 1 monster on the field; it gains 800 ATK until the end of this turn.\",\n    }}",
+              "space": "\n    "
+            },
+            {
+              "kind": "attr",
+              "arg": "art",
+              "text": "\n    art={[]}",
+              "space": "\n    "
+            },
+            {
+              "kind": "attr",
+              "arg": "width",
+              "text": "\n    width={320}",
+              "space": "\n    "
+            },
+            {
+              "kind": "attrs",
+              "spread": true,
+              "except": [
+                "card",
+                "art",
+                "width"
+              ],
+              "separator": "\n    ",
+              "text": "",
+              "space": "\n    "
+            },
+            "\n  />\n);"
+          ]
+        },
+        "cards-cardface--trap": {
+          "id": "cards-cardface--trap",
+          "name": "Trap",
+          "snippet": "const Trap = () => (\n  <CardFace\n    card={{\n      id: 1004,\n      alias: 0,\n      sameAs: 1001,\n      ot: 3,\n      category: 0,\n      type: 0x20004,\n      atk: 2500,\n      def: 2000,\n      level: 0,\n      lscale: 0,\n      rscale: 0,\n      race: 0,\n      attribute: 0,\n      setcodes: [],\n      name: \"Merge Conflict\",\n      desc: \"Neither player can Special Summon monsters from the Extra Deck.\",\n    }}\n    art={[]}\n    width={320}\n  />\n);",
+          "template": [
+            "const Trap = () => (\n  <CardFace",
+            {
+              "kind": "attr",
+              "arg": "card",
+              "text": "\n    card={{\n      id: 1004,\n      alias: 0,\n      sameAs: 1001,\n      ot: 3,\n      category: 0,\n      type: 0x20004,\n      atk: 2500,\n      def: 2000,\n      level: 0,\n      lscale: 0,\n      rscale: 0,\n      race: 0,\n      attribute: 0,\n      setcodes: [],\n      name: \"Merge Conflict\",\n      desc: \"Neither player can Special Summon monsters from the Extra Deck.\",\n    }}",
+              "space": "\n    "
+            },
+            {
+              "kind": "attr",
+              "arg": "art",
+              "text": "\n    art={[]}",
+              "space": "\n    "
+            },
+            {
+              "kind": "attr",
+              "arg": "width",
+              "text": "\n    width={320}",
+              "space": "\n    "
+            },
+            {
+              "kind": "attrs",
+              "spread": true,
+              "except": [
+                "card",
+                "art",
+                "width"
+              ],
+              "separator": "\n    ",
+              "text": "",
+              "space": "\n    "
+            },
+            "\n  />\n);"
+          ]
+        },
+        "cards-cardface--xyz": {
+          "id": "cards-cardface--xyz",
+          "name": "Xyz",
+          "snippet": "const Xyz = () => (\n  <CardFace\n    card={{\n      id: 1005,\n      alias: 0,\n      sameAs: 1001,\n      ot: 3,\n      category: 0,\n      type: 0x800021,\n      atk: 2400,\n      def: 1600,\n      level: 4,\n      lscale: 0,\n      rscale: 0,\n      race: 0x1,\n      attribute: 0x10,\n      setcodes: [],\n      name: \"Stack Overflow Knight\",\n      desc: \"M\\n2 Level 4 monsters\\nE\\nYou can detach 1 material from this card; negate the effects of 1 face-up card.\",\n    }}\n    art={[]}\n    width={320}\n  />\n);",
+          "template": [
+            "const Xyz = () => (\n  <CardFace",
+            {
+              "kind": "attr",
+              "arg": "card",
+              "text": "\n    card={{\n      id: 1005,\n      alias: 0,\n      sameAs: 1001,\n      ot: 3,\n      category: 0,\n      type: 0x800021,\n      atk: 2400,\n      def: 1600,\n      level: 4,\n      lscale: 0,\n      rscale: 0,\n      race: 0x1,\n      attribute: 0x10,\n      setcodes: [],\n      name: \"Stack Overflow Knight\",\n      desc: \"M\\n2 Level 4 monsters\\nE\\nYou can detach 1 material from this card; negate the effects of 1 face-up card.\",\n    }}",
+              "space": "\n    "
+            },
+            {
+              "kind": "attr",
+              "arg": "art",
+              "text": "\n    art={[]}",
+              "space": "\n    "
+            },
+            {
+              "kind": "attr",
+              "arg": "width",
+              "text": "\n    width={320}",
+              "space": "\n    "
+            },
+            {
+              "kind": "attrs",
+              "spread": true,
+              "except": [
+                "card",
+                "art",
+                "width"
+              ],
+              "separator": "\n    ",
+              "text": "",
+              "space": "\n    "
+            },
+            "\n  />\n);"
+          ]
+        },
+        "cards-cardface--link": {
+          "id": "cards-cardface--link",
+          "name": "Link",
+          "snippet": "const Link = () => (\n  <CardFace\n    card={{\n      id: 1006,\n      alias: 0,\n      sameAs: 1001,\n      ot: 3,\n      category: 0,\n      type: 0x4000021,\n      atk: 2300,\n      def: 0x80 | 0x1 | 0x4,\n      level: 3,\n      lscale: 0,\n      rscale: 0,\n      race: 0x1000000,\n      attribute: 0x8,\n      setcodes: [],\n      name: \"Pipeline Runner\",\n      desc: \"M\\n2+ Effect Monsters\\nE\\nMonsters this card points to cannot be destroyed by battle.\",\n    }}\n    art={[]}\n    width={320}\n  />\n);",
+          "template": [
+            "const Link = () => (\n  <CardFace",
+            {
+              "kind": "attr",
+              "arg": "card",
+              "text": "\n    card={{\n      id: 1006,\n      alias: 0,\n      sameAs: 1001,\n      ot: 3,\n      category: 0,\n      type: 0x4000021,\n      atk: 2300,\n      def: 0x80 | 0x1 | 0x4,\n      level: 3,\n      lscale: 0,\n      rscale: 0,\n      race: 0x1000000,\n      attribute: 0x8,\n      setcodes: [],\n      name: \"Pipeline Runner\",\n      desc: \"M\\n2+ Effect Monsters\\nE\\nMonsters this card points to cannot be destroyed by battle.\",\n    }}",
+              "space": "\n    "
+            },
+            {
+              "kind": "attr",
+              "arg": "art",
+              "text": "\n    art={[]}",
+              "space": "\n    "
+            },
+            {
+              "kind": "attr",
+              "arg": "width",
+              "text": "\n    width={320}",
+              "space": "\n    "
+            },
+            {
+              "kind": "attrs",
+              "spread": true,
+              "except": [
+                "card",
+                "art",
+                "width"
+              ],
+              "separator": "\n    ",
+              "text": "",
+              "space": "\n    "
+            },
+            "\n  />\n);"
+          ]
+        },
+        "cards-cardface--pendulum": {
+          "id": "cards-cardface--pendulum",
+          "name": "Pendulum",
+          "snippet": "const Pendulum = () => (\n  <CardFace\n    card={{\n      id: 1007,\n      alias: 0,\n      sameAs: 1001,\n      ot: 3,\n      category: 0,\n      type: 0x1000021,\n      atk: 2000,\n      def: 1500,\n      level: 5,\n      lscale: 3,\n      rscale: 3,\n      race: 0x2,\n      attribute: 0x2,\n      setcodes: [],\n      name: \"Fork Magician\",\n      desc: \"P\\nOnce per turn: You can add 1 Pendulum Monster from your Deck to your hand.\\nE\\nWhen this card is Pendulum Summoned: You can draw 1 card.\",\n    }}\n    art={[]}\n    width={320}\n  />\n);",
+          "template": [
+            "const Pendulum = () => (\n  <CardFace",
+            {
+              "kind": "attr",
+              "arg": "card",
+              "text": "\n    card={{\n      id: 1007,\n      alias: 0,\n      sameAs: 1001,\n      ot: 3,\n      category: 0,\n      type: 0x1000021,\n      atk: 2000,\n      def: 1500,\n      level: 5,\n      lscale: 3,\n      rscale: 3,\n      race: 0x2,\n      attribute: 0x2,\n      setcodes: [],\n      name: \"Fork Magician\",\n      desc: \"P\\nOnce per turn: You can add 1 Pendulum Monster from your Deck to your hand.\\nE\\nWhen this card is Pendulum Summoned: You can draw 1 card.\",\n    }}",
+              "space": "\n    "
+            },
+            {
+              "kind": "attr",
+              "arg": "art",
+              "text": "\n    art={[]}",
+              "space": "\n    "
+            },
+            {
+              "kind": "attr",
+              "arg": "width",
+              "text": "\n    width={320}",
+              "space": "\n    "
+            },
+            {
+              "kind": "attrs",
+              "spread": true,
+              "except": [
+                "card",
+                "art",
+                "width"
+              ],
+              "separator": "\n    ",
+              "text": "",
+              "space": "\n    "
+            },
+            "\n  />\n);"
+          ]
+        },
+        "cards-cardface--requirement-and-effect": {
+          "id": "cards-cardface--requirement-and-effect",
+          "name": "Requirement And Effect",
+          "snippet": "const RequirementAndEffect = () => (\n  <CardFace\n    card={{\n      id: 1008,\n      alias: 0,\n      sameAs: 1001,\n      ot: 3,\n      category: 0,\n      type: 0x2021,\n      atk: 3000,\n      def: 2500,\n      level: 8,\n      lscale: 0,\n      rscale: 0,\n      race: 0x20,\n      attribute: 0x4,\n      setcodes: [],\n      name: \"Review Gate Sentinel\",\n      desc: \"M\\n1 Tuner + 1+ non-Tuner monsters\\nR\\nSend the top card of your Deck to the Graveyard.\\nE\\nDestroy 1 Spell or Trap your opponent controls.\",\n    }}\n    art={[]}\n    width={320}\n  />\n);",
+          "template": [
+            "const RequirementAndEffect = () => (\n  <CardFace",
+            {
+              "kind": "attr",
+              "arg": "card",
+              "text": "\n    card={{\n      id: 1008,\n      alias: 0,\n      sameAs: 1001,\n      ot: 3,\n      category: 0,\n      type: 0x2021,\n      atk: 3000,\n      def: 2500,\n      level: 8,\n      lscale: 0,\n      rscale: 0,\n      race: 0x20,\n      attribute: 0x4,\n      setcodes: [],\n      name: \"Review Gate Sentinel\",\n      desc: \"M\\n1 Tuner + 1+ non-Tuner monsters\\nR\\nSend the top card of your Deck to the Graveyard.\\nE\\nDestroy 1 Spell or Trap your opponent controls.\",\n    }}",
+              "space": "\n    "
+            },
+            {
+              "kind": "attr",
+              "arg": "art",
+              "text": "\n    art={[]}",
+              "space": "\n    "
+            },
+            {
+              "kind": "attr",
+              "arg": "width",
+              "text": "\n    width={320}",
+              "space": "\n    "
+            },
+            {
+              "kind": "attrs",
+              "spread": true,
+              "except": [
+                "card",
+                "art",
+                "width"
+              ],
+              "separator": "\n    ",
+              "text": "",
+              "space": "\n    "
+            },
+            "\n  />\n);"
+          ]
+        },
+        "cards-cardface--with-strings": {
+          "id": "cards-cardface--with-strings",
+          "name": "With Strings",
+          "snippet": "const WithStrings = () => (\n  <CardFace\n    card={{\n      id: 1001,\n      alias: 0,\n      sameAs: 1001,\n      ot: 3,\n      category: 0,\n      type: 0x21,\n      atk: 2500,\n      def: 2000,\n      level: 7,\n      lscale: 0,\n      rscale: 0,\n      race: 0x2000,\n      attribute: 0x20,\n      setcodes: [],\n      name: \"Lint Dragon\",\n      desc: \"Once per turn: You can target 1 card your opponent controls; return it to the hand. If this card is sent to the Graveyard: draw 1 card.\",\n    }}\n    art={[]}\n    width={320}\n    strings={{ system: { 1033: \"Drache\", 1055: \"Effekt\" } }}\n  />\n);",
+          "template": [
+            "const WithStrings = () => (\n  <CardFace",
+            {
+              "kind": "attr",
+              "arg": "card",
+              "text": "\n    card={{\n      id: 1001,\n      alias: 0,\n      sameAs: 1001,\n      ot: 3,\n      category: 0,\n      type: 0x21,\n      atk: 2500,\n      def: 2000,\n      level: 7,\n      lscale: 0,\n      rscale: 0,\n      race: 0x2000,\n      attribute: 0x20,\n      setcodes: [],\n      name: \"Lint Dragon\",\n      desc: \"Once per turn: You can target 1 card your opponent controls; return it to the hand. If this card is sent to the Graveyard: draw 1 card.\",\n    }}",
+              "space": "\n    "
+            },
+            {
+              "kind": "attr",
+              "arg": "art",
+              "text": "\n    art={[]}",
+              "space": "\n    "
+            },
+            {
+              "kind": "attr",
+              "arg": "width",
+              "text": "\n    width={320}",
+              "space": "\n    "
+            },
+            {
+              "kind": "attr",
+              "arg": "strings",
+              "text": "\n    strings={{ system: { 1033: \"Drache\", 1055: \"Effekt\" } }}",
+              "space": "\n    "
+            },
+            {
+              "kind": "attrs",
+              "spread": true,
+              "except": [
+                "card",
+                "art",
+                "width",
+                "strings"
+              ],
+              "separator": "\n    ",
+              "text": "",
+              "space": "\n    "
+            },
+            "\n  />\n);"
+          ],
+          "description": "The server's own names, from `/data/strings.json`, replace the English ones."
+        },
+        "cards-cardface--with-art": {
+          "id": "cards-cardface--with-art",
+          "name": "With Art",
+          "snippet": "const WithArt = () => (\n  <CardFace\n    card={{\n      id: 1001,\n      alias: 0,\n      sameAs: 1001,\n      ot: 3,\n      category: 0,\n      type: 0x21,\n      atk: 2500,\n      def: 2000,\n      level: 7,\n      lscale: 0,\n      rscale: 0,\n      race: 0x2000,\n      attribute: 0x20,\n      setcodes: [],\n      name: \"Lint Dragon\",\n      desc: \"Once per turn: You can target 1 card your opponent controls; return it to the hand. If this card is sent to the Graveyard: draw 1 card.\",\n    }}\n    art={[\"/no-such-art.jpg\", loopPose]}\n    width={320}\n  />\n);",
+          "template": [
+            "const WithArt = () => (\n  <CardFace",
+            {
+              "kind": "attr",
+              "arg": "card",
+              "text": "\n    card={{\n      id: 1001,\n      alias: 0,\n      sameAs: 1001,\n      ot: 3,\n      category: 0,\n      type: 0x21,\n      atk: 2500,\n      def: 2000,\n      level: 7,\n      lscale: 0,\n      rscale: 0,\n      race: 0x2000,\n      attribute: 0x20,\n      setcodes: [],\n      name: \"Lint Dragon\",\n      desc: \"Once per turn: You can target 1 card your opponent controls; return it to the hand. If this card is sent to the Graveyard: draw 1 card.\",\n    }}",
+              "space": "\n    "
+            },
+            {
+              "kind": "attr",
+              "arg": "art",
+              "text": "\n    art={[\"/no-such-art.jpg\", loopPose]}",
+              "space": "\n    "
+            },
+            {
+              "kind": "attr",
+              "arg": "width",
+              "text": "\n    width={320}",
+              "space": "\n    "
+            },
+            {
+              "kind": "attrs",
+              "spread": true,
+              "except": [
+                "card",
+                "art",
+                "width"
+              ],
+              "separator": "\n    ",
+              "text": "",
+              "space": "\n    "
+            },
+            "\n  />\n);"
+          ],
+          "description": "The first URL fails, so the card moves on to the second."
+        },
+        "cards-cardface--thumbnails": {
+          "id": "cards-cardface--thumbnails",
+          "name": "Thumbnails",
+          "snippet": "const Thumbnails = () => (\n  <div className=\"ds:flex ds:flex-wrap ds:gap-8\">\n    {[base, normal, spell, trap, xyz, linkCard, pendulum, withRequirement].map((card) => (\n      <CardFace key={card.id} card={card} art={[]} variant=\"thumb\" width={96} />\n    ))}\n  </div>\n);",
+          "template": [
+            "const Thumbnails = () => (\n  <div className=\"ds:flex ds:flex-wrap ds:gap-8\">\n    {[base, normal, spell, trap, xyz, linkCard, pendulum, withRequirement].map((card) => (\n      <CardFace key={card.id} card={card} art={[]} variant=\"thumb\" width={96} />\n    ))}\n  </div>\n);"
+          ],
+          "description": "`variant=\"thumb\"` leaves out the type line and the text, for lists and grids of many cards."
+        },
+        "cards-cardface--full-art-without-the-flag": {
+          "id": "cards-cardface--full-art-without-the-flag",
+          "name": "Full Art Without The Flag",
+          "snippet": "const FullArtWithoutTheFlag = () => (\n  <CardFace\n    card={{\n      id: 1001,\n      alias: 0,\n      sameAs: 1001,\n      ot: 3,\n      category: 0,\n      type: 0x21,\n      atk: 2500,\n      def: 2000,\n      level: 7,\n      lscale: 0,\n      rscale: 0,\n      race: 0x2000,\n      attribute: 0x20,\n      setcodes: [],\n      name: \"Lint Dragon\",\n      desc: \"Once per turn: You can target 1 card your opponent controls; return it to the hand. If this card is sent to the Graveyard: draw 1 card.\",\n    }}\n    art={[]}\n    width={320}\n    fullArt={loopPose}\n  />\n);",
+          "template": [
+            "const FullArtWithoutTheFlag = () => (\n  <CardFace",
+            {
+              "kind": "attr",
+              "arg": "card",
+              "text": "\n    card={{\n      id: 1001,\n      alias: 0,\n      sameAs: 1001,\n      ot: 3,\n      category: 0,\n      type: 0x21,\n      atk: 2500,\n      def: 2000,\n      level: 7,\n      lscale: 0,\n      rscale: 0,\n      race: 0x2000,\n      attribute: 0x20,\n      setcodes: [],\n      name: \"Lint Dragon\",\n      desc: \"Once per turn: You can target 1 card your opponent controls; return it to the hand. If this card is sent to the Graveyard: draw 1 card.\",\n    }}",
+              "space": "\n    "
+            },
+            {
+              "kind": "attr",
+              "arg": "art",
+              "text": "\n    art={[]}",
+              "space": "\n    "
+            },
+            {
+              "kind": "attr",
+              "arg": "width",
+              "text": "\n    width={320}",
+              "space": "\n    "
+            },
+            {
+              "kind": "attr",
+              "arg": "fullArt",
+              "text": "\n    fullArt={loopPose}",
+              "space": "\n    "
+            },
+            {
+              "kind": "attrs",
+              "spread": true,
+              "except": [
+                "card",
+                "art",
+                "width",
+                "fullArt"
+              ],
+              "separator": "\n    ",
+              "text": "",
+              "space": "\n    "
+            },
+            "\n  />\n);"
+          ],
+          "description": "A `fullArt` is ignored unless the card has the overframe flag in `category`: pass it for every card."
+        },
+        "cards-cardface--overframe": {
+          "id": "cards-cardface--overframe",
+          "name": "Overframe",
+          "snippet": "const Overframe = () => (\n  <CardFace\n    card={{\n      id: 1001,\n      alias: 0,\n      sameAs: 1001,\n      ot: 3,\n      category: 0x2000000,\n      type: 0x21,\n      atk: 2500,\n      def: 2000,\n      level: 7,\n      lscale: 0,\n      rscale: 0,\n      race: 0x2000,\n      attribute: 0x20,\n      setcodes: [],\n      name: \"Lint Dragon\",\n      desc: \"Once per turn: You can target 1 card your opponent controls; return it to the hand. If this card is sent to the Graveyard: draw 1 card.\",\n    }}\n    art={[]}\n    width={320}\n    fullArt={synchroFrame}\n  />\n);",
+          "template": [
+            "const Overframe = () => (\n  <CardFace",
+            {
+              "kind": "attr",
+              "arg": "card",
+              "text": "\n    card={{\n      id: 1001,\n      alias: 0,\n      sameAs: 1001,\n      ot: 3,\n      category: 0x2000000,\n      type: 0x21,\n      atk: 2500,\n      def: 2000,\n      level: 7,\n      lscale: 0,\n      rscale: 0,\n      race: 0x2000,\n      attribute: 0x20,\n      setcodes: [],\n      name: \"Lint Dragon\",\n      desc: \"Once per turn: You can target 1 card your opponent controls; return it to the hand. If this card is sent to the Graveyard: draw 1 card.\",\n    }}",
+              "space": "\n    "
+            },
+            {
+              "kind": "attr",
+              "arg": "art",
+              "text": "\n    art={[]}",
+              "space": "\n    "
+            },
+            {
+              "kind": "attr",
+              "arg": "width",
+              "text": "\n    width={320}",
+              "space": "\n    "
+            },
+            {
+              "kind": "attr",
+              "arg": "fullArt",
+              "text": "\n    fullArt={synchroFrame}",
+              "space": "\n    "
+            },
+            {
+              "kind": "attrs",
+              "spread": true,
+              "except": [
+                "card",
+                "art",
+                "width",
+                "fullArt"
+              ],
+              "separator": "\n    ",
+              "text": "",
+              "space": "\n    "
+            },
+            "\n  />\n);"
+          ],
+          "description": "An overframe card (`category` 0x2000000): a picture of the card's shape covers the frame; the name is outlined and the text box is drawn back over it. The stories have no real overframe art, so a Synchro frame stands in for one."
+        },
+        "cards-cardface--overframe-wrong-shape": {
+          "id": "cards-cardface--overframe-wrong-shape",
+          "name": "Overframe Wrong Shape",
+          "snippet": "const OverframeWrongShape = () => (\n  <CardFace\n    card={{\n      id: 1001,\n      alias: 0,\n      sameAs: 1001,\n      ot: 3,\n      category: 0x2000000,\n      type: 0x21,\n      atk: 2500,\n      def: 2000,\n      level: 7,\n      lscale: 0,\n      rscale: 0,\n      race: 0x2000,\n      attribute: 0x20,\n      setcodes: [],\n      name: \"Lint Dragon\",\n      desc: \"Once per turn: You can target 1 card your opponent controls; return it to the hand. If this card is sent to the Graveyard: draw 1 card.\",\n    }}\n    art={[]}\n    width={320}\n    fullArt={loopPose}\n  />\n);",
+          "template": [
+            "const OverframeWrongShape = () => (\n  <CardFace",
+            {
+              "kind": "attr",
+              "arg": "card",
+              "text": "\n    card={{\n      id: 1001,\n      alias: 0,\n      sameAs: 1001,\n      ot: 3,\n      category: 0x2000000,\n      type: 0x21,\n      atk: 2500,\n      def: 2000,\n      level: 7,\n      lscale: 0,\n      rscale: 0,\n      race: 0x2000,\n      attribute: 0x20,\n      setcodes: [],\n      name: \"Lint Dragon\",\n      desc: \"Once per turn: You can target 1 card your opponent controls; return it to the hand. If this card is sent to the Graveyard: draw 1 card.\",\n    }}",
+              "space": "\n    "
+            },
+            {
+              "kind": "attr",
+              "arg": "art",
+              "text": "\n    art={[]}",
+              "space": "\n    "
+            },
+            {
+              "kind": "attr",
+              "arg": "width",
+              "text": "\n    width={320}",
+              "space": "\n    "
+            },
+            {
+              "kind": "attr",
+              "arg": "fullArt",
+              "text": "\n    fullArt={loopPose}",
+              "space": "\n    "
+            },
+            {
+              "kind": "attrs",
+              "spread": true,
+              "except": [
+                "card",
+                "art",
+                "width",
+                "fullArt"
+              ],
+              "separator": "\n    ",
+              "text": "",
+              "space": "\n    "
+            },
+            "\n  />\n);"
+          ],
+          "description": "An overframe card whose `fullArt` is not card-shaped (or does not load) keeps the art window."
+        },
+        "cards-cardface--fills-its-container": {
+          "id": "cards-cardface--fills-its-container",
+          "name": "Fills Its Container",
+          "snippet": "const FillsItsContainer = () => (\n  <CardFace\n    card={{\n      id: 1001,\n      alias: 0,\n      sameAs: 1001,\n      ot: 3,\n      category: 0,\n      type: 0x21,\n      atk: 2500,\n      def: 2000,\n      level: 7,\n      lscale: 0,\n      rscale: 0,\n      race: 0x2000,\n      attribute: 0x20,\n      setcodes: [],\n      name: \"Lint Dragon\",\n      desc: \"Once per turn: You can target 1 card your opponent controls; return it to the hand. If this card is sent to the Graveyard: draw 1 card.\",\n    }}\n    art={[]}\n    width={undefined}\n  />\n);",
+          "template": [
+            "const FillsItsContainer = () => (\n  <CardFace",
+            {
+              "kind": "attr",
+              "arg": "card",
+              "text": "\n    card={{\n      id: 1001,\n      alias: 0,\n      sameAs: 1001,\n      ot: 3,\n      category: 0,\n      type: 0x21,\n      atk: 2500,\n      def: 2000,\n      level: 7,\n      lscale: 0,\n      rscale: 0,\n      race: 0x2000,\n      attribute: 0x20,\n      setcodes: [],\n      name: \"Lint Dragon\",\n      desc: \"Once per turn: You can target 1 card your opponent controls; return it to the hand. If this card is sent to the Graveyard: draw 1 card.\",\n    }}",
+              "space": "\n    "
+            },
+            {
+              "kind": "attr",
+              "arg": "art",
+              "text": "\n    art={[]}",
+              "space": "\n    "
+            },
+            {
+              "kind": "attr",
+              "arg": "width",
+              "text": "\n    width={undefined}",
+              "space": "\n    "
+            },
+            {
+              "kind": "attrs",
+              "spread": true,
+              "except": [
+                "card",
+                "art",
+                "width"
+              ],
+              "separator": "\n    ",
+              "text": "",
+              "space": "\n    "
+            },
+            "\n  />\n);"
+          ],
+          "description": "Without `width` the card fills its container."
+        }
+      }
+    }
+  },
+  "nonManifestStories": {}
+}

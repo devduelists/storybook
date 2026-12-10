@@ -1,0 +1,424 @@
+{
+  "components": {
+    "forms-radiogroup": {
+      "id": "forms-radiogroup",
+      "path": "./src/components/RadioGroup/RadioGroup.stories.tsx",
+      "name": "RadioGroup",
+      "description": "One choice, all visible: two to four in `list`, `normal` or `segmented`, any number of pictures in `tile`.",
+      "jsDocTags": {
+        "example": [
+          "```tsx\n<RadioGroup\n  label=\"Format\"\n  options={[{ value: \"bo1\", label: \"Best of one\" }, { value: \"bo3\", label: \"Best of three\" }]}\n  value={format}\n  onChange={setFormat}\n/>\n```"
+        ]
+      },
+      "reactComponentMeta": {
+        "displayName": "RadioGroup",
+        "exportName": "RadioGroup",
+        "filePath": "src/components/RadioGroup/RadioGroup.tsx",
+        "props": {
+          "disabled": {
+            "name": "disabled",
+            "required": false,
+            "type": {
+              "name": "boolean"
+            },
+            "description": "Disables every option.",
+            "defaultValue": {
+              "value": "false"
+            },
+            "parent": {
+              "name": "RadioGroupProps",
+              "fileName": "src/components/RadioGroup/RadioGroup.tsx"
+            },
+            "declarations": [
+              {
+                "name": "RadioGroupProps",
+                "fileName": "src/components/RadioGroup/RadioGroup.tsx"
+              }
+            ]
+          },
+          "error": {
+            "name": "error",
+            "required": false,
+            "type": {
+              "name": "ReactNode"
+            },
+            "description": "A field error under the group, prefixed \"Error:\".",
+            "defaultValue": null,
+            "parent": {
+              "name": "RadioGroupProps",
+              "fileName": "src/components/RadioGroup/RadioGroup.tsx"
+            },
+            "declarations": [
+              {
+                "name": "RadioGroupProps",
+                "fileName": "src/components/RadioGroup/RadioGroup.tsx"
+              }
+            ]
+          },
+          "label": {
+            "name": "label",
+            "required": true,
+            "type": {
+              "name": "ReactNode"
+            },
+            "description": "The fieldset legend.",
+            "defaultValue": null,
+            "parent": {
+              "name": "RadioGroupProps",
+              "fileName": "src/components/RadioGroup/RadioGroup.tsx"
+            },
+            "declarations": [
+              {
+                "name": "RadioGroupProps",
+                "fileName": "src/components/RadioGroup/RadioGroup.tsx"
+              }
+            ]
+          },
+          "hideLabel": {
+            "name": "hideLabel",
+            "required": false,
+            "type": {
+              "name": "boolean"
+            },
+            "description": "Keeps the legend for screen readers but removes it from view, when a heading above already names the group.",
+            "defaultValue": {
+              "value": "false"
+            },
+            "parent": {
+              "name": "RadioGroupProps",
+              "fileName": "src/components/RadioGroup/RadioGroup.tsx"
+            },
+            "declarations": [
+              {
+                "name": "RadioGroupProps",
+                "fileName": "src/components/RadioGroup/RadioGroup.tsx"
+              }
+            ]
+          },
+          "options": {
+            "name": "options",
+            "required": true,
+            "type": {
+              "name": "RadioOption[]",
+              "element": {
+                "name": "RadioOption"
+              }
+            },
+            "description": "The choices, in order.",
+            "defaultValue": null,
+            "parent": {
+              "name": "RadioGroupProps",
+              "fileName": "src/components/RadioGroup/RadioGroup.tsx"
+            },
+            "declarations": [
+              {
+                "name": "RadioGroupProps",
+                "fileName": "src/components/RadioGroup/RadioGroup.tsx"
+              }
+            ]
+          },
+          "value": {
+            "name": "value",
+            "required": false,
+            "type": {
+              "name": "string"
+            },
+            "description": "Controlled value. Pair it with `onChange`.",
+            "defaultValue": null,
+            "parent": {
+              "name": "RadioGroupProps",
+              "fileName": "src/components/RadioGroup/RadioGroup.tsx"
+            },
+            "declarations": [
+              {
+                "name": "RadioGroupProps",
+                "fileName": "src/components/RadioGroup/RadioGroup.tsx"
+              }
+            ]
+          },
+          "defaultValue": {
+            "name": "defaultValue",
+            "required": false,
+            "type": {
+              "name": "string"
+            },
+            "description": "Starting value when uncontrolled.",
+            "defaultValue": null,
+            "parent": {
+              "name": "RadioGroupProps",
+              "fileName": "src/components/RadioGroup/RadioGroup.tsx"
+            },
+            "declarations": [
+              {
+                "name": "RadioGroupProps",
+                "fileName": "src/components/RadioGroup/RadioGroup.tsx"
+              }
+            ]
+          },
+          "onChange": {
+            "name": "onChange",
+            "required": false,
+            "type": {
+              "name": "(value: string) => void"
+            },
+            "description": "Called with the picked option's `value`.",
+            "defaultValue": null,
+            "parent": {
+              "name": "RadioGroupProps",
+              "fileName": "src/components/RadioGroup/RadioGroup.tsx"
+            },
+            "declarations": [
+              {
+                "name": "RadioGroupProps",
+                "fileName": "src/components/RadioGroup/RadioGroup.tsx"
+              }
+            ]
+          },
+          "variant": {
+            "name": "variant",
+            "required": false,
+            "type": {
+              "name": "enum",
+              "raw": "\"list\" | \"normal\" | \"segmented\" | \"tile\"",
+              "value": [
+                {
+                  "value": "\"list\""
+                },
+                {
+                  "value": "\"normal\""
+                },
+                {
+                  "value": "\"segmented\""
+                },
+                {
+                  "value": "\"tile\""
+                }
+              ]
+            },
+            "description": "`list` is marked with the seat shape. `normal` is the same list with ordinary round radio buttons. `segmented` joins two or three short choices in one bar; `tile` is for pictures: a grid that fills the group's width and wraps, so it can hold many. Give the group a width, or it shrinks to one column.",
+            "defaultValue": {
+              "value": "\"list\""
+            },
+            "parent": {
+              "name": "RadioGroupProps",
+              "fileName": "src/components/RadioGroup/RadioGroup.tsx"
+            },
+            "declarations": [
+              {
+                "name": "RadioGroupProps",
+                "fileName": "src/components/RadioGroup/RadioGroup.tsx"
+              }
+            ]
+          },
+          "name": {
+            "name": "name",
+            "required": false,
+            "type": {
+              "name": "string"
+            },
+            "description": "Shared input name. Generated when omitted.",
+            "defaultValue": null,
+            "parent": {
+              "name": "RadioGroupProps",
+              "fileName": "src/components/RadioGroup/RadioGroup.tsx"
+            },
+            "declarations": [
+              {
+                "name": "RadioGroupProps",
+                "fileName": "src/components/RadioGroup/RadioGroup.tsx"
+              }
+            ]
+          },
+          "className": {
+            "name": "className",
+            "required": false,
+            "type": {
+              "name": "string"
+            },
+            "description": "Extra classes, merged with `cn`.",
+            "defaultValue": null,
+            "parent": {
+              "name": "RadioGroupProps",
+              "fileName": "src/components/RadioGroup/RadioGroup.tsx"
+            },
+            "declarations": [
+              {
+                "name": "RadioGroupProps",
+                "fileName": "src/components/RadioGroup/RadioGroup.tsx"
+              }
+            ]
+          }
+        }
+      },
+      "argTypes": {
+        "disabled": {
+          "name": "disabled",
+          "description": "Disables every option.",
+          "type": {
+            "required": false,
+            "name": "boolean"
+          },
+          "table": {
+            "type": {
+              "summary": "boolean"
+            },
+            "defaultValue": {
+              "summary": "false"
+            }
+          }
+        },
+        "error": {
+          "name": "error",
+          "description": "A field error under the group, prefixed \"Error:\".",
+          "type": {
+            "required": false,
+            "name": "other",
+            "value": "ReactNode"
+          },
+          "table": {
+            "type": {
+              "summary": "ReactNode"
+            }
+          }
+        },
+        "label": {
+          "name": "label",
+          "description": "The fieldset legend.",
+          "type": {
+            "required": true,
+            "name": "other",
+            "value": "ReactNode"
+          },
+          "table": {
+            "type": {
+              "summary": "ReactNode"
+            }
+          }
+        },
+        "hideLabel": {
+          "name": "hideLabel",
+          "description": "Keeps the legend for screen readers but removes it from view, when a heading above already names the group.",
+          "type": {
+            "required": false,
+            "name": "boolean"
+          },
+          "table": {
+            "type": {
+              "summary": "boolean"
+            },
+            "defaultValue": {
+              "summary": "false"
+            }
+          }
+        },
+        "options": {
+          "name": "options",
+          "description": "The choices, in order.",
+          "type": {
+            "required": true,
+            "raw": "RadioOption[]",
+            "name": "array",
+            "value": {
+              "name": "other",
+              "value": "RadioOption"
+            }
+          },
+          "table": {
+            "type": {
+              "summary": "RadioOption[]"
+            }
+          }
+        },
+        "value": {
+          "name": "value",
+          "description": "Controlled value. Pair it with `onChange`.",
+          "type": {
+            "required": false,
+            "name": "string"
+          },
+          "table": {
+            "type": {
+              "summary": "string"
+            }
+          }
+        },
+        "defaultValue": {
+          "name": "defaultValue",
+          "description": "Starting value when uncontrolled.",
+          "type": {
+            "required": false,
+            "name": "string"
+          },
+          "table": {
+            "type": {
+              "summary": "string"
+            }
+          }
+        },
+        "onChange": {
+          "name": "onChange",
+          "description": "Called with the picked option's `value`.",
+          "type": {
+            "required": false,
+            "name": "function",
+            "value": "(value: string) => void"
+          },
+          "table": {
+            "type": {
+              "summary": "(value: string) => void"
+            }
+          }
+        },
+        "variant": {
+          "name": "variant",
+          "description": "`list` is marked with the seat shape. `normal` is the same list with ordinary round radio buttons. `segmented` joins two or three short choices in one bar; `tile` is for pictures: a grid that fills the group's width and wraps, so it can hold many. Give the group a width, or it shrinks to one column.",
+          "type": {
+            "required": false,
+            "raw": "\"list\" | \"normal\" | \"segmented\" | \"tile\"",
+            "name": "enum",
+            "value": [
+              "list",
+              "normal",
+              "segmented",
+              "tile"
+            ]
+          },
+          "table": {
+            "type": {
+              "summary": "\"list\" | \"normal\" | \"segmented\" | \"tile\""
+            },
+            "defaultValue": {
+              "summary": "\"list\""
+            }
+          }
+        },
+        "name": {
+          "name": "name",
+          "description": "Shared input name. Generated when omitted.",
+          "type": {
+            "required": false,
+            "name": "string"
+          },
+          "table": {
+            "type": {
+              "summary": "string"
+            }
+          }
+        },
+        "className": {
+          "name": "className",
+          "description": "Extra classes, merged with `cn`.",
+          "type": {
+            "required": false,
+            "name": "string"
+          },
+          "table": {
+            "type": {
+              "summary": "string"
+            }
+          }
+        }
+      }
+    }
+  }
+}

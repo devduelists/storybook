@@ -1,0 +1,218 @@
+{
+  "components": {
+    "learning-codesample": {
+      "id": "learning-codesample",
+      "path": "./src/components/CodeSample/CodeSample.stories.tsx",
+      "name": "CodeSample",
+      "description": "A card from the game beside the code that models it, with one line that connects them.",
+      "jsDocTags": {
+        "example": [
+          "```tsx\n<CodeSample card={{ name: \"Pot of Greed\", text: \"Draw 2 cards.\" }} code={source} language=\"TypeScript\">\n  The effect becomes one function call.\n</CodeSample>\n```"
+        ]
+      },
+      "reactComponentMeta": {
+        "displayName": "CodeSample",
+        "exportName": "CodeSample",
+        "filePath": "src/components/CodeSample/CodeSample.tsx",
+        "props": {
+          "code": {
+            "name": "code",
+            "required": true,
+            "type": {
+              "name": "string"
+            },
+            "description": "The source, shown as is in mono.",
+            "defaultValue": null,
+            "parent": {
+              "name": "CodeSampleProps",
+              "fileName": "src/components/CodeSample/CodeSample.tsx"
+            },
+            "declarations": [
+              {
+                "name": "CodeSampleProps",
+                "fileName": "src/components/CodeSample/CodeSample.tsx"
+              }
+            ]
+          },
+          "card": {
+            "name": "card",
+            "required": false,
+            "type": {
+              "name": "CodeSampleCard"
+            },
+            "description": "The system's own drawing of a card. Never publisher artwork.",
+            "defaultValue": null,
+            "parent": {
+              "name": "CodeSampleProps",
+              "fileName": "src/components/CodeSample/CodeSample.tsx"
+            },
+            "declarations": [
+              {
+                "name": "CodeSampleProps",
+                "fileName": "src/components/CodeSample/CodeSample.tsx"
+              }
+            ]
+          },
+          "language": {
+            "name": "language",
+            "required": false,
+            "type": {
+              "name": "string"
+            },
+            "description": "Names the block for screen readers: `TypeScript` becomes \"TypeScript code\".",
+            "defaultValue": null,
+            "parent": {
+              "name": "CodeSampleProps",
+              "fileName": "src/components/CodeSample/CodeSample.tsx"
+            },
+            "declarations": [
+              {
+                "name": "CodeSampleProps",
+                "fileName": "src/components/CodeSample/CodeSample.tsx"
+              }
+            ]
+          },
+          "codeLabel": {
+            "name": "codeLabel",
+            "required": false,
+            "type": {
+              "name": "string"
+            },
+            "description": "Replaces the generated name of the code block.",
+            "defaultValue": null,
+            "parent": {
+              "name": "CodeSampleProps",
+              "fileName": "src/components/CodeSample/CodeSample.tsx"
+            },
+            "declarations": [
+              {
+                "name": "CodeSampleProps",
+                "fileName": "src/components/CodeSample/CodeSample.tsx"
+              }
+            ]
+          },
+          "children": {
+            "name": "children",
+            "required": false,
+            "type": {
+              "name": "ReactNode"
+            },
+            "description": "One sentence that connects the card and the code.",
+            "defaultValue": null,
+            "parent": {
+              "name": "CodeSampleProps",
+              "fileName": "src/components/CodeSample/CodeSample.tsx"
+            },
+            "declarations": [
+              {
+                "name": "CodeSampleProps",
+                "fileName": "src/components/CodeSample/CodeSample.tsx"
+              }
+            ]
+          },
+          "className": {
+            "name": "className",
+            "required": false,
+            "type": {
+              "name": "string"
+            },
+            "description": "Extra classes, merged with `cn`.",
+            "defaultValue": null,
+            "parent": {
+              "name": "CodeSampleProps",
+              "fileName": "src/components/CodeSample/CodeSample.tsx"
+            },
+            "declarations": [
+              {
+                "name": "CodeSampleProps",
+                "fileName": "src/components/CodeSample/CodeSample.tsx"
+              }
+            ]
+          }
+        }
+      },
+      "argTypes": {
+        "code": {
+          "name": "code",
+          "description": "The source, shown as is in mono.",
+          "type": {
+            "required": true,
+            "name": "string"
+          },
+          "table": {
+            "type": {
+              "summary": "string"
+            }
+          }
+        },
+        "card": {
+          "name": "card",
+          "description": "The system's own drawing of a card. Never publisher artwork.",
+          "type": {
+            "required": false,
+            "name": "other",
+            "value": "CodeSampleCard"
+          },
+          "table": {
+            "type": {
+              "summary": "CodeSampleCard"
+            }
+          }
+        },
+        "language": {
+          "name": "language",
+          "description": "Names the block for screen readers: `TypeScript` becomes \"TypeScript code\".",
+          "type": {
+            "required": false,
+            "name": "string"
+          },
+          "table": {
+            "type": {
+              "summary": "string"
+            }
+          }
+        },
+        "codeLabel": {
+          "name": "codeLabel",
+          "description": "Replaces the generated name of the code block.",
+          "type": {
+            "required": false,
+            "name": "string"
+          },
+          "table": {
+            "type": {
+              "summary": "string"
+            }
+          }
+        },
+        "children": {
+          "name": "children",
+          "description": "One sentence that connects the card and the code.",
+          "type": {
+            "required": false,
+            "name": "other",
+            "value": "ReactNode"
+          },
+          "table": {
+            "type": {
+              "summary": "ReactNode"
+            }
+          }
+        },
+        "className": {
+          "name": "className",
+          "description": "Extra classes, merged with `cn`.",
+          "type": {
+            "required": false,
+            "name": "string"
+          },
+          "table": {
+            "type": {
+              "summary": "string"
+            }
+          }
+        }
+      }
+    }
+  }
+}

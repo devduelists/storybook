@@ -1,0 +1,272 @@
+{
+  "components": {
+    "learning-article": {
+      "id": "learning-article",
+      "path": "./src/components/Article/Article.stories.tsx",
+      "name": "Article",
+      "description": "One reading column: where it is from, the title, an opening statement, then the text.",
+      "jsDocTags": {
+        "example": [
+          "```tsx\n<Article eyebrow=\"Guide · 4 min\" title=\"Reading a chain.\" lead=\"Last in, first out.\">\n  <p>…</p>\n</Article>\n```"
+        ]
+      },
+      "reactComponentMeta": {
+        "displayName": "Article",
+        "exportName": "Article",
+        "filePath": "src/components/Article/Article.tsx",
+        "props": {
+          "title": {
+            "name": "title",
+            "required": true,
+            "type": {
+              "name": "ReactNode"
+            },
+            "description": "The article's heading.",
+            "defaultValue": null,
+            "parent": {
+              "name": "ArticleProps",
+              "fileName": "src/components/Article/Article.tsx"
+            },
+            "declarations": [
+              {
+                "name": "ArticleProps",
+                "fileName": "src/components/Article/Article.tsx"
+              }
+            ]
+          },
+          "eyebrow": {
+            "name": "eyebrow",
+            "required": false,
+            "type": {
+              "name": "ReactNode"
+            },
+            "description": "Kind, reading time, author: the builder is always credited.",
+            "defaultValue": null,
+            "parent": {
+              "name": "ArticleProps",
+              "fileName": "src/components/Article/Article.tsx"
+            },
+            "declarations": [
+              {
+                "name": "ArticleProps",
+                "fileName": "src/components/Article/Article.tsx"
+              }
+            ]
+          },
+          "lead": {
+            "name": "lead",
+            "required": false,
+            "type": {
+              "name": "ReactNode"
+            },
+            "description": "One opening statement.",
+            "defaultValue": null,
+            "parent": {
+              "name": "ArticleProps",
+              "fileName": "src/components/Article/Article.tsx"
+            },
+            "declarations": [
+              {
+                "name": "ArticleProps",
+                "fileName": "src/components/Article/Article.tsx"
+              }
+            ]
+          },
+          "footer": {
+            "name": "footer",
+            "required": false,
+            "type": {
+              "name": "ReactNode"
+            },
+            "description": "The next step.",
+            "defaultValue": null,
+            "parent": {
+              "name": "ArticleProps",
+              "fileName": "src/components/Article/Article.tsx"
+            },
+            "declarations": [
+              {
+                "name": "ArticleProps",
+                "fileName": "src/components/Article/Article.tsx"
+              }
+            ]
+          },
+          "headingLevel": {
+            "name": "headingLevel",
+            "required": false,
+            "type": {
+              "name": "enum",
+              "raw": "1 | 2",
+              "value": [
+                {
+                  "value": "1"
+                },
+                {
+                  "value": "2"
+                }
+              ]
+            },
+            "description": "Heading level for `title`.",
+            "defaultValue": {
+              "value": "1"
+            },
+            "parent": {
+              "name": "ArticleProps",
+              "fileName": "src/components/Article/Article.tsx"
+            },
+            "declarations": [
+              {
+                "name": "ArticleProps",
+                "fileName": "src/components/Article/Article.tsx"
+              }
+            ]
+          },
+          "children": {
+            "name": "children",
+            "required": false,
+            "type": {
+              "name": "ReactNode"
+            },
+            "description": "The text, in paragraphs.",
+            "defaultValue": null,
+            "parent": {
+              "name": "ArticleProps",
+              "fileName": "src/components/Article/Article.tsx"
+            },
+            "declarations": [
+              {
+                "name": "ArticleProps",
+                "fileName": "src/components/Article/Article.tsx"
+              }
+            ]
+          },
+          "className": {
+            "name": "className",
+            "required": false,
+            "type": {
+              "name": "string"
+            },
+            "description": "Extra classes, merged with `cn`.",
+            "defaultValue": null,
+            "parent": {
+              "name": "ArticleProps",
+              "fileName": "src/components/Article/Article.tsx"
+            },
+            "declarations": [
+              {
+                "name": "ArticleProps",
+                "fileName": "src/components/Article/Article.tsx"
+              }
+            ]
+          }
+        }
+      },
+      "argTypes": {
+        "title": {
+          "name": "title",
+          "description": "The article's heading.",
+          "type": {
+            "required": true,
+            "name": "other",
+            "value": "ReactNode"
+          },
+          "table": {
+            "type": {
+              "summary": "ReactNode"
+            }
+          }
+        },
+        "eyebrow": {
+          "name": "eyebrow",
+          "description": "Kind, reading time, author: the builder is always credited.",
+          "type": {
+            "required": false,
+            "name": "other",
+            "value": "ReactNode"
+          },
+          "table": {
+            "type": {
+              "summary": "ReactNode"
+            }
+          }
+        },
+        "lead": {
+          "name": "lead",
+          "description": "One opening statement.",
+          "type": {
+            "required": false,
+            "name": "other",
+            "value": "ReactNode"
+          },
+          "table": {
+            "type": {
+              "summary": "ReactNode"
+            }
+          }
+        },
+        "footer": {
+          "name": "footer",
+          "description": "The next step.",
+          "type": {
+            "required": false,
+            "name": "other",
+            "value": "ReactNode"
+          },
+          "table": {
+            "type": {
+              "summary": "ReactNode"
+            }
+          }
+        },
+        "headingLevel": {
+          "name": "headingLevel",
+          "description": "Heading level for `title`.",
+          "type": {
+            "required": false,
+            "raw": "1 | 2",
+            "name": "enum",
+            "value": [
+              1,
+              2
+            ]
+          },
+          "table": {
+            "type": {
+              "summary": "1 | 2"
+            },
+            "defaultValue": {
+              "summary": "1"
+            }
+          }
+        },
+        "children": {
+          "name": "children",
+          "description": "The text, in paragraphs.",
+          "type": {
+            "required": false,
+            "name": "other",
+            "value": "ReactNode"
+          },
+          "table": {
+            "type": {
+              "summary": "ReactNode"
+            }
+          }
+        },
+        "className": {
+          "name": "className",
+          "description": "Extra classes, merged with `cn`.",
+          "type": {
+            "required": false,
+            "name": "string"
+          },
+          "table": {
+            "type": {
+              "summary": "string"
+            }
+          }
+        }
+      }
+    }
+  }
+}

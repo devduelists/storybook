@@ -1,0 +1,36 @@
+{
+  "components": {
+    "foundations-tokens": {
+      "id": "foundations-tokens",
+      "name": "Tokens",
+      "path": "./src/foundations/Foundations.stories.tsx",
+      "stories": {
+        "foundations-tokens--colors": {
+          "id": "foundations-tokens--colors",
+          "name": "Colors",
+          "snippet": "const Colors = () => (\n  <div className=\"ds:flex ds:flex-col ds:gap-24 ds:font-sans ds:text-text\">\n    <h2 className=\"ds:m-0 ds:text-title\">Roles.</h2>\n    <ul className=\"ds:m-0 ds:grid ds:list-none ds:grid-cols-2 ds:gap-12 ds:p-0\">\n      {roleColors.map((name) => (\n        <Swatch key={name} name={name} />\n      ))}\n    </ul>\n    <h2 className=\"ds:m-0 ds:text-title\">Brand.</h2>\n    <ul className=\"ds:m-0 ds:grid ds:list-none ds:grid-cols-2 ds:gap-12 ds:p-0\">\n      {brandColors.map((name) => (\n        <Swatch key={name} name={name} />\n      ))}\n    </ul>\n  </div>\n);",
+          "template": [
+            "const Colors = () => (\n  <div className=\"ds:flex ds:flex-col ds:gap-24 ds:font-sans ds:text-text\">\n    <h2 className=\"ds:m-0 ds:text-title\">Roles.</h2>\n    <ul className=\"ds:m-0 ds:grid ds:list-none ds:grid-cols-2 ds:gap-12 ds:p-0\">\n      {roleColors.map((name) => (\n        <Swatch key={name} name={name} />\n      ))}\n    </ul>\n    <h2 className=\"ds:m-0 ds:text-title\">Brand.</h2>\n    <ul className=\"ds:m-0 ds:grid ds:list-none ds:grid-cols-2 ds:gap-12 ds:p-0\">\n      {brandColors.map((name) => (\n        <Swatch key={name} name={name} />\n      ))}\n    </ul>\n  </div>\n);"
+          ]
+        },
+        "foundations-tokens--typography": {
+          "id": "foundations-tokens--typography",
+          "name": "Typography",
+          "snippet": "const Typography = () => (\n  <ul className=\"ds:m-0 ds:flex ds:list-none ds:flex-col ds:gap-24 ds:p-0 ds:text-text\">\n    {typeStyles.map((style) => (\n      <li key={style} className=\"ds:flex ds:flex-col ds:gap-6\">\n        <span className=\"ds:font-mono ds:text-mono ds:text-text-muted\">{style}</span>\n        <span className={TYPE_CLASS[style]}>Play cards, learn to code.</span>\n      </li>\n    ))}\n  </ul>\n);",
+          "template": [
+            "const Typography = () => (\n  <ul className=\"ds:m-0 ds:flex ds:list-none ds:flex-col ds:gap-24 ds:p-0 ds:text-text\">\n    {typeStyles.map((style) => (\n      <li key={style} className=\"ds:flex ds:flex-col ds:gap-6\">\n        <span className=\"ds:font-mono ds:text-mono ds:text-text-muted\">{style}</span>\n        <span className={TYPE_CLASS[style]}>Play cards, learn to code.</span>\n      </li>\n    ))}\n  </ul>\n);"
+          ]
+        },
+        "foundations-tokens--spacing": {
+          "id": "foundations-tokens--spacing",
+          "name": "Spacing",
+          "snippet": "const Spacing = () => (\n  <ul className=\"ds:m-0 ds:flex ds:list-none ds:flex-col ds:gap-8 ds:p-0 ds:font-mono ds:text-mono ds:text-text\">\n    {spacing.map((step) => (\n      <li key={step} className=\"ds:flex ds:items-center ds:gap-12\">\n        <span className=\"ds:w-[80px]\">space-{step}</span>\n        <span className=\"ds:block ds:h-12 ds:bg-text\" style={{ width: `var(--space-${step})` }} />\n      </li>\n    ))}\n  </ul>\n);",
+          "template": [
+            "const Spacing = () => (\n  <ul className=\"ds:m-0 ds:flex ds:list-none ds:flex-col ds:gap-8 ds:p-0 ds:font-mono ds:text-mono ds:text-text\">\n    {spacing.map((step) => (\n      <li key={step} className=\"ds:flex ds:items-center ds:gap-12\">\n        <span className=\"ds:w-[80px]\">space-{step}</span>\n        <span className=\"ds:block ds:h-12 ds:bg-text\" style={{ width: `var(--space-${step})` }} />\n      </li>\n    ))}\n  </ul>\n);"
+          ]
+        }
+      }
+    }
+  },
+  "nonManifestStories": {}
+}

@@ -1,0 +1,455 @@
+{
+  "components": {
+    "feedback-banner": {
+      "id": "feedback-banner",
+      "path": "./src/components/Banner/Banner.stories.tsx",
+      "name": "Banner",
+      "description": "A message across a view, inside a form or, floating, a toast. It fades in; floating, it rises.",
+      "jsDocTags": {
+        "example": [
+          "```tsx\n<Banner tone=\"fail\" title=\"Connection lost.\" actions={<Button size=\"sm\">Reconnect</Button>}>\n  Your seat is kept for two minutes.\n</Banner>\n```"
+        ]
+      },
+      "reactComponentMeta": {
+        "displayName": "Banner",
+        "exportName": "Banner",
+        "filePath": "src/components/Banner/Banner.tsx",
+        "props": {
+          "tone": {
+            "name": "tone",
+            "required": false,
+            "type": {
+              "name": "enum",
+              "raw": "\"error\" | \"danger\" | \"fail\" | \"info\" | \"success\" | \"warning\"",
+              "value": [
+                {
+                  "value": "\"error\""
+                },
+                {
+                  "value": "\"danger\""
+                },
+                {
+                  "value": "\"fail\""
+                },
+                {
+                  "value": "\"info\""
+                },
+                {
+                  "value": "\"success\""
+                },
+                {
+                  "value": "\"warning\""
+                }
+              ]
+            },
+            "description": "`info`, `success` (solid), `warning` (\"Warning:\"), `fail` (role alert, \"Error:\") or `danger` (solid red, \"Danger:\"). A `title` replaces the prefix. `error` is the old name of `fail`.",
+            "defaultValue": {
+              "value": "\"info\""
+            },
+            "parent": {
+              "name": "BannerProps",
+              "fileName": "src/components/Banner/Banner.tsx"
+            },
+            "declarations": [
+              {
+                "name": "BannerProps",
+                "fileName": "src/components/Banner/Banner.tsx"
+              }
+            ]
+          },
+          "children": {
+            "name": "children",
+            "required": true,
+            "type": {
+              "name": "ReactNode"
+            },
+            "description": "The message: one or two sentences.",
+            "defaultValue": null,
+            "parent": {
+              "name": "BannerProps",
+              "fileName": "src/components/Banner/Banner.tsx"
+            },
+            "declarations": [
+              {
+                "name": "BannerProps",
+                "fileName": "src/components/Banner/Banner.tsx"
+              }
+            ]
+          },
+          "actions": {
+            "name": "actions",
+            "required": false,
+            "type": {
+              "name": "ReactNode"
+            },
+            "description": "Buttons such as Reconnect.",
+            "defaultValue": null,
+            "parent": {
+              "name": "BannerProps",
+              "fileName": "src/components/Banner/Banner.tsx"
+            },
+            "declarations": [
+              {
+                "name": "BannerProps",
+                "fileName": "src/components/Banner/Banner.tsx"
+              }
+            ]
+          },
+          "onDismiss": {
+            "name": "onDismiss",
+            "required": false,
+            "type": {
+              "name": "() => void"
+            },
+            "description": "Shows a Dismiss button. Errors that block the task should not be dismissible.",
+            "defaultValue": null,
+            "parent": {
+              "name": "BannerProps",
+              "fileName": "src/components/Banner/Banner.tsx"
+            },
+            "declarations": [
+              {
+                "name": "BannerProps",
+                "fileName": "src/components/Banner/Banner.tsx"
+              }
+            ]
+          },
+          "floating": {
+            "name": "floating",
+            "required": false,
+            "type": {
+              "name": "boolean"
+            },
+            "description": "Fixed to the bottom-right corner: a toast. Use for confirmations, never for blocking errors.",
+            "defaultValue": {
+              "value": "false"
+            },
+            "parent": {
+              "name": "BannerProps",
+              "fileName": "src/components/Banner/Banner.tsx"
+            },
+            "declarations": [
+              {
+                "name": "BannerProps",
+                "fileName": "src/components/Banner/Banner.tsx"
+              }
+            ]
+          },
+          "layout": {
+            "name": "layout",
+            "required": false,
+            "type": {
+              "name": "enum",
+              "raw": "\"inline\" | \"page\"",
+              "value": [
+                {
+                  "value": "\"inline\""
+                },
+                {
+                  "value": "\"page\""
+                }
+              ]
+            },
+            "description": "`inline` sits in the flow; `page` runs full width under the header, a rule below only.",
+            "defaultValue": {
+              "value": "\"inline\""
+            },
+            "parent": {
+              "name": "BannerProps",
+              "fileName": "src/components/Banner/Banner.tsx"
+            },
+            "declarations": [
+              {
+                "name": "BannerProps",
+                "fileName": "src/components/Banner/Banner.tsx"
+              }
+            ]
+          },
+          "size": {
+            "name": "size",
+            "required": false,
+            "type": {
+              "name": "enum",
+              "raw": "\"sm\"",
+              "value": [
+                {
+                  "value": "\"sm\""
+                }
+              ]
+            },
+            "description": "`sm`: inside a form or an ActionBar. Omit for the full size.",
+            "defaultValue": null,
+            "parent": {
+              "name": "BannerProps",
+              "fileName": "src/components/Banner/Banner.tsx"
+            },
+            "declarations": [
+              {
+                "name": "BannerProps",
+                "fileName": "src/components/Banner/Banner.tsx"
+              }
+            ]
+          },
+          "title": {
+            "name": "title",
+            "required": false,
+            "type": {
+              "name": "ReactNode"
+            },
+            "description": "A heading-size line above the message: \"Connection lost.\"",
+            "defaultValue": null,
+            "parent": {
+              "name": "BannerProps",
+              "fileName": "src/components/Banner/Banner.tsx"
+            },
+            "declarations": [
+              {
+                "name": "BannerProps",
+                "fileName": "src/components/Banner/Banner.tsx"
+              }
+            ]
+          },
+          "media": {
+            "name": "media",
+            "required": false,
+            "type": {
+              "name": "ReactNode"
+            },
+            "description": "One character picture on a light tile; hidden on phones.",
+            "defaultValue": null,
+            "parent": {
+              "name": "BannerProps",
+              "fileName": "src/components/Banner/Banner.tsx"
+            },
+            "declarations": [
+              {
+                "name": "BannerProps",
+                "fileName": "src/components/Banner/Banner.tsx"
+              }
+            ]
+          },
+          "stacked": {
+            "name": "stacked",
+            "required": false,
+            "type": {
+              "name": "boolean"
+            },
+            "description": "Forces the phone layout of a `page` banner in a narrow container.",
+            "defaultValue": {
+              "value": "false"
+            },
+            "parent": {
+              "name": "BannerProps",
+              "fileName": "src/components/Banner/Banner.tsx"
+            },
+            "declarations": [
+              {
+                "name": "BannerProps",
+                "fileName": "src/components/Banner/Banner.tsx"
+              }
+            ]
+          },
+          "className": {
+            "name": "className",
+            "required": false,
+            "type": {
+              "name": "string"
+            },
+            "description": "Extra classes, merged with `cn`.",
+            "defaultValue": null,
+            "parent": {
+              "name": "BannerProps",
+              "fileName": "src/components/Banner/Banner.tsx"
+            },
+            "declarations": [
+              {
+                "name": "BannerProps",
+                "fileName": "src/components/Banner/Banner.tsx"
+              }
+            ]
+          }
+        }
+      },
+      "argTypes": {
+        "tone": {
+          "name": "tone",
+          "description": "`info`, `success` (solid), `warning` (\"Warning:\"), `fail` (role alert, \"Error:\") or `danger` (solid red, \"Danger:\"). A `title` replaces the prefix. `error` is the old name of `fail`.",
+          "type": {
+            "required": false,
+            "raw": "\"error\" | \"danger\" | \"fail\" | \"info\" | \"success\" | \"warning\"",
+            "name": "enum",
+            "value": [
+              "error",
+              "danger",
+              "fail",
+              "info",
+              "success",
+              "warning"
+            ]
+          },
+          "table": {
+            "type": {
+              "summary": "\"error\" | \"danger\" | \"fail\" | \"info\" | \"success\" | \"warning\""
+            },
+            "defaultValue": {
+              "summary": "\"info\""
+            }
+          }
+        },
+        "children": {
+          "name": "children",
+          "description": "The message: one or two sentences.",
+          "type": {
+            "required": true,
+            "name": "other",
+            "value": "ReactNode"
+          },
+          "table": {
+            "type": {
+              "summary": "ReactNode"
+            }
+          }
+        },
+        "actions": {
+          "name": "actions",
+          "description": "Buttons such as Reconnect.",
+          "type": {
+            "required": false,
+            "name": "other",
+            "value": "ReactNode"
+          },
+          "table": {
+            "type": {
+              "summary": "ReactNode"
+            }
+          }
+        },
+        "onDismiss": {
+          "name": "onDismiss",
+          "description": "Shows a Dismiss button. Errors that block the task should not be dismissible.",
+          "type": {
+            "required": false,
+            "name": "function",
+            "value": "() => void"
+          },
+          "table": {
+            "type": {
+              "summary": "() => void"
+            }
+          }
+        },
+        "floating": {
+          "name": "floating",
+          "description": "Fixed to the bottom-right corner: a toast. Use for confirmations, never for blocking errors.",
+          "type": {
+            "required": false,
+            "name": "boolean"
+          },
+          "table": {
+            "type": {
+              "summary": "boolean"
+            },
+            "defaultValue": {
+              "summary": "false"
+            }
+          }
+        },
+        "layout": {
+          "name": "layout",
+          "description": "`inline` sits in the flow; `page` runs full width under the header, a rule below only.",
+          "type": {
+            "required": false,
+            "raw": "\"inline\" | \"page\"",
+            "name": "enum",
+            "value": [
+              "inline",
+              "page"
+            ]
+          },
+          "table": {
+            "type": {
+              "summary": "\"inline\" | \"page\""
+            },
+            "defaultValue": {
+              "summary": "\"inline\""
+            }
+          }
+        },
+        "size": {
+          "name": "size",
+          "description": "`sm`: inside a form or an ActionBar. Omit for the full size.",
+          "type": {
+            "required": false,
+            "raw": "\"sm\"",
+            "name": "enum",
+            "value": [
+              "sm"
+            ]
+          },
+          "table": {
+            "type": {
+              "summary": "\"sm\""
+            }
+          }
+        },
+        "title": {
+          "name": "title",
+          "description": "A heading-size line above the message: \"Connection lost.\"",
+          "type": {
+            "required": false,
+            "name": "other",
+            "value": "ReactNode"
+          },
+          "table": {
+            "type": {
+              "summary": "ReactNode"
+            }
+          }
+        },
+        "media": {
+          "name": "media",
+          "description": "One character picture on a light tile; hidden on phones.",
+          "type": {
+            "required": false,
+            "name": "other",
+            "value": "ReactNode"
+          },
+          "table": {
+            "type": {
+              "summary": "ReactNode"
+            }
+          }
+        },
+        "stacked": {
+          "name": "stacked",
+          "description": "Forces the phone layout of a `page` banner in a narrow container.",
+          "type": {
+            "required": false,
+            "name": "boolean"
+          },
+          "table": {
+            "type": {
+              "summary": "boolean"
+            },
+            "defaultValue": {
+              "summary": "false"
+            }
+          }
+        },
+        "className": {
+          "name": "className",
+          "description": "Extra classes, merged with `cn`.",
+          "type": {
+            "required": false,
+            "name": "string"
+          },
+          "table": {
+            "type": {
+              "summary": "string"
+            }
+          }
+        }
+      }
+    }
+  }
+}

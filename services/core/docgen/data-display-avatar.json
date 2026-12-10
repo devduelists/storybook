@@ -1,0 +1,218 @@
+{
+  "components": {
+    "data-display-avatar": {
+      "id": "data-display-avatar",
+      "path": "./src/components/Avatar/Avatar.stories.tsx",
+      "name": "Avatar",
+      "description": "A player's picture as a square tile, never round. If the picture fails, the first letter of the name.",
+      "jsDocTags": {
+        "example": [
+          "```tsx\n<Avatar src={avatarUrl} name=\"Kaiba\" size={48} />\n```"
+        ]
+      },
+      "reactComponentMeta": {
+        "displayName": "Avatar",
+        "exportName": "Avatar",
+        "filePath": "src/components/Avatar/Avatar.tsx",
+        "props": {
+          "src": {
+            "name": "src",
+            "required": true,
+            "type": {
+              "name": "ImageSource"
+            },
+            "description": "The URL of a `-ui.webp` file, or an `<img />` or `<Character />`.",
+            "defaultValue": null,
+            "parent": {
+              "name": "AvatarProps",
+              "fileName": "src/components/Avatar/Avatar.tsx"
+            },
+            "declarations": [
+              {
+                "name": "AvatarProps",
+                "fileName": "src/components/Avatar/Avatar.tsx"
+              }
+            ]
+          },
+          "name": {
+            "name": "name",
+            "required": false,
+            "type": {
+              "name": "string"
+            },
+            "description": "The player's name, for the alt text.",
+            "defaultValue": null,
+            "parent": {
+              "name": "AvatarProps",
+              "fileName": "src/components/Avatar/Avatar.tsx"
+            },
+            "declarations": [
+              {
+                "name": "AvatarProps",
+                "fileName": "src/components/Avatar/Avatar.tsx"
+              }
+            ]
+          },
+          "size": {
+            "name": "size",
+            "required": false,
+            "type": {
+              "name": "enum",
+              "raw": "24 | 32 | 48 | 96",
+              "value": [
+                {
+                  "value": "24"
+                },
+                {
+                  "value": "32"
+                },
+                {
+                  "value": "48"
+                },
+                {
+                  "value": "96"
+                }
+              ]
+            },
+            "description": "Side in pixels: 24, 32, 48 or 96.",
+            "defaultValue": {
+              "value": "32"
+            },
+            "parent": {
+              "name": "AvatarProps",
+              "fileName": "src/components/Avatar/Avatar.tsx"
+            },
+            "declarations": [
+              {
+                "name": "AvatarProps",
+                "fileName": "src/components/Avatar/Avatar.tsx"
+              }
+            ]
+          },
+          "ruled": {
+            "name": "ruled",
+            "required": false,
+            "type": {
+              "name": "boolean"
+            },
+            "description": "Adds the 1px `text` rule (automatic inside `data-theme=\"light\"`).",
+            "defaultValue": {
+              "value": "false"
+            },
+            "parent": {
+              "name": "AvatarProps",
+              "fileName": "src/components/Avatar/Avatar.tsx"
+            },
+            "declarations": [
+              {
+                "name": "AvatarProps",
+                "fileName": "src/components/Avatar/Avatar.tsx"
+              }
+            ]
+          },
+          "ref": {
+            "name": "ref",
+            "required": false,
+            "type": {
+              "name": "Ref<HTMLImageElement> | undefined"
+            },
+            "description": "Forwarded to the `<img>`.",
+            "defaultValue": null,
+            "parent": {
+              "name": "AvatarProps",
+              "fileName": "src/components/Avatar/Avatar.tsx"
+            },
+            "declarations": [
+              {
+                "name": "AvatarProps",
+                "fileName": "src/components/Avatar/Avatar.tsx"
+              }
+            ]
+          }
+        }
+      },
+      "argTypes": {
+        "src": {
+          "name": "src",
+          "description": "The URL of a `-ui.webp` file, or an `<img />` or `<Character />`.",
+          "type": {
+            "required": true,
+            "name": "other",
+            "value": "ImageSource"
+          },
+          "table": {
+            "type": {
+              "summary": "ImageSource"
+            }
+          }
+        },
+        "name": {
+          "name": "name",
+          "description": "The player's name, for the alt text.",
+          "type": {
+            "required": false,
+            "name": "string"
+          },
+          "table": {
+            "type": {
+              "summary": "string"
+            }
+          }
+        },
+        "size": {
+          "name": "size",
+          "description": "Side in pixels: 24, 32, 48 or 96.",
+          "type": {
+            "required": false,
+            "raw": "24 | 32 | 48 | 96",
+            "name": "enum",
+            "value": [
+              24,
+              32,
+              48,
+              96
+            ]
+          },
+          "table": {
+            "type": {
+              "summary": "24 | 32 | 48 | 96"
+            },
+            "defaultValue": {
+              "summary": "32"
+            }
+          }
+        },
+        "ruled": {
+          "name": "ruled",
+          "description": "Adds the 1px `text` rule (automatic inside `data-theme=\"light\"`).",
+          "type": {
+            "required": false,
+            "name": "boolean"
+          },
+          "table": {
+            "type": {
+              "summary": "boolean"
+            },
+            "defaultValue": {
+              "summary": "false"
+            }
+          }
+        },
+        "ref": {
+          "name": "ref",
+          "description": "Forwarded to the `<img>`.",
+          "type": {
+            "required": false,
+            "name": "other",
+            "value": "Ref<HTMLImageElement> | undefined"
+          },
+          "table": {
+            "type": {
+              "summary": "Ref<HTMLImageElement> | undefined"
+            }
+          }
+        }
+      }
+    }
+  }
+}

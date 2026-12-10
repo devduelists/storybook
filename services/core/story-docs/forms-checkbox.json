@@ -1,0 +1,206 @@
+{
+  "components": {
+    "forms-checkbox": {
+      "id": "forms-checkbox",
+      "name": "Checkbox",
+      "path": "./src/components/Checkbox/Checkbox.stories.tsx",
+      "import": "import { Checkbox } from '@devduelists/ds';",
+      "stories": {
+        "forms-checkbox--off": {
+          "id": "forms-checkbox--off",
+          "name": "Off",
+          "snippet": "const Off = () => <Checkbox label=\"Open rooms only\" />;",
+          "template": [
+            "const Off = () => <Checkbox",
+            {
+              "kind": "attr",
+              "arg": "label",
+              "text": " label=\"Open rooms only\"",
+              "space": " "
+            },
+            {
+              "kind": "attrs",
+              "spread": true,
+              "except": [
+                "label"
+              ],
+              "separator": " ",
+              "text": "",
+              "space": " "
+            },
+            " />;"
+          ]
+        },
+        "forms-checkbox--on": {
+          "id": "forms-checkbox--on",
+          "name": "On",
+          "snippet": "const On = () => <Checkbox label=\"Open rooms only\" defaultChecked />;",
+          "template": [
+            "const On = () => <Checkbox",
+            {
+              "kind": "attr",
+              "arg": "label",
+              "text": " label=\"Open rooms only\"",
+              "space": " "
+            },
+            {
+              "kind": "attr",
+              "arg": "defaultChecked",
+              "text": " defaultChecked",
+              "space": " "
+            },
+            {
+              "kind": "attrs",
+              "spread": true,
+              "except": [
+                "label",
+                "defaultChecked"
+              ],
+              "separator": " ",
+              "text": "",
+              "space": " "
+            },
+            " />;"
+          ]
+        },
+        "forms-checkbox--with-description": {
+          "id": "forms-checkbox--with-description",
+          "name": "With Description",
+          "snippet": "const WithDescription = () => (\n  <Checkbox\n    label=\"Allow spectators\"\n    description=\"Up to 8 players can watch the duel.\"\n  />\n);",
+          "template": [
+            "const WithDescription = () => (\n  <Checkbox",
+            {
+              "kind": "attr",
+              "arg": "label",
+              "text": "\n    label=\"Allow spectators\"",
+              "space": "\n    "
+            },
+            {
+              "kind": "attr",
+              "arg": "description",
+              "text": "\n    description=\"Up to 8 players can watch the duel.\"",
+              "space": "\n    "
+            },
+            {
+              "kind": "attrs",
+              "spread": true,
+              "except": [
+                "label",
+                "description"
+              ],
+              "separator": "\n    ",
+              "text": "",
+              "space": "\n    "
+            },
+            "\n  />\n);"
+          ]
+        },
+        "forms-checkbox--with-children": {
+          "id": "forms-checkbox--with-children",
+          "name": "With Children",
+          "snippet": "const WithChildren = () => (\n  <Checkbox label={undefined}>\n    Side deck allowed\n  </Checkbox>\n);",
+          "template": [
+            "const WithChildren = () => (\n  <Checkbox",
+            {
+              "kind": "attr",
+              "arg": "label",
+              "text": " label={undefined}",
+              "space": " "
+            },
+            {
+              "kind": "attrs",
+              "spread": true,
+              "except": [
+                "label",
+                "children"
+              ],
+              "separator": " ",
+              "text": "",
+              "space": " "
+            },
+            ">",
+            {
+              "kind": "text",
+              "arg": "children",
+              "text": "\n    Side deck allowed",
+              "space": "\n    "
+            },
+            "\n  </Checkbox>\n);"
+          ]
+        },
+        "forms-checkbox--disabled": {
+          "id": "forms-checkbox--disabled",
+          "name": "Disabled",
+          "snippet": "const Disabled = () => <Checkbox label=\"Open rooms only\" disabled />;",
+          "template": [
+            "const Disabled = () => <Checkbox",
+            {
+              "kind": "attr",
+              "arg": "label",
+              "text": " label=\"Open rooms only\"",
+              "space": " "
+            },
+            {
+              "kind": "attr",
+              "arg": "disabled",
+              "text": " disabled",
+              "space": " "
+            },
+            {
+              "kind": "attrs",
+              "spread": true,
+              "except": [
+                "label",
+                "disabled"
+              ],
+              "separator": " ",
+              "text": "",
+              "space": " "
+            },
+            " />;"
+          ]
+        },
+        "forms-checkbox--disabled-on": {
+          "id": "forms-checkbox--disabled-on",
+          "name": "Disabled On",
+          "snippet": "const DisabledOn = () => (\n  <Checkbox label=\"Open rooms only\" disabled defaultChecked />\n);",
+          "template": [
+            "const DisabledOn = () => (\n  <Checkbox",
+            {
+              "kind": "attr",
+              "arg": "label",
+              "text": " label=\"Open rooms only\"",
+              "space": " "
+            },
+            {
+              "kind": "attr",
+              "arg": "disabled",
+              "text": " disabled",
+              "space": " "
+            },
+            {
+              "kind": "attr",
+              "arg": "defaultChecked",
+              "text": " defaultChecked",
+              "space": " "
+            },
+            {
+              "kind": "attrs",
+              "spread": true,
+              "except": [
+                "label",
+                "disabled",
+                "defaultChecked"
+              ],
+              "separator": " ",
+              "text": "",
+              "space": " "
+            },
+            " />\n);"
+          ]
+        }
+      }
+    }
+  },
+  "nonManifestStories": {}
+}

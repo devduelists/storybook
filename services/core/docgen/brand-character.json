@@ -1,0 +1,246 @@
+{
+  "components": {
+    "brand-character": {
+      "id": "brand-character",
+      "path": "./src/components/Character/Character.stories.tsx",
+      "name": "Character",
+      "description": "Patch or Loop in one of their poses, as an image. Never recoloured or cropped into the figure.",
+      "jsDocTags": {
+        "example": [
+          "```tsx\n<Character name=\"loop\" pose=\"duel\" outline />\n```"
+        ]
+      },
+      "reactComponentMeta": {
+        "displayName": "Character",
+        "exportName": "Character",
+        "filePath": "src/components/Character/Character.tsx",
+        "props": {
+          "name": {
+            "name": "name",
+            "required": true,
+            "type": {
+              "name": "enum",
+              "raw": "\"loop\" | \"patch\"",
+              "value": [
+                {
+                  "value": "\"loop\""
+                },
+                {
+                  "value": "\"patch\""
+                }
+              ]
+            },
+            "description": "`loop` or `patch`.",
+            "defaultValue": null,
+            "parent": {
+              "name": "CharacterPicture",
+              "fileName": "src/components/Character/Character.tsx"
+            },
+            "declarations": [
+              {
+                "name": "TypeLiteral",
+                "fileName": "src/components/Character/Character.tsx"
+              }
+            ]
+          },
+          "pose": {
+            "name": "pose",
+            "required": true,
+            "type": {
+              "name": "enum",
+              "raw": "\"avatar\" | \"duel\" | \"invite\" | \"l1\" | \"lost\" | \"p7\" | \"search\" | \"shuffle\" | \"solved\"",
+              "value": [
+                {
+                  "value": "\"avatar\""
+                },
+                {
+                  "value": "\"duel\""
+                },
+                {
+                  "value": "\"invite\""
+                },
+                {
+                  "value": "\"l1\""
+                },
+                {
+                  "value": "\"lost\""
+                },
+                {
+                  "value": "\"p7\""
+                },
+                {
+                  "value": "\"search\""
+                },
+                {
+                  "value": "\"shuffle\""
+                },
+                {
+                  "value": "\"solved\""
+                }
+              ]
+            },
+            "description": "A pose that character has: Loop `avatar`, `duel`, `invite`, `l1`, `shuffle`; Patch `avatar`, `lost`, `p7`, `search`, `solved`.",
+            "defaultValue": null,
+            "parent": {
+              "name": "CharacterPicture",
+              "fileName": "src/components/Character/Character.tsx"
+            },
+            "declarations": [
+              {
+                "name": "TypeLiteral",
+                "fileName": "src/components/Character/Character.tsx"
+              }
+            ]
+          },
+          "outline": {
+            "name": "outline",
+            "required": false,
+            "type": {
+              "name": "boolean"
+            },
+            "description": "The cut with an ivory outline, for charcoal grounds. Without it, place the character on silver or ivory.",
+            "defaultValue": null,
+            "parent": {
+              "name": "CharacterPicture",
+              "fileName": "src/components/Character/Character.tsx"
+            },
+            "declarations": [
+              {
+                "name": "TypeLiteral",
+                "fileName": "src/components/Character/Character.tsx"
+              }
+            ]
+          },
+          "alt": {
+            "name": "alt",
+            "required": false,
+            "type": {
+              "name": "string"
+            },
+            "description": "Empty by default: the character decorates text that already says it. Describe the pose when it stands alone.",
+            "defaultValue": {
+              "value": "\"\""
+            },
+            "parent": {
+              "name": "CharacterProps",
+              "fileName": "src/components/Character/Character.tsx"
+            },
+            "declarations": [
+              {
+                "name": "TypeLiteral",
+                "fileName": "src/components/Character/Character.tsx"
+              }
+            ]
+          },
+          "ref": {
+            "name": "ref",
+            "required": false,
+            "type": {
+              "name": "Ref<HTMLImageElement> | undefined"
+            },
+            "description": "Forwarded to the `<img>`.",
+            "defaultValue": null,
+            "parent": {
+              "name": "CharacterProps",
+              "fileName": "src/components/Character/Character.tsx"
+            },
+            "declarations": [
+              {
+                "name": "TypeLiteral",
+                "fileName": "src/components/Character/Character.tsx"
+              }
+            ]
+          }
+        }
+      },
+      "argTypes": {
+        "name": {
+          "name": "name",
+          "description": "`loop` or `patch`.",
+          "type": {
+            "required": true,
+            "raw": "\"loop\" | \"patch\"",
+            "name": "enum",
+            "value": [
+              "loop",
+              "patch"
+            ]
+          },
+          "table": {
+            "type": {
+              "summary": "\"loop\" | \"patch\""
+            }
+          }
+        },
+        "pose": {
+          "name": "pose",
+          "description": "A pose that character has: Loop `avatar`, `duel`, `invite`, `l1`, `shuffle`; Patch `avatar`, `lost`, `p7`, `search`, `solved`.",
+          "type": {
+            "required": true,
+            "raw": "\"avatar\" | \"duel\" | \"invite\" | \"l1\" | \"lost\" | \"p7\" | \"search\" | \"shuffle\" | \"solved\"",
+            "name": "enum",
+            "value": [
+              "avatar",
+              "duel",
+              "invite",
+              "l1",
+              "lost",
+              "p7",
+              "search",
+              "shuffle",
+              "solved"
+            ]
+          },
+          "table": {
+            "type": {
+              "summary": "\"avatar\" | \"duel\" | \"invite\" | \"l1\" | \"lost\" | \"p7\" | \"search\" | \"shuffle\" | \"solved\""
+            }
+          }
+        },
+        "outline": {
+          "name": "outline",
+          "description": "The cut with an ivory outline, for charcoal grounds. Without it, place the character on silver or ivory.",
+          "type": {
+            "required": false,
+            "name": "boolean"
+          },
+          "table": {
+            "type": {
+              "summary": "boolean"
+            }
+          }
+        },
+        "alt": {
+          "name": "alt",
+          "description": "Empty by default: the character decorates text that already says it. Describe the pose when it stands alone.",
+          "type": {
+            "required": false,
+            "name": "string"
+          },
+          "table": {
+            "type": {
+              "summary": "string"
+            },
+            "defaultValue": {
+              "summary": "\"\""
+            }
+          }
+        },
+        "ref": {
+          "name": "ref",
+          "description": "Forwarded to the `<img>`.",
+          "type": {
+            "required": false,
+            "name": "other",
+            "value": "Ref<HTMLImageElement> | undefined"
+          },
+          "table": {
+            "type": {
+              "summary": "Ref<HTMLImageElement> | undefined"
+            }
+          }
+        }
+      }
+    }
+  }
+}

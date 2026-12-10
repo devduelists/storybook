@@ -1,0 +1,122 @@
+{
+  "components": {
+    "layout-actionbar": {
+      "id": "layout-actionbar",
+      "path": "./src/components/ActionBar/ActionBar.stories.tsx",
+      "name": "ActionBar",
+      "description": "The one action pinned to the bottom of a phone screen. Its height is --actionbar-h;\ngive what scrolls behind it room with `ds:actionbar-room`.",
+      "jsDocTags": {
+        "example": [
+          "```tsx\n<ActionBar message={<Banner size=\"sm\">One seat left.</Banner>}>\n  <Button size=\"lg\" fullWidth>Take a seat</Button>\n</ActionBar>\n```"
+        ]
+      },
+      "reactComponentMeta": {
+        "displayName": "ActionBar",
+        "exportName": "ActionBar",
+        "filePath": "src/components/ActionBar/ActionBar.tsx",
+        "props": {
+          "message": {
+            "name": "message",
+            "required": false,
+            "type": {
+              "name": "ReactNode"
+            },
+            "description": "A `Banner size=\"sm\"` about the action, shown above it.",
+            "defaultValue": null,
+            "parent": {
+              "name": "ActionBarProps",
+              "fileName": "src/components/ActionBar/ActionBar.tsx"
+            },
+            "declarations": [
+              {
+                "name": "ActionBarProps",
+                "fileName": "src/components/ActionBar/ActionBar.tsx"
+              }
+            ]
+          },
+          "children": {
+            "name": "children",
+            "required": true,
+            "type": {
+              "name": "ReactNode"
+            },
+            "description": "The one Button, `size=\"lg\"`.",
+            "defaultValue": null,
+            "parent": {
+              "name": "ActionBarProps",
+              "fileName": "src/components/ActionBar/ActionBar.tsx"
+            },
+            "declarations": [
+              {
+                "name": "ActionBarProps",
+                "fileName": "src/components/ActionBar/ActionBar.tsx"
+              }
+            ]
+          },
+          "className": {
+            "name": "className",
+            "required": false,
+            "type": {
+              "name": "string"
+            },
+            "description": "Extra classes, merged with `cn`.",
+            "defaultValue": null,
+            "parent": {
+              "name": "ActionBarProps",
+              "fileName": "src/components/ActionBar/ActionBar.tsx"
+            },
+            "declarations": [
+              {
+                "name": "ActionBarProps",
+                "fileName": "src/components/ActionBar/ActionBar.tsx"
+              }
+            ]
+          }
+        }
+      },
+      "argTypes": {
+        "message": {
+          "name": "message",
+          "description": "A `Banner size=\"sm\"` about the action, shown above it.",
+          "type": {
+            "required": false,
+            "name": "other",
+            "value": "ReactNode"
+          },
+          "table": {
+            "type": {
+              "summary": "ReactNode"
+            }
+          }
+        },
+        "children": {
+          "name": "children",
+          "description": "The one Button, `size=\"lg\"`.",
+          "type": {
+            "required": true,
+            "name": "other",
+            "value": "ReactNode"
+          },
+          "table": {
+            "type": {
+              "summary": "ReactNode"
+            }
+          }
+        },
+        "className": {
+          "name": "className",
+          "description": "Extra classes, merged with `cn`.",
+          "type": {
+            "required": false,
+            "name": "string"
+          },
+          "table": {
+            "type": {
+              "summary": "string"
+            }
+          }
+        }
+      }
+    }
+  }
+}

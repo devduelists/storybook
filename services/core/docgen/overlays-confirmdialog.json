@@ -1,0 +1,426 @@
+{
+  "components": {
+    "overlays-confirmdialog": {
+      "id": "overlays-confirmdialog",
+      "path": "./src/components/ConfirmDialog/ConfirmDialog.stories.tsx",
+      "name": "ConfirmDialog",
+      "description": "Asks before an action that cannot be undone. Focus starts on Cancel; Escape, Cancel and the scrim cancel.",
+      "jsDocTags": {
+        "example": [
+          "```tsx\n<ConfirmDialog\n  open={open}\n  title=\"Delete Branded Despia?\"\n  confirmLabel=\"Delete deck\"\n  tone=\"danger\"\n  onConfirm={remove}\n  onCancel={close}\n/>\n```"
+        ]
+      },
+      "reactComponentMeta": {
+        "displayName": "ConfirmDialog",
+        "exportName": "ConfirmDialog",
+        "filePath": "src/components/ConfirmDialog/ConfirmDialog.tsx",
+        "props": {
+          "loading": {
+            "name": "loading",
+            "required": false,
+            "type": {
+              "name": "boolean"
+            },
+            "description": "The confirmed action is running: Cancel disabled, Escape and the scrim ignored.",
+            "defaultValue": {
+              "value": "false"
+            },
+            "parent": {
+              "name": "ConfirmDialogProps",
+              "fileName": "src/components/ConfirmDialog/ConfirmDialog.tsx"
+            },
+            "declarations": [
+              {
+                "name": "ConfirmDialogProps",
+                "fileName": "src/components/ConfirmDialog/ConfirmDialog.tsx"
+              }
+            ]
+          },
+          "loadingLabel": {
+            "name": "loadingLabel",
+            "required": false,
+            "type": {
+              "name": "string"
+            },
+            "description": "What is happening: `Deleting…`.",
+            "defaultValue": null,
+            "parent": {
+              "name": "ConfirmDialogProps",
+              "fileName": "src/components/ConfirmDialog/ConfirmDialog.tsx"
+            },
+            "declarations": [
+              {
+                "name": "ConfirmDialogProps",
+                "fileName": "src/components/ConfirmDialog/ConfirmDialog.tsx"
+              }
+            ]
+          },
+          "open": {
+            "name": "open",
+            "required": true,
+            "type": {
+              "name": "boolean"
+            },
+            "description": "Shows the dialog.",
+            "defaultValue": null,
+            "parent": {
+              "name": "ConfirmDialogProps",
+              "fileName": "src/components/ConfirmDialog/ConfirmDialog.tsx"
+            },
+            "declarations": [
+              {
+                "name": "ConfirmDialogProps",
+                "fileName": "src/components/ConfirmDialog/ConfirmDialog.tsx"
+              }
+            ]
+          },
+          "title": {
+            "name": "title",
+            "required": true,
+            "type": {
+              "name": "ReactNode"
+            },
+            "description": "A question naming the thing: \"Delete Branded Despia?\"",
+            "defaultValue": null,
+            "parent": {
+              "name": "ConfirmDialogProps",
+              "fileName": "src/components/ConfirmDialog/ConfirmDialog.tsx"
+            },
+            "declarations": [
+              {
+                "name": "ConfirmDialogProps",
+                "fileName": "src/components/ConfirmDialog/ConfirmDialog.tsx"
+              }
+            ]
+          },
+          "children": {
+            "name": "children",
+            "required": false,
+            "type": {
+              "name": "ReactNode"
+            },
+            "description": "What happens, in one or two sentences.",
+            "defaultValue": null,
+            "parent": {
+              "name": "ConfirmDialogProps",
+              "fileName": "src/components/ConfirmDialog/ConfirmDialog.tsx"
+            },
+            "declarations": [
+              {
+                "name": "ConfirmDialogProps",
+                "fileName": "src/components/ConfirmDialog/ConfirmDialog.tsx"
+              }
+            ]
+          },
+          "confirmLabel": {
+            "name": "confirmLabel",
+            "required": false,
+            "type": {
+              "name": "string"
+            },
+            "description": "A verb: \"Delete deck\".",
+            "defaultValue": {
+              "value": "\"Confirm\""
+            },
+            "parent": {
+              "name": "ConfirmDialogProps",
+              "fileName": "src/components/ConfirmDialog/ConfirmDialog.tsx"
+            },
+            "declarations": [
+              {
+                "name": "ConfirmDialogProps",
+                "fileName": "src/components/ConfirmDialog/ConfirmDialog.tsx"
+              }
+            ]
+          },
+          "cancelLabel": {
+            "name": "cancelLabel",
+            "required": false,
+            "type": {
+              "name": "string"
+            },
+            "description": "The word on the cancel button.",
+            "defaultValue": {
+              "value": "\"Cancel\""
+            },
+            "parent": {
+              "name": "ConfirmDialogProps",
+              "fileName": "src/components/ConfirmDialog/ConfirmDialog.tsx"
+            },
+            "declarations": [
+              {
+                "name": "ConfirmDialogProps",
+                "fileName": "src/components/ConfirmDialog/ConfirmDialog.tsx"
+              }
+            ]
+          },
+          "tone": {
+            "name": "tone",
+            "required": false,
+            "type": {
+              "name": "enum",
+              "raw": "\"danger\" | \"fail\" | \"info\" | \"success\" | \"warning\"",
+              "value": [
+                {
+                  "value": "\"danger\""
+                },
+                {
+                  "value": "\"fail\""
+                },
+                {
+                  "value": "\"info\""
+                },
+                {
+                  "value": "\"success\""
+                },
+                {
+                  "value": "\"warning\""
+                }
+              ]
+            },
+            "description": "The confirm button's tone. `danger` for an action that cannot be undone; `warning` for one with a cost. Without it, the primary button.",
+            "defaultValue": null,
+            "parent": {
+              "name": "ConfirmDialogProps",
+              "fileName": "src/components/ConfirmDialog/ConfirmDialog.tsx"
+            },
+            "declarations": [
+              {
+                "name": "ConfirmDialogProps",
+                "fileName": "src/components/ConfirmDialog/ConfirmDialog.tsx"
+              }
+            ]
+          },
+          "danger": {
+            "name": "danger",
+            "required": false,
+            "type": {
+              "name": "boolean"
+            },
+            "description": "",
+            "defaultValue": {
+              "value": "false"
+            },
+            "parent": {
+              "name": "ConfirmDialogProps",
+              "fileName": "src/components/ConfirmDialog/ConfirmDialog.tsx"
+            },
+            "declarations": [
+              {
+                "name": "ConfirmDialogProps",
+                "fileName": "src/components/ConfirmDialog/ConfirmDialog.tsx"
+              }
+            ]
+          },
+          "onConfirm": {
+            "name": "onConfirm",
+            "required": true,
+            "type": {
+              "name": "() => void"
+            },
+            "description": "Called when the player confirms.",
+            "defaultValue": null,
+            "parent": {
+              "name": "ConfirmDialogProps",
+              "fileName": "src/components/ConfirmDialog/ConfirmDialog.tsx"
+            },
+            "declarations": [
+              {
+                "name": "ConfirmDialogProps",
+                "fileName": "src/components/ConfirmDialog/ConfirmDialog.tsx"
+              }
+            ]
+          },
+          "onCancel": {
+            "name": "onCancel",
+            "required": true,
+            "type": {
+              "name": "() => void"
+            },
+            "description": "Called on Cancel, Escape or a click on the scrim.",
+            "defaultValue": null,
+            "parent": {
+              "name": "ConfirmDialogProps",
+              "fileName": "src/components/ConfirmDialog/ConfirmDialog.tsx"
+            },
+            "declarations": [
+              {
+                "name": "ConfirmDialogProps",
+                "fileName": "src/components/ConfirmDialog/ConfirmDialog.tsx"
+              }
+            ]
+          }
+        }
+      },
+      "argTypes": {
+        "loading": {
+          "name": "loading",
+          "description": "The confirmed action is running: Cancel disabled, Escape and the scrim ignored.",
+          "type": {
+            "required": false,
+            "name": "boolean"
+          },
+          "table": {
+            "type": {
+              "summary": "boolean"
+            },
+            "defaultValue": {
+              "summary": "false"
+            }
+          }
+        },
+        "loadingLabel": {
+          "name": "loadingLabel",
+          "description": "What is happening: `Deleting…`.",
+          "type": {
+            "required": false,
+            "name": "string"
+          },
+          "table": {
+            "type": {
+              "summary": "string"
+            }
+          }
+        },
+        "open": {
+          "name": "open",
+          "description": "Shows the dialog.",
+          "type": {
+            "required": true,
+            "name": "boolean"
+          },
+          "table": {
+            "type": {
+              "summary": "boolean"
+            }
+          }
+        },
+        "title": {
+          "name": "title",
+          "description": "A question naming the thing: \"Delete Branded Despia?\"",
+          "type": {
+            "required": true,
+            "name": "other",
+            "value": "ReactNode"
+          },
+          "table": {
+            "type": {
+              "summary": "ReactNode"
+            }
+          }
+        },
+        "children": {
+          "name": "children",
+          "description": "What happens, in one or two sentences.",
+          "type": {
+            "required": false,
+            "name": "other",
+            "value": "ReactNode"
+          },
+          "table": {
+            "type": {
+              "summary": "ReactNode"
+            }
+          }
+        },
+        "confirmLabel": {
+          "name": "confirmLabel",
+          "description": "A verb: \"Delete deck\".",
+          "type": {
+            "required": false,
+            "name": "string"
+          },
+          "table": {
+            "type": {
+              "summary": "string"
+            },
+            "defaultValue": {
+              "summary": "\"Confirm\""
+            }
+          }
+        },
+        "cancelLabel": {
+          "name": "cancelLabel",
+          "description": "The word on the cancel button.",
+          "type": {
+            "required": false,
+            "name": "string"
+          },
+          "table": {
+            "type": {
+              "summary": "string"
+            },
+            "defaultValue": {
+              "summary": "\"Cancel\""
+            }
+          }
+        },
+        "tone": {
+          "name": "tone",
+          "description": "The confirm button's tone. `danger` for an action that cannot be undone; `warning` for one with a cost. Without it, the primary button.",
+          "type": {
+            "required": false,
+            "raw": "\"danger\" | \"fail\" | \"info\" | \"success\" | \"warning\"",
+            "name": "enum",
+            "value": [
+              "danger",
+              "fail",
+              "info",
+              "success",
+              "warning"
+            ]
+          },
+          "table": {
+            "type": {
+              "summary": "\"danger\" | \"fail\" | \"info\" | \"success\" | \"warning\""
+            }
+          }
+        },
+        "danger": {
+          "name": "danger",
+          "description": "",
+          "type": {
+            "required": false,
+            "name": "boolean"
+          },
+          "table": {
+            "type": {
+              "summary": "boolean"
+            },
+            "defaultValue": {
+              "summary": "false"
+            }
+          }
+        },
+        "onConfirm": {
+          "name": "onConfirm",
+          "description": "Called when the player confirms.",
+          "type": {
+            "required": true,
+            "name": "function",
+            "value": "() => void"
+          },
+          "table": {
+            "type": {
+              "summary": "() => void"
+            }
+          }
+        },
+        "onCancel": {
+          "name": "onCancel",
+          "description": "Called on Cancel, Escape or a click on the scrim.",
+          "type": {
+            "required": true,
+            "name": "function",
+            "value": "() => void"
+          },
+          "table": {
+            "type": {
+              "summary": "() => void"
+            }
+          }
+        }
+      }
+    }
+  }
+}

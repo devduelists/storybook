@@ -1,0 +1,258 @@
+{
+  "components": {
+    "data-display-table": {
+      "id": "data-display-table",
+      "name": "Table",
+      "path": "./src/components/Table/Table.stories.tsx",
+      "import": "import { Button, Seats, Table } from '@devduelists/ds';",
+      "stories": {
+        "data-display-table--default": {
+          "id": "data-display-table--default",
+          "name": "Default",
+          "snippet": "const Default = () => (\n  <Table\n    columns={[\n      { key: \"room\", label: \"Room\", width: \"40%\" },\n      { key: \"host\", label: \"Host\", width: \"22%\" },\n      { key: \"seats\", label: \"Seats\", width: \"18%\" },\n      { key: \"action\", srLabel: \"Action\", width: \"20%\" },\n    ]}\n    rows={[\n      {\n        key: \"friday\",\n        cells: {\n          room: \"Friday night locals\",\n          host: <span className=\"ds:font-mono\">friday_dev</span>,\n          seats: <Seats taken={1} />,\n          action: (\n            <Button variant=\"secondary\" size=\"sm\" aria-label=\"Join Friday night locals\">\n              Join\n            </Button>\n          ),\n        },\n      },\n      {\n        key: \"snake\",\n        muted: true,\n        cells: {\n          room: \"Snake-Eye testing\",\n          host: <span className=\"ds:font-mono\">loop</span>,\n          seats: <Seats taken={2} />,\n          action: \"In a duel\",\n        },\n      },\n      {\n        key: \"tenpai\",\n        cells: {\n          room: \"Tenpai ladder, best of three, side deck allowed, judges on call all night\",\n          host: <span className=\"ds:font-mono\">patch</span>,\n          seats: <Seats taken={0} />,\n          action: (\n            <Button variant=\"secondary\" size=\"sm\" aria-label=\"Join Tenpai ladder\">\n              Join\n            </Button>\n          ),\n        },\n      },\n      {\n        key: \"branded\",\n        muted: true,\n        cells: {\n          room: \"Branded Despia\",\n          host: <span className=\"ds:font-mono\">mika</span>,\n          seats: <Seats taken={2} />,\n          action: \"Full\",\n        },\n      },\n    ]}\n    caption=\"Open rooms\"\n    className=\"ds:w-[640px]\"\n  />\n);",
+          "template": [
+            "const Default = () => (\n  <Table",
+            {
+              "kind": "attr",
+              "arg": "columns",
+              "text": "\n    columns={[\n      { key: \"room\", label: \"Room\", width: \"40%\" },\n      { key: \"host\", label: \"Host\", width: \"22%\" },\n      { key: \"seats\", label: \"Seats\", width: \"18%\" },\n      { key: \"action\", srLabel: \"Action\", width: \"20%\" },\n    ]}",
+              "space": "\n    "
+            },
+            {
+              "kind": "attr",
+              "arg": "rows",
+              "text": "\n    rows={[\n      {\n        key: \"friday\",\n        cells: {\n          room: \"Friday night locals\",\n          host: <span className=\"ds:font-mono\">friday_dev</span>,\n          seats: <Seats taken={1} />,\n          action: (\n            <Button variant=\"secondary\" size=\"sm\" aria-label=\"Join Friday night locals\">\n              Join\n            </Button>\n          ),\n        },\n      },\n      {\n        key: \"snake\",\n        muted: true,\n        cells: {\n          room: \"Snake-Eye testing\",\n          host: <span className=\"ds:font-mono\">loop</span>,\n          seats: <Seats taken={2} />,\n          action: \"In a duel\",\n        },\n      },\n      {\n        key: \"tenpai\",\n        cells: {\n          room: \"Tenpai ladder, best of three, side deck allowed, judges on call all night\",\n          host: <span className=\"ds:font-mono\">patch</span>,\n          seats: <Seats taken={0} />,\n          action: (\n            <Button variant=\"secondary\" size=\"sm\" aria-label=\"Join Tenpai ladder\">\n              Join\n            </Button>\n          ),\n        },\n      },\n      {\n        key: \"branded\",\n        muted: true,\n        cells: {\n          room: \"Branded Despia\",\n          host: <span className=\"ds:font-mono\">mika</span>,\n          seats: <Seats taken={2} />,\n          action: \"Full\",\n        },\n      },\n    ]}",
+              "space": "\n    "
+            },
+            {
+              "kind": "attr",
+              "arg": "caption",
+              "text": "\n    caption=\"Open rooms\"",
+              "space": "\n    "
+            },
+            {
+              "kind": "attr",
+              "arg": "className",
+              "text": "\n    className=\"ds:w-[640px]\"",
+              "space": "\n    "
+            },
+            {
+              "kind": "attrs",
+              "spread": true,
+              "except": [
+                "columns",
+                "rows",
+                "caption",
+                "className"
+              ],
+              "separator": "\n    ",
+              "text": "",
+              "space": "\n    "
+            },
+            "\n  />\n);"
+          ]
+        },
+        "data-display-table--loading": {
+          "id": "data-display-table--loading",
+          "name": "Loading",
+          "snippet": "const Loading = () => <div className=\"ds:flex ds:flex-col ds:gap-12\">\n  <p className=\"ds:m-0 ds:font-mono ds:text-mono\" role=\"status\">\n    Loading rooms…\n  </p>\n  <Table\n    columns={[\n      { key: \"room\", label: \"Room\", width: \"40%\" },\n      { key: \"host\", label: \"Host\", width: \"22%\" },\n      { key: \"seats\", label: \"Seats\", width: \"18%\" },\n      { key: \"action\", srLabel: \"Action\", width: \"20%\" },\n    ]}\n    rows={[\n      {\n        key: \"friday\",\n        cells: {\n          room: \"Friday night locals\",\n          host: <span className=\"ds:font-mono\">friday_dev</span>,\n          seats: <Seats taken={1} />,\n          action: (\n            <Button variant=\"secondary\" size=\"sm\" aria-label=\"Join Friday night locals\">\n              Join\n            </Button>\n          ),\n        },\n      },\n      {\n        key: \"snake\",\n        muted: true,\n        cells: {\n          room: \"Snake-Eye testing\",\n          host: <span className=\"ds:font-mono\">loop</span>,\n          seats: <Seats taken={2} />,\n          action: \"In a duel\",\n        },\n      },\n      {\n        key: \"tenpai\",\n        cells: {\n          room: \"Tenpai ladder, best of three, side deck allowed, judges on call all night\",\n          host: <span className=\"ds:font-mono\">patch</span>,\n          seats: <Seats taken={0} />,\n          action: (\n            <Button variant=\"secondary\" size=\"sm\" aria-label=\"Join Tenpai ladder\">\n              Join\n            </Button>\n          ),\n        },\n      },\n      {\n        key: \"branded\",\n        muted: true,\n        cells: {\n          room: \"Branded Despia\",\n          host: <span className=\"ds:font-mono\">mika</span>,\n          seats: <Seats taken={2} />,\n          action: \"Full\",\n        },\n      },\n    ]}\n    caption=\"Open rooms\"\n    className=\"ds:w-[640px]\"\n    loadingRows={4}\n  />\n</div>;",
+          "template": [
+            "const Loading = () => <div className=\"ds:flex ds:flex-col ds:gap-12\">\n  <p className=\"ds:m-0 ds:font-mono ds:text-mono\" role=\"status\">\n    Loading rooms…\n  </p>\n  <Table",
+            {
+              "kind": "attr",
+              "arg": "columns",
+              "text": "\n    columns={[\n      { key: \"room\", label: \"Room\", width: \"40%\" },\n      { key: \"host\", label: \"Host\", width: \"22%\" },\n      { key: \"seats\", label: \"Seats\", width: \"18%\" },\n      { key: \"action\", srLabel: \"Action\", width: \"20%\" },\n    ]}",
+              "space": "\n    "
+            },
+            {
+              "kind": "attr",
+              "arg": "rows",
+              "text": "\n    rows={[\n      {\n        key: \"friday\",\n        cells: {\n          room: \"Friday night locals\",\n          host: <span className=\"ds:font-mono\">friday_dev</span>,\n          seats: <Seats taken={1} />,\n          action: (\n            <Button variant=\"secondary\" size=\"sm\" aria-label=\"Join Friday night locals\">\n              Join\n            </Button>\n          ),\n        },\n      },\n      {\n        key: \"snake\",\n        muted: true,\n        cells: {\n          room: \"Snake-Eye testing\",\n          host: <span className=\"ds:font-mono\">loop</span>,\n          seats: <Seats taken={2} />,\n          action: \"In a duel\",\n        },\n      },\n      {\n        key: \"tenpai\",\n        cells: {\n          room: \"Tenpai ladder, best of three, side deck allowed, judges on call all night\",\n          host: <span className=\"ds:font-mono\">patch</span>,\n          seats: <Seats taken={0} />,\n          action: (\n            <Button variant=\"secondary\" size=\"sm\" aria-label=\"Join Tenpai ladder\">\n              Join\n            </Button>\n          ),\n        },\n      },\n      {\n        key: \"branded\",\n        muted: true,\n        cells: {\n          room: \"Branded Despia\",\n          host: <span className=\"ds:font-mono\">mika</span>,\n          seats: <Seats taken={2} />,\n          action: \"Full\",\n        },\n      },\n    ]}",
+              "space": "\n    "
+            },
+            {
+              "kind": "attr",
+              "arg": "caption",
+              "text": "\n    caption=\"Open rooms\"",
+              "space": "\n    "
+            },
+            {
+              "kind": "attr",
+              "arg": "className",
+              "text": "\n    className=\"ds:w-[640px]\"",
+              "space": "\n    "
+            },
+            {
+              "kind": "attr",
+              "arg": "loadingRows",
+              "text": "\n    loadingRows={4}",
+              "space": "\n    "
+            },
+            {
+              "kind": "attrs",
+              "spread": true,
+              "except": [
+                "columns",
+                "rows",
+                "caption",
+                "className",
+                "loadingRows"
+              ],
+              "separator": "\n    ",
+              "text": "",
+              "space": "\n    "
+            },
+            "\n  />\n</div>;"
+          ]
+        },
+        "data-display-table--empty": {
+          "id": "data-display-table--empty",
+          "name": "Empty",
+          "snippet": "const Empty = () => (\n  <Table\n    columns={[\n      { key: \"room\", label: \"Room\", width: \"40%\" },\n      { key: \"host\", label: \"Host\", width: \"22%\" },\n      { key: \"seats\", label: \"Seats\", width: \"18%\" },\n      { key: \"action\", srLabel: \"Action\", width: \"20%\" },\n    ]}\n    rows={[]}\n    caption=\"Open rooms\"\n    className=\"ds:w-[640px]\"\n  />\n);",
+          "template": [
+            "const Empty = () => (\n  <Table",
+            {
+              "kind": "attr",
+              "arg": "columns",
+              "text": "\n    columns={[\n      { key: \"room\", label: \"Room\", width: \"40%\" },\n      { key: \"host\", label: \"Host\", width: \"22%\" },\n      { key: \"seats\", label: \"Seats\", width: \"18%\" },\n      { key: \"action\", srLabel: \"Action\", width: \"20%\" },\n    ]}",
+              "space": "\n    "
+            },
+            {
+              "kind": "attr",
+              "arg": "rows",
+              "text": "\n    rows={[]}",
+              "space": "\n    "
+            },
+            {
+              "kind": "attr",
+              "arg": "caption",
+              "text": "\n    caption=\"Open rooms\"",
+              "space": "\n    "
+            },
+            {
+              "kind": "attr",
+              "arg": "className",
+              "text": "\n    className=\"ds:w-[640px]\"",
+              "space": "\n    "
+            },
+            {
+              "kind": "attrs",
+              "spread": true,
+              "except": [
+                "columns",
+                "rows",
+                "caption",
+                "className"
+              ],
+              "separator": "\n    ",
+              "text": "",
+              "space": "\n    "
+            },
+            "\n  />\n);"
+          ]
+        },
+        "data-display-table--auto-layout": {
+          "id": "data-display-table--auto-layout",
+          "name": "Auto Layout",
+          "snippet": "const AutoLayout = () => (\n  <Table\n    columns={[\n      { key: \"room\", label: \"Room\", width: \"40%\" },\n      { key: \"host\", label: \"Host\", width: \"22%\" },\n      { key: \"seats\", label: \"Seats\", width: \"18%\" },\n      { key: \"action\", srLabel: \"Action\", width: \"20%\" },\n    ]}\n    rows={[\n      {\n        key: \"friday\",\n        cells: {\n          room: \"Friday night locals\",\n          host: <span className=\"ds:font-mono\">friday_dev</span>,\n          seats: <Seats taken={1} />,\n          action: (\n            <Button variant=\"secondary\" size=\"sm\" aria-label=\"Join Friday night locals\">\n              Join\n            </Button>\n          ),\n        },\n      },\n      {\n        key: \"snake\",\n        muted: true,\n        cells: {\n          room: \"Snake-Eye testing\",\n          host: <span className=\"ds:font-mono\">loop</span>,\n          seats: <Seats taken={2} />,\n          action: \"In a duel\",\n        },\n      },\n      {\n        key: \"tenpai\",\n        cells: {\n          room: \"Tenpai ladder, best of three, side deck allowed, judges on call all night\",\n          host: <span className=\"ds:font-mono\">patch</span>,\n          seats: <Seats taken={0} />,\n          action: (\n            <Button variant=\"secondary\" size=\"sm\" aria-label=\"Join Tenpai ladder\">\n              Join\n            </Button>\n          ),\n        },\n      },\n      {\n        key: \"branded\",\n        muted: true,\n        cells: {\n          room: \"Branded Despia\",\n          host: <span className=\"ds:font-mono\">mika</span>,\n          seats: <Seats taken={2} />,\n          action: \"Full\",\n        },\n      },\n    ]}\n    caption=\"Open rooms\"\n    className=\"ds:w-[640px]\"\n    fixed={false}\n  />\n);",
+          "template": [
+            "const AutoLayout = () => (\n  <Table",
+            {
+              "kind": "attr",
+              "arg": "columns",
+              "text": "\n    columns={[\n      { key: \"room\", label: \"Room\", width: \"40%\" },\n      { key: \"host\", label: \"Host\", width: \"22%\" },\n      { key: \"seats\", label: \"Seats\", width: \"18%\" },\n      { key: \"action\", srLabel: \"Action\", width: \"20%\" },\n    ]}",
+              "space": "\n    "
+            },
+            {
+              "kind": "attr",
+              "arg": "rows",
+              "text": "\n    rows={[\n      {\n        key: \"friday\",\n        cells: {\n          room: \"Friday night locals\",\n          host: <span className=\"ds:font-mono\">friday_dev</span>,\n          seats: <Seats taken={1} />,\n          action: (\n            <Button variant=\"secondary\" size=\"sm\" aria-label=\"Join Friday night locals\">\n              Join\n            </Button>\n          ),\n        },\n      },\n      {\n        key: \"snake\",\n        muted: true,\n        cells: {\n          room: \"Snake-Eye testing\",\n          host: <span className=\"ds:font-mono\">loop</span>,\n          seats: <Seats taken={2} />,\n          action: \"In a duel\",\n        },\n      },\n      {\n        key: \"tenpai\",\n        cells: {\n          room: \"Tenpai ladder, best of three, side deck allowed, judges on call all night\",\n          host: <span className=\"ds:font-mono\">patch</span>,\n          seats: <Seats taken={0} />,\n          action: (\n            <Button variant=\"secondary\" size=\"sm\" aria-label=\"Join Tenpai ladder\">\n              Join\n            </Button>\n          ),\n        },\n      },\n      {\n        key: \"branded\",\n        muted: true,\n        cells: {\n          room: \"Branded Despia\",\n          host: <span className=\"ds:font-mono\">mika</span>,\n          seats: <Seats taken={2} />,\n          action: \"Full\",\n        },\n      },\n    ]}",
+              "space": "\n    "
+            },
+            {
+              "kind": "attr",
+              "arg": "caption",
+              "text": "\n    caption=\"Open rooms\"",
+              "space": "\n    "
+            },
+            {
+              "kind": "attr",
+              "arg": "className",
+              "text": "\n    className=\"ds:w-[640px]\"",
+              "space": "\n    "
+            },
+            {
+              "kind": "attr",
+              "arg": "fixed",
+              "text": "\n    fixed={false}",
+              "space": "\n    "
+            },
+            {
+              "kind": "attrs",
+              "spread": true,
+              "except": [
+                "columns",
+                "rows",
+                "caption",
+                "className",
+                "fixed"
+              ],
+              "separator": "\n    ",
+              "text": "",
+              "space": "\n    "
+            },
+            "\n  />\n);"
+          ]
+        },
+        "data-display-table--sticky-head": {
+          "id": "data-display-table--sticky-head",
+          "name": "Sticky Head",
+          "snippet": "const StickyHead = () => <div className=\"ds:scroll-thin ds:h-[240px]\" tabIndex={0} role=\"region\" aria-label=\"Open rooms\">\n  <Table\n    columns={[\n      { key: \"room\", label: \"Room\", width: \"40%\" },\n      { key: \"host\", label: \"Host\", width: \"22%\" },\n      { key: \"seats\", label: \"Seats\", width: \"18%\" },\n      { key: \"action\", srLabel: \"Action\", width: \"20%\" },\n    ]}\n    rows={Array.from({ length: 4 }, (_, i) =>\n      rows.map((row) => ({ ...row, key: `${row.key}-${i}` })),\n    ).flat()}\n    caption=\"Open rooms\"\n    className=\"ds:w-[640px]\"\n  />\n</div>;",
+          "template": [
+            "const StickyHead = () => <div className=\"ds:scroll-thin ds:h-[240px]\" tabIndex={0} role=\"region\" aria-label=\"Open rooms\">\n  <Table",
+            {
+              "kind": "attr",
+              "arg": "columns",
+              "text": "\n    columns={[\n      { key: \"room\", label: \"Room\", width: \"40%\" },\n      { key: \"host\", label: \"Host\", width: \"22%\" },\n      { key: \"seats\", label: \"Seats\", width: \"18%\" },\n      { key: \"action\", srLabel: \"Action\", width: \"20%\" },\n    ]}",
+              "space": "\n    "
+            },
+            {
+              "kind": "attr",
+              "arg": "rows",
+              "text": "\n    rows={Array.from({ length: 4 }, (_, i) =>\n      rows.map((row) => ({ ...row, key: `${row.key}-${i}` })),\n    ).flat()}",
+              "space": "\n    "
+            },
+            {
+              "kind": "attr",
+              "arg": "caption",
+              "text": "\n    caption=\"Open rooms\"",
+              "space": "\n    "
+            },
+            {
+              "kind": "attr",
+              "arg": "className",
+              "text": "\n    className=\"ds:w-[640px]\"",
+              "space": "\n    "
+            },
+            {
+              "kind": "attrs",
+              "spread": true,
+              "except": [
+                "columns",
+                "rows",
+                "caption",
+                "className"
+              ],
+              "separator": "\n    ",
+              "text": "",
+              "space": "\n    "
+            },
+            "\n  />\n</div>;"
+          ],
+          "warning": "Incomplete snippet: `rows` could not be resolved statically."
+        }
+      }
+    }
+  },
+  "nonManifestStories": {}
+}

@@ -1,0 +1,1 @@
+import{n as e}from"./rolldown-runtime-Dxh6kD9_.js";function t(e){return e===`error`?`fail`:e}var n,r;function i(){return(i=e((()=>{n={info:null,success:null,warning:`Warning: `,fail:`Error: `,danger:`Danger: `},r=e=>e===`fail`?`alert`:`status`})))()}export{r as i,i as n,t as r,n as t};

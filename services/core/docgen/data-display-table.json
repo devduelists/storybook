@@ -1,0 +1,279 @@
+{
+  "components": {
+    "data-display-table": {
+      "id": "data-display-table",
+      "path": "./src/components/Table/Table.stories.tsx",
+      "name": "Table",
+      "description": "Rows of facts with at most one action at the end. Below 600px, use ListRow.",
+      "jsDocTags": {
+        "example": [
+          "```tsx\n<Table\n  caption=\"Recent duels\"\n  columns={[{ key: \"opponent\", label: \"Opponent\" }]}\n  rows={[{ key: \"1\", cells: { opponent: \"kaiba\" } }]}\n/>\n```"
+        ]
+      },
+      "reactComponentMeta": {
+        "displayName": "Table",
+        "exportName": "Table",
+        "filePath": "src/components/Table/Table.tsx",
+        "props": {
+          "columns": {
+            "name": "columns",
+            "required": true,
+            "type": {
+              "name": "TableColumn[]",
+              "element": {
+                "name": "TableColumn"
+              }
+            },
+            "description": "The head, left to right. Each row's `cells` are keyed by a column's `key`.",
+            "defaultValue": null,
+            "parent": {
+              "name": "TableProps",
+              "fileName": "src/components/Table/Table.tsx"
+            },
+            "declarations": [
+              {
+                "name": "TableProps",
+                "fileName": "src/components/Table/Table.tsx"
+              }
+            ]
+          },
+          "rows": {
+            "name": "rows",
+            "required": true,
+            "type": {
+              "name": "TableRow[]",
+              "element": {
+                "name": "TableRow"
+              }
+            },
+            "description": "The body, one entry per row.",
+            "defaultValue": null,
+            "parent": {
+              "name": "TableProps",
+              "fileName": "src/components/Table/Table.tsx"
+            },
+            "declarations": [
+              {
+                "name": "TableProps",
+                "fileName": "src/components/Table/Table.tsx"
+              }
+            ]
+          },
+          "caption": {
+            "name": "caption",
+            "required": false,
+            "type": {
+              "name": "string"
+            },
+            "description": "Read by screen readers only.",
+            "defaultValue": null,
+            "parent": {
+              "name": "TableProps",
+              "fileName": "src/components/Table/Table.tsx"
+            },
+            "declarations": [
+              {
+                "name": "TableProps",
+                "fileName": "src/components/Table/Table.tsx"
+              }
+            ]
+          },
+          "busy": {
+            "name": "busy",
+            "required": false,
+            "type": {
+              "name": "boolean"
+            },
+            "description": "Rows still loading: sets aria-busy.",
+            "defaultValue": {
+              "value": "false"
+            },
+            "parent": {
+              "name": "TableProps",
+              "fileName": "src/components/Table/Table.tsx"
+            },
+            "declarations": [
+              {
+                "name": "TableProps",
+                "fileName": "src/components/Table/Table.tsx"
+              }
+            ]
+          },
+          "loadingRows": {
+            "name": "loadingRows",
+            "required": false,
+            "type": {
+              "name": "number"
+            },
+            "description": "Draws this many skeleton rows instead of `rows`, and sets aria-busy.",
+            "defaultValue": {
+              "value": "0"
+            },
+            "parent": {
+              "name": "TableProps",
+              "fileName": "src/components/Table/Table.tsx"
+            },
+            "declarations": [
+              {
+                "name": "TableProps",
+                "fileName": "src/components/Table/Table.tsx"
+              }
+            ]
+          },
+          "fixed": {
+            "name": "fixed",
+            "required": false,
+            "type": {
+              "name": "boolean"
+            },
+            "description": "Fixed layout: widths come from the head, long text wraps.",
+            "defaultValue": {
+              "value": "true"
+            },
+            "parent": {
+              "name": "TableProps",
+              "fileName": "src/components/Table/Table.tsx"
+            },
+            "declarations": [
+              {
+                "name": "TableProps",
+                "fileName": "src/components/Table/Table.tsx"
+              }
+            ]
+          },
+          "className": {
+            "name": "className",
+            "required": false,
+            "type": {
+              "name": "string"
+            },
+            "description": "Extra classes, merged with `cn`.",
+            "defaultValue": null,
+            "parent": {
+              "name": "TableProps",
+              "fileName": "src/components/Table/Table.tsx"
+            },
+            "declarations": [
+              {
+                "name": "TableProps",
+                "fileName": "src/components/Table/Table.tsx"
+              }
+            ]
+          }
+        }
+      },
+      "argTypes": {
+        "columns": {
+          "name": "columns",
+          "description": "The head, left to right. Each row's `cells` are keyed by a column's `key`.",
+          "type": {
+            "required": true,
+            "raw": "TableColumn[]",
+            "name": "array",
+            "value": {
+              "name": "other",
+              "value": "TableColumn"
+            }
+          },
+          "table": {
+            "type": {
+              "summary": "TableColumn[]"
+            }
+          }
+        },
+        "rows": {
+          "name": "rows",
+          "description": "The body, one entry per row.",
+          "type": {
+            "required": true,
+            "raw": "TableRow[]",
+            "name": "array",
+            "value": {
+              "name": "other",
+              "value": "TableRow"
+            }
+          },
+          "table": {
+            "type": {
+              "summary": "TableRow[]"
+            }
+          }
+        },
+        "caption": {
+          "name": "caption",
+          "description": "Read by screen readers only.",
+          "type": {
+            "required": false,
+            "name": "string"
+          },
+          "table": {
+            "type": {
+              "summary": "string"
+            }
+          }
+        },
+        "busy": {
+          "name": "busy",
+          "description": "Rows still loading: sets aria-busy.",
+          "type": {
+            "required": false,
+            "name": "boolean"
+          },
+          "table": {
+            "type": {
+              "summary": "boolean"
+            },
+            "defaultValue": {
+              "summary": "false"
+            }
+          }
+        },
+        "loadingRows": {
+          "name": "loadingRows",
+          "description": "Draws this many skeleton rows instead of `rows`, and sets aria-busy.",
+          "type": {
+            "required": false,
+            "name": "number"
+          },
+          "table": {
+            "type": {
+              "summary": "number"
+            },
+            "defaultValue": {
+              "summary": "0"
+            }
+          }
+        },
+        "fixed": {
+          "name": "fixed",
+          "description": "Fixed layout: widths come from the head, long text wraps.",
+          "type": {
+            "required": false,
+            "name": "boolean"
+          },
+          "table": {
+            "type": {
+              "summary": "boolean"
+            },
+            "defaultValue": {
+              "summary": "true"
+            }
+          }
+        },
+        "className": {
+          "name": "className",
+          "description": "Extra classes, merged with `cn`.",
+          "type": {
+            "required": false,
+            "name": "string"
+          },
+          "table": {
+            "type": {
+              "summary": "string"
+            }
+          }
+        }
+      }
+    }
+  }
+}

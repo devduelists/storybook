@@ -1,0 +1,360 @@
+{
+  "v": 1,
+  "components": {
+    "layout-actionbar": {
+      "id": "layout-actionbar",
+      "name": "ActionBar",
+      "description": "The one action pinned to the bottom of a phone screen. Its height is --actionbar-h;\ngive what scrolls behind it room with `ds:actionbar-room`.",
+      "docgen": {
+        "$ref": "../services/core/docgen/layout-actionbar.json#/components/layout-actionbar"
+      },
+      "stories": {
+        "$ref": "../services/core/story-docs/layout-actionbar.json#/components/layout-actionbar"
+      }
+    },
+    "layout-appheader": {
+      "id": "layout-appheader",
+      "name": "AppHeader",
+      "description": "The one DDPro header. Disconnect is always last, after a rule.",
+      "docgen": {
+        "$ref": "../services/core/docgen/layout-appheader.json#/components/layout-appheader"
+      },
+      "stories": {
+        "$ref": "../services/core/story-docs/layout-appheader.json#/components/layout-appheader"
+      }
+    },
+    "learning-article": {
+      "id": "learning-article",
+      "name": "Article",
+      "description": "One reading column: where it is from, the title, an opening statement, then the text.",
+      "docgen": {
+        "$ref": "../services/core/docgen/learning-article.json#/components/learning-article"
+      },
+      "stories": {
+        "$ref": "../services/core/story-docs/learning-article.json#/components/learning-article"
+      }
+    },
+    "data-display-avatar": {
+      "id": "data-display-avatar",
+      "name": "Avatar",
+      "description": "A player's picture as a square tile, never round. If the picture fails, the first letter of the name.",
+      "docgen": {
+        "$ref": "../services/core/docgen/data-display-avatar.json#/components/data-display-avatar"
+      },
+      "stories": {
+        "$ref": "../services/core/story-docs/data-display-avatar.json#/components/data-display-avatar"
+      }
+    },
+    "feedback-banner": {
+      "id": "feedback-banner",
+      "name": "Banner",
+      "description": "A message across a view, inside a form or, floating, a toast. It fades in; floating, it rises.",
+      "docgen": {
+        "$ref": "../services/core/docgen/feedback-banner.json#/components/feedback-banner"
+      },
+      "stories": {
+        "$ref": "../services/core/story-docs/feedback-banner.json#/components/feedback-banner"
+      }
+    },
+    "actions-button": {
+      "id": "actions-button",
+      "name": "Button",
+      "description": "One action. Renders an `<a>` when `href` is given, else a `<button>`.",
+      "docgen": {
+        "$ref": "../services/core/docgen/actions-button.json#/components/actions-button"
+      },
+      "stories": {
+        "$ref": "../services/core/story-docs/actions-button.json#/components/actions-button"
+      }
+    },
+    "cards-cardface": {
+      "id": "cards-cardface",
+      "name": "CardFace",
+      "description": "A card drawn from parts: frame, art, name, attribute, stars, text, ATK/DEF, link arrows and\npendulum scales. One set of rules draws any size. Its pictures and fonts ship with the package.",
+      "docgen": {
+        "$ref": "../services/core/docgen/cards-cardface.json#/components/cards-cardface"
+      },
+      "stories": {
+        "$ref": "../services/core/story-docs/cards-cardface.json#/components/cards-cardface"
+      }
+    },
+    "brand-character": {
+      "id": "brand-character",
+      "name": "Character",
+      "description": "Patch or Loop in one of their poses, as an image. Never recoloured or cropped into the figure.",
+      "docgen": {
+        "$ref": "../services/core/docgen/brand-character.json#/components/brand-character"
+      },
+      "stories": {
+        "$ref": "../services/core/story-docs/brand-character.json#/components/brand-character"
+      }
+    },
+    "feedback-chat": {
+      "id": "feedback-chat",
+      "name": "Chat",
+      "description": "The room chat: a scrolling log and a one-line composer with Send.",
+      "docgen": {
+        "$ref": "../services/core/docgen/feedback-chat.json#/components/feedback-chat"
+      },
+      "stories": {
+        "$ref": "../services/core/story-docs/feedback-chat.json#/components/feedback-chat"
+      }
+    },
+    "forms-checkbox": {
+      "id": "forms-checkbox",
+      "name": "Checkbox",
+      "description": "One on/off option: a square box with a tick, never the browser's own.",
+      "docgen": {
+        "$ref": "../services/core/docgen/forms-checkbox.json#/components/forms-checkbox"
+      },
+      "stories": {
+        "$ref": "../services/core/story-docs/forms-checkbox.json#/components/forms-checkbox"
+      }
+    },
+    "learning-codesample": {
+      "id": "learning-codesample",
+      "name": "CodeSample",
+      "description": "A card from the game beside the code that models it, with one line that connects them.",
+      "docgen": {
+        "$ref": "../services/core/docgen/learning-codesample.json#/components/learning-codesample"
+      },
+      "stories": {
+        "$ref": "../services/core/story-docs/learning-codesample.json#/components/learning-codesample"
+      }
+    },
+    "overlays-confirmdialog": {
+      "id": "overlays-confirmdialog",
+      "name": "ConfirmDialog",
+      "description": "Asks before an action that cannot be undone. Focus starts on Cancel; Escape, Cancel and the scrim cancel.",
+      "docgen": {
+        "$ref": "../services/core/docgen/overlays-confirmdialog.json#/components/overlays-confirmdialog"
+      },
+      "stories": {
+        "$ref": "../services/core/story-docs/overlays-confirmdialog.json#/components/overlays-confirmdialog"
+      }
+    },
+    "overlays-dialog": {
+      "id": "overlays-dialog",
+      "name": "Dialog",
+      "description": "A short form or choice over the scrim. Tab stays inside; Escape, Close and the scrim close it; focus returns.",
+      "docgen": {
+        "$ref": "../services/core/docgen/overlays-dialog.json#/components/overlays-dialog"
+      },
+      "stories": {
+        "$ref": "../services/core/story-docs/overlays-dialog.json#/components/overlays-dialog"
+      }
+    },
+    "layout-disclosure": {
+      "id": "layout-disclosure",
+      "name": "Disclosure",
+      "description": "A group of settings that starts closed and shows its current values in one line.",
+      "docgen": {
+        "$ref": "../services/core/docgen/layout-disclosure.json#/components/layout-disclosure"
+      },
+      "stories": {
+        "$ref": "../services/core/story-docs/layout-disclosure.json#/components/layout-disclosure"
+      }
+    },
+    "feedback-emptystate": {
+      "id": "feedback-emptystate",
+      "name": "EmptyState",
+      "description": "Nothing to show, said in words, with the way forward.",
+      "docgen": {
+        "$ref": "../services/core/docgen/feedback-emptystate.json#/components/feedback-emptystate"
+      },
+      "stories": {
+        "$ref": "../services/core/story-docs/feedback-emptystate.json#/components/feedback-emptystate"
+      }
+    },
+    "forms-input": {
+      "id": "forms-input",
+      "name": "Input",
+      "description": "A labelled single-line field with an optional hint and error. `type` picks the native input type, `mono` the mono face, `action` a button inside its right end. With `maxLength` it shows a live counter under it.",
+      "docgen": {
+        "$ref": "../services/core/docgen/forms-input.json#/components/forms-input"
+      },
+      "stories": {
+        "$ref": "../services/core/story-docs/forms-input.json#/components/forms-input"
+      }
+    },
+    "learning-lessonstep": {
+      "id": "learning-lessonstep",
+      "name": "LessonStep",
+      "description": "One step of a lesson. The seat mark fills when the step is done; the state is also written.",
+      "docgen": {
+        "$ref": "../services/core/docgen/learning-lessonstep.json#/components/learning-lessonstep"
+      },
+      "stories": {
+        "$ref": "../services/core/story-docs/learning-lessonstep.json#/components/learning-lessonstep"
+      }
+    },
+    "navigation-link": {
+      "id": "navigation-link",
+      "name": "Link",
+      "description": "A text link, inline in prose or as a mono navigation item.",
+      "docgen": {
+        "$ref": "../services/core/docgen/navigation-link.json#/components/navigation-link"
+      },
+      "stories": {
+        "$ref": "../services/core/story-docs/navigation-link.json#/components/navigation-link"
+      }
+    },
+    "lists-listrow": {
+      "id": "lists-listrow",
+      "name": "ListRow",
+      "description": "One row of a list: title, mono meta, action on the right.",
+      "docgen": {
+        "$ref": "../services/core/docgen/lists-listrow.json#/components/lists-listrow"
+      },
+      "stories": {
+        "$ref": "../services/core/story-docs/lists-listrow.json#/components/lists-listrow"
+      }
+    },
+    "forms-numberfield": {
+      "id": "forms-numberfield",
+      "name": "NumberField",
+      "description": "A whole-number field with − and + steppers, held to a range. Arrow up and down step it.",
+      "docgen": {
+        "$ref": "../services/core/docgen/forms-numberfield.json#/components/forms-numberfield"
+      },
+      "stories": {
+        "$ref": "../services/core/story-docs/forms-numberfield.json#/components/forms-numberfield"
+      }
+    },
+    "layout-panel": {
+      "id": "layout-panel",
+      "name": "Panel",
+      "description": "A square panel grouping related content: outlined, solid or silver, never outlined and solid at once.",
+      "docgen": {
+        "$ref": "../services/core/docgen/layout-panel.json#/components/layout-panel"
+      },
+      "stories": {
+        "$ref": "../services/core/story-docs/layout-panel.json#/components/layout-panel"
+      }
+    },
+    "feedback-progress": {
+      "id": "feedback-progress",
+      "name": "Progress",
+      "description": "A labelled bar for work with a known size; text only when the size is unknown. No spinner.",
+      "docgen": {
+        "$ref": "../services/core/docgen/feedback-progress.json#/components/feedback-progress"
+      },
+      "stories": {
+        "$ref": "../services/core/story-docs/feedback-progress.json#/components/feedback-progress"
+      }
+    },
+    "forms-radiogroup": {
+      "id": "forms-radiogroup",
+      "name": "RadioGroup",
+      "description": "One choice, all visible: two to four in `list`, `normal` or `segmented`, any number of pictures in `tile`.",
+      "docgen": {
+        "$ref": "../services/core/docgen/forms-radiogroup.json#/components/forms-radiogroup"
+      },
+      "stories": {
+        "$ref": "../services/core/story-docs/forms-radiogroup.json#/components/forms-radiogroup"
+      }
+    },
+    "rooms-roomcard": {
+      "id": "rooms-roomcard",
+      "name": "RoomCard",
+      "description": "One room as a duel table: two seats, the room, its host, then the action or the reason there is none.",
+      "docgen": {
+        "$ref": "../services/core/docgen/rooms-roomcard.json#/components/rooms-roomcard"
+      },
+      "stories": {
+        "$ref": "../services/core/story-docs/rooms-roomcard.json#/components/rooms-roomcard"
+      }
+    },
+    "data-display-seats": {
+      "id": "data-display-seats",
+      "name": "Seats",
+      "description": "The stepped seat marks with the count written beside them.",
+      "docgen": {
+        "$ref": "../services/core/docgen/data-display-seats.json#/components/data-display-seats"
+      },
+      "stories": {
+        "$ref": "../services/core/story-docs/data-display-seats.json#/components/data-display-seats"
+      }
+    },
+    "forms-select": {
+      "id": "forms-select",
+      "name": "Select",
+      "description": "A native select, styled to the system: the platform's own picker opens on every device.",
+      "docgen": {
+        "$ref": "../services/core/docgen/forms-select.json#/components/forms-select"
+      },
+      "stories": {
+        "$ref": "../services/core/story-docs/forms-select.json#/components/forms-select"
+      }
+    },
+    "data-display-table": {
+      "id": "data-display-table",
+      "name": "Table",
+      "description": "Rows of facts with at most one action at the end. Below 600px, use ListRow.",
+      "docgen": {
+        "$ref": "../services/core/docgen/data-display-table.json#/components/data-display-table"
+      },
+      "stories": {
+        "$ref": "../services/core/story-docs/data-display-table.json#/components/data-display-table"
+      }
+    },
+    "data-display-tag": {
+      "id": "data-display-tag",
+      "name": "Tag",
+      "description": "A short static label in mono. Not a button, not a filter.",
+      "docgen": {
+        "$ref": "../services/core/docgen/data-display-tag.json#/components/data-display-tag"
+      },
+      "stories": {
+        "$ref": "../services/core/story-docs/data-display-tag.json#/components/data-display-tag"
+      }
+    },
+    "forms-textarea": {
+      "id": "forms-textarea",
+      "name": "Textarea",
+      "description": "A labelled multi-line field. With `maxLength` it shows a live counter under it.",
+      "docgen": {
+        "$ref": "../services/core/docgen/forms-textarea.json#/components/forms-textarea"
+      },
+      "stories": {
+        "$ref": "../services/core/story-docs/forms-textarea.json#/components/forms-textarea"
+      }
+    },
+    "feedback-toast": {
+      "id": "feedback-toast",
+      "name": "Toast",
+      "description": "One short message with a status. Show it through `ToastProvider` and `useToast()`; alone, it is the box only. In the provider each toast rises into the stack.",
+      "docgen": {
+        "$ref": "../services/core/docgen/feedback-toast.json#/components/feedback-toast"
+      },
+      "stories": {
+        "$ref": "../services/core/story-docs/feedback-toast.json#/components/feedback-toast"
+      }
+    },
+    "directory-toolentry": {
+      "id": "directory-toolentry",
+      "name": "ToolEntry",
+      "description": "One tool in the directory, with its builder.",
+      "docgen": {
+        "$ref": "../services/core/docgen/directory-toolentry.json#/components/directory-toolentry"
+      },
+      "stories": {
+        "$ref": "../services/core/story-docs/directory-toolentry.json#/components/directory-toolentry"
+      }
+    },
+    "foundations-tokens": {
+      "id": "foundations-tokens",
+      "name": "Tokens",
+      "docgen": {
+        "$ref": "../services/core/docgen/foundations-tokens.json#/components/foundations-tokens"
+      },
+      "stories": {
+        "$ref": "../services/core/story-docs/foundations-tokens.json#/components/foundations-tokens"
+      }
+    }
+  },
+  "meta": {
+    "docgen": "react-component-meta",
+    "durationMs": 0
+  }
+}
