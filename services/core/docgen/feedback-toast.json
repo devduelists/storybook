@@ -1,0 +1,255 @@
+{
+  "components": {
+    "feedback-toast": {
+      "id": "feedback-toast",
+      "path": "./src/components/Toast/Toast.stories.tsx",
+      "name": "Toast",
+      "description": "One short message with a status. Show it through `ToastProvider` and `useToast()`; alone, it is the box only. In the provider each toast rises into the stack.",
+      "jsDocTags": {
+        "example": [
+          "```tsx\n<Toast status=\"success\" onDismiss={close}>Deck saved.</Toast>\n```"
+        ]
+      },
+      "reactComponentMeta": {
+        "displayName": "Toast",
+        "exportName": "Toast",
+        "filePath": "src/components/Toast/Toast.tsx",
+        "props": {
+          "status": {
+            "name": "status",
+            "required": false,
+            "type": {
+              "name": "enum",
+              "raw": "\"error\" | \"danger\" | \"fail\" | \"info\" | \"success\" | \"warning\"",
+              "value": [
+                {
+                  "value": "\"error\""
+                },
+                {
+                  "value": "\"danger\""
+                },
+                {
+                  "value": "\"fail\""
+                },
+                {
+                  "value": "\"info\""
+                },
+                {
+                  "value": "\"success\""
+                },
+                {
+                  "value": "\"warning\""
+                }
+              ]
+            },
+            "description": "`info`, `success`, `warning` (\"Warning:\"), `fail` (role alert, \"Error:\") or `danger` (solid, \"Danger:\"). `error` is the old name of `fail`.",
+            "defaultValue": {
+              "value": "\"info\""
+            },
+            "parent": {
+              "name": "ToastProps",
+              "fileName": "src/components/Toast/Toast.tsx"
+            },
+            "declarations": [
+              {
+                "name": "ToastProps",
+                "fileName": "src/components/Toast/Toast.tsx"
+              }
+            ]
+          },
+          "children": {
+            "name": "children",
+            "required": true,
+            "type": {
+              "name": "ReactNode"
+            },
+            "description": "The message: one or two short sentences.",
+            "defaultValue": null,
+            "parent": {
+              "name": "ToastProps",
+              "fileName": "src/components/Toast/Toast.tsx"
+            },
+            "declarations": [
+              {
+                "name": "ToastProps",
+                "fileName": "src/components/Toast/Toast.tsx"
+              }
+            ]
+          },
+          "title": {
+            "name": "title",
+            "required": false,
+            "type": {
+              "name": "ReactNode"
+            },
+            "description": "A semibold line above the message. It names the event, so the \"Warning:\", \"Error:\" or \"Danger:\" prefix is dropped.",
+            "defaultValue": null,
+            "parent": {
+              "name": "ToastProps",
+              "fileName": "src/components/Toast/Toast.tsx"
+            },
+            "declarations": [
+              {
+                "name": "ToastProps",
+                "fileName": "src/components/Toast/Toast.tsx"
+              }
+            ]
+          },
+          "action": {
+            "name": "action",
+            "required": false,
+            "type": {
+              "name": "ReactNode"
+            },
+            "description": "One small Button, such as Undo.",
+            "defaultValue": null,
+            "parent": {
+              "name": "ToastProps",
+              "fileName": "src/components/Toast/Toast.tsx"
+            },
+            "declarations": [
+              {
+                "name": "ToastProps",
+                "fileName": "src/components/Toast/Toast.tsx"
+              }
+            ]
+          },
+          "onDismiss": {
+            "name": "onDismiss",
+            "required": false,
+            "type": {
+              "name": "() => void"
+            },
+            "description": "Shows a Dismiss button.",
+            "defaultValue": null,
+            "parent": {
+              "name": "ToastProps",
+              "fileName": "src/components/Toast/Toast.tsx"
+            },
+            "declarations": [
+              {
+                "name": "ToastProps",
+                "fileName": "src/components/Toast/Toast.tsx"
+              }
+            ]
+          },
+          "className": {
+            "name": "className",
+            "required": false,
+            "type": {
+              "name": "string"
+            },
+            "description": "Extra classes, merged with `cn`.",
+            "defaultValue": null,
+            "parent": {
+              "name": "ToastProps",
+              "fileName": "src/components/Toast/Toast.tsx"
+            },
+            "declarations": [
+              {
+                "name": "ToastProps",
+                "fileName": "src/components/Toast/Toast.tsx"
+              }
+            ]
+          }
+        }
+      },
+      "argTypes": {
+        "status": {
+          "name": "status",
+          "description": "`info`, `success`, `warning` (\"Warning:\"), `fail` (role alert, \"Error:\") or `danger` (solid, \"Danger:\"). `error` is the old name of `fail`.",
+          "type": {
+            "required": false,
+            "raw": "\"error\" | \"danger\" | \"fail\" | \"info\" | \"success\" | \"warning\"",
+            "name": "enum",
+            "value": [
+              "error",
+              "danger",
+              "fail",
+              "info",
+              "success",
+              "warning"
+            ]
+          },
+          "table": {
+            "type": {
+              "summary": "\"error\" | \"danger\" | \"fail\" | \"info\" | \"success\" | \"warning\""
+            },
+            "defaultValue": {
+              "summary": "\"info\""
+            }
+          }
+        },
+        "children": {
+          "name": "children",
+          "description": "The message: one or two short sentences.",
+          "type": {
+            "required": true,
+            "name": "other",
+            "value": "ReactNode"
+          },
+          "table": {
+            "type": {
+              "summary": "ReactNode"
+            }
+          }
+        },
+        "title": {
+          "name": "title",
+          "description": "A semibold line above the message. It names the event, so the \"Warning:\", \"Error:\" or \"Danger:\" prefix is dropped.",
+          "type": {
+            "required": false,
+            "name": "other",
+            "value": "ReactNode"
+          },
+          "table": {
+            "type": {
+              "summary": "ReactNode"
+            }
+          }
+        },
+        "action": {
+          "name": "action",
+          "description": "One small Button, such as Undo.",
+          "type": {
+            "required": false,
+            "name": "other",
+            "value": "ReactNode"
+          },
+          "table": {
+            "type": {
+              "summary": "ReactNode"
+            }
+          }
+        },
+        "onDismiss": {
+          "name": "onDismiss",
+          "description": "Shows a Dismiss button.",
+          "type": {
+            "required": false,
+            "name": "function",
+            "value": "() => void"
+          },
+          "table": {
+            "type": {
+              "summary": "() => void"
+            }
+          }
+        },
+        "className": {
+          "name": "className",
+          "description": "Extra classes, merged with `cn`.",
+          "type": {
+            "required": false,
+            "name": "string"
+          },
+          "table": {
+            "type": {
+              "summary": "string"
+            }
+          }
+        }
+      }
+    }
+  }
+}

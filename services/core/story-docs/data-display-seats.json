@@ -1,0 +1,326 @@
+{
+  "components": {
+    "data-display-seats": {
+      "id": "data-display-seats",
+      "name": "Seats",
+      "path": "./src/components/Seats/Seats.stories.tsx",
+      "import": "import { SeatMark, Seats } from '@devduelists/ds';\nimport { loopAvatar as LOOP, patchAvatar as PATCH } from '@/foundations/storyAssets';",
+      "stories": {
+        "data-display-seats--one-free": {
+          "id": "data-display-seats--one-free",
+          "name": "One Free",
+          "snippet": "const OneFree = () => <Seats taken={1} total={2} />;",
+          "template": [
+            "const OneFree = () => <Seats",
+            {
+              "kind": "attr",
+              "arg": "taken",
+              "text": " taken={1}",
+              "space": " "
+            },
+            {
+              "kind": "attr",
+              "arg": "total",
+              "text": " total={2}",
+              "space": " "
+            },
+            {
+              "kind": "attrs",
+              "spread": true,
+              "except": [
+                "taken",
+                "total"
+              ],
+              "separator": " ",
+              "text": "",
+              "space": " "
+            },
+            " />;"
+          ]
+        },
+        "data-display-seats--empty": {
+          "id": "data-display-seats--empty",
+          "name": "Empty",
+          "snippet": "const Empty = () => <Seats taken={0} total={2} />;",
+          "template": [
+            "const Empty = () => <Seats",
+            {
+              "kind": "attr",
+              "arg": "taken",
+              "text": " taken={0}",
+              "space": " "
+            },
+            {
+              "kind": "attr",
+              "arg": "total",
+              "text": " total={2}",
+              "space": " "
+            },
+            {
+              "kind": "attrs",
+              "spread": true,
+              "except": [
+                "taken",
+                "total"
+              ],
+              "separator": " ",
+              "text": "",
+              "space": " "
+            },
+            " />;"
+          ]
+        },
+        "data-display-seats--full": {
+          "id": "data-display-seats--full",
+          "name": "Full",
+          "snippet": "const Full = () => <Seats taken={2} total={2} />;",
+          "template": [
+            "const Full = () => <Seats",
+            {
+              "kind": "attr",
+              "arg": "taken",
+              "text": " taken={2}",
+              "space": " "
+            },
+            {
+              "kind": "attr",
+              "arg": "total",
+              "text": " total={2}",
+              "space": " "
+            },
+            {
+              "kind": "attrs",
+              "spread": true,
+              "except": [
+                "taken",
+                "total"
+              ],
+              "separator": " ",
+              "text": "",
+              "space": " "
+            },
+            " />;"
+          ]
+        },
+        "data-display-seats--large": {
+          "id": "data-display-seats--large",
+          "name": "Large",
+          "snippet": "const Large = () => <Seats taken={1} total={2} size=\"lg\" />;",
+          "template": [
+            "const Large = () => <Seats",
+            {
+              "kind": "attr",
+              "arg": "taken",
+              "text": " taken={1}",
+              "space": " "
+            },
+            {
+              "kind": "attr",
+              "arg": "total",
+              "text": " total={2}",
+              "space": " "
+            },
+            {
+              "kind": "attr",
+              "arg": "size",
+              "text": " size=\"lg\"",
+              "space": " "
+            },
+            {
+              "kind": "attrs",
+              "spread": true,
+              "except": [
+                "taken",
+                "total",
+                "size"
+              ],
+              "separator": " ",
+              "text": "",
+              "space": " "
+            },
+            " />;"
+          ]
+        },
+        "data-display-seats--with-avatars": {
+          "id": "data-display-seats--with-avatars",
+          "name": "With Avatars",
+          "snippet": "const WithAvatars = () => (\n  <Seats taken={2} total={2} size=\"lg\" avatars={[LOOP, PATCH]} />\n);",
+          "template": [
+            "const WithAvatars = () => (\n  <Seats",
+            {
+              "kind": "attr",
+              "arg": "taken",
+              "text": " taken={2}",
+              "space": " "
+            },
+            {
+              "kind": "attr",
+              "arg": "total",
+              "text": " total={2}",
+              "space": " "
+            },
+            {
+              "kind": "attr",
+              "arg": "size",
+              "text": " size=\"lg\"",
+              "space": " "
+            },
+            {
+              "kind": "attr",
+              "arg": "avatars",
+              "text": " avatars={[LOOP, PATCH]}",
+              "space": " "
+            },
+            {
+              "kind": "attrs",
+              "spread": true,
+              "except": [
+                "taken",
+                "total",
+                "size",
+                "avatars"
+              ],
+              "separator": " ",
+              "text": "",
+              "space": " "
+            },
+            " />\n);"
+          ]
+        },
+        "data-display-seats--host-only": {
+          "id": "data-display-seats--host-only",
+          "name": "Host Only",
+          "snippet": "const HostOnly = () => <Seats taken={1} total={2} size=\"lg\" avatars={[LOOP]} />;",
+          "template": [
+            "const HostOnly = () => <Seats",
+            {
+              "kind": "attr",
+              "arg": "taken",
+              "text": " taken={1}",
+              "space": " "
+            },
+            {
+              "kind": "attr",
+              "arg": "total",
+              "text": " total={2}",
+              "space": " "
+            },
+            {
+              "kind": "attr",
+              "arg": "size",
+              "text": " size=\"lg\"",
+              "space": " "
+            },
+            {
+              "kind": "attr",
+              "arg": "avatars",
+              "text": " avatars={[LOOP]}",
+              "space": " "
+            },
+            {
+              "kind": "attrs",
+              "spread": true,
+              "except": [
+                "taken",
+                "total",
+                "size",
+                "avatars"
+              ],
+              "separator": " ",
+              "text": "",
+              "space": " "
+            },
+            " />;"
+          ]
+        },
+        "data-display-seats--hidden-count": {
+          "id": "data-display-seats--hidden-count",
+          "name": "Hidden Count",
+          "snippet": "const HiddenCount = () => <Seats taken={1} total={2} size=\"lg\" hideCount />;",
+          "template": [
+            "const HiddenCount = () => <Seats",
+            {
+              "kind": "attr",
+              "arg": "taken",
+              "text": " taken={1}",
+              "space": " "
+            },
+            {
+              "kind": "attr",
+              "arg": "total",
+              "text": " total={2}",
+              "space": " "
+            },
+            {
+              "kind": "attr",
+              "arg": "size",
+              "text": " size=\"lg\"",
+              "space": " "
+            },
+            {
+              "kind": "attr",
+              "arg": "hideCount",
+              "text": " hideCount",
+              "space": " "
+            },
+            {
+              "kind": "attrs",
+              "spread": true,
+              "except": [
+                "taken",
+                "total",
+                "size",
+                "hideCount"
+              ],
+              "separator": " ",
+              "text": "",
+              "space": " "
+            },
+            " />;"
+          ]
+        },
+        "data-display-seats--in-a-line": {
+          "id": "data-display-seats--in-a-line",
+          "name": "In A Line",
+          "snippet": "const InALine = () => <p className=\"ds:m-0 ds:flex ds:items-center ds:gap-8 ds:font-mono ds:text-mono\">\n  friday_dev <Seats taken={1} total={2} />\n</p>;",
+          "template": [
+            "const InALine = () => <p className=\"ds:m-0 ds:flex ds:items-center ds:gap-8 ds:font-mono ds:text-mono\">\n  friday_dev <Seats",
+            {
+              "kind": "attr",
+              "arg": "taken",
+              "text": " taken={1}",
+              "space": " "
+            },
+            {
+              "kind": "attr",
+              "arg": "total",
+              "text": " total={2}",
+              "space": " "
+            },
+            {
+              "kind": "attrs",
+              "spread": true,
+              "except": [
+                "taken",
+                "total"
+              ],
+              "separator": " ",
+              "text": "",
+              "space": " "
+            },
+            " />\n</p>;"
+          ]
+        },
+        "data-display-seats--marks": {
+          "id": "data-display-seats--marks",
+          "name": "Marks",
+          "snippet": "const Marks = () => (\n  <div className=\"ds:flex ds:items-center ds:gap-12\">\n    <SeatMark />\n    <SeatMark filled />\n    <SeatMark size=\"lg\" />\n    <SeatMark size=\"lg\" filled />\n  </div>\n);",
+          "template": [
+            "const Marks = () => (\n  <div className=\"ds:flex ds:items-center ds:gap-12\">\n    <SeatMark />\n    <SeatMark filled />\n    <SeatMark size=\"lg\" />\n    <SeatMark size=\"lg\" filled />\n  </div>\n);"
+          ]
+        }
+      }
+    }
+  },
+  "nonManifestStories": {}
+}

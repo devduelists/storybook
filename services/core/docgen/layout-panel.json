@@ -1,0 +1,312 @@
+{
+  "components": {
+    "layout-panel": {
+      "id": "layout-panel",
+      "path": "./src/components/Panel/Panel.stories.tsx",
+      "name": "Panel",
+      "description": "A square panel grouping related content: outlined, solid or silver, never outlined and solid at once.",
+      "jsDocTags": {
+        "example": [
+          "```tsx\n<Panel variant=\"silver\" eyebrow=\"@kaiba\" title=\"Blue-Eyes\" footer={<Tag>deck</Tag>}>\n  40 cards, 3 extra.\n</Panel>\n```"
+        ]
+      },
+      "reactComponentMeta": {
+        "displayName": "Panel",
+        "exportName": "Panel",
+        "filePath": "src/components/Panel/Panel.tsx",
+        "props": {
+          "variant": {
+            "name": "variant",
+            "required": false,
+            "type": {
+              "name": "enum",
+              "raw": "\"outline\" | \"silver\" | \"solid\"",
+              "value": [
+                {
+                  "value": "\"outline\""
+                },
+                {
+                  "value": "\"silver\""
+                },
+                {
+                  "value": "\"solid\""
+                }
+              ]
+            },
+            "description": "`outline`: a hairline in `text` on ground. `solid`: the inverse of ground. `silver`: Patch's card colour with ink text. Buttons inside invert with a solid or silver panel.",
+            "defaultValue": {
+              "value": "\"outline\""
+            },
+            "parent": {
+              "name": "PanelProps",
+              "fileName": "src/components/Panel/Panel.tsx"
+            },
+            "declarations": [
+              {
+                "name": "PanelProps",
+                "fileName": "src/components/Panel/Panel.tsx"
+              }
+            ]
+          },
+          "as": {
+            "name": "as",
+            "required": false,
+            "type": {
+              "name": "ElementType | undefined"
+            },
+            "description": "Element to render; use `article` or `section` where it fits.",
+            "defaultValue": {
+              "value": "\"div\""
+            },
+            "parent": {
+              "name": "PanelProps",
+              "fileName": "src/components/Panel/Panel.tsx"
+            },
+            "declarations": [
+              {
+                "name": "PanelProps",
+                "fileName": "src/components/Panel/Panel.tsx"
+              }
+            ]
+          },
+          "eyebrow": {
+            "name": "eyebrow",
+            "required": false,
+            "type": {
+              "name": "ReactNode"
+            },
+            "description": "A mono line above the title: a handle, a date, a game.",
+            "defaultValue": null,
+            "parent": {
+              "name": "PanelProps",
+              "fileName": "src/components/Panel/Panel.tsx"
+            },
+            "declarations": [
+              {
+                "name": "PanelProps",
+                "fileName": "src/components/Panel/Panel.tsx"
+              }
+            ]
+          },
+          "title": {
+            "name": "title",
+            "required": false,
+            "type": {
+              "name": "ReactNode"
+            },
+            "description": "The panel's heading.",
+            "defaultValue": null,
+            "parent": {
+              "name": "PanelProps",
+              "fileName": "src/components/Panel/Panel.tsx"
+            },
+            "declarations": [
+              {
+                "name": "PanelProps",
+                "fileName": "src/components/Panel/Panel.tsx"
+              }
+            ]
+          },
+          "headingLevel": {
+            "name": "headingLevel",
+            "required": false,
+            "type": {
+              "name": "enum",
+              "raw": "2 | 3 | 4 | 5 | 6",
+              "value": [
+                {
+                  "value": "2"
+                },
+                {
+                  "value": "3"
+                },
+                {
+                  "value": "4"
+                },
+                {
+                  "value": "5"
+                },
+                {
+                  "value": "6"
+                }
+              ]
+            },
+            "description": "Heading level for `title`.",
+            "defaultValue": {
+              "value": "3"
+            },
+            "parent": {
+              "name": "PanelProps",
+              "fileName": "src/components/Panel/Panel.tsx"
+            },
+            "declarations": [
+              {
+                "name": "PanelProps",
+                "fileName": "src/components/Panel/Panel.tsx"
+              }
+            ]
+          },
+          "footer": {
+            "name": "footer",
+            "required": false,
+            "type": {
+              "name": "ReactNode"
+            },
+            "description": "Actions or tags along the bottom.",
+            "defaultValue": null,
+            "parent": {
+              "name": "PanelProps",
+              "fileName": "src/components/Panel/Panel.tsx"
+            },
+            "declarations": [
+              {
+                "name": "PanelProps",
+                "fileName": "src/components/Panel/Panel.tsx"
+              }
+            ]
+          },
+          "children": {
+            "name": "children",
+            "required": false,
+            "type": {
+              "name": "ReactNode"
+            },
+            "description": "The body.",
+            "defaultValue": null,
+            "parent": {
+              "name": "PanelProps",
+              "fileName": "src/components/Panel/Panel.tsx"
+            },
+            "declarations": [
+              {
+                "name": "PanelProps",
+                "fileName": "src/components/Panel/Panel.tsx"
+              }
+            ]
+          }
+        }
+      },
+      "argTypes": {
+        "variant": {
+          "name": "variant",
+          "description": "`outline`: a hairline in `text` on ground. `solid`: the inverse of ground. `silver`: Patch's card colour with ink text. Buttons inside invert with a solid or silver panel.",
+          "type": {
+            "required": false,
+            "raw": "\"outline\" | \"silver\" | \"solid\"",
+            "name": "enum",
+            "value": [
+              "outline",
+              "silver",
+              "solid"
+            ]
+          },
+          "table": {
+            "type": {
+              "summary": "\"outline\" | \"silver\" | \"solid\""
+            },
+            "defaultValue": {
+              "summary": "\"outline\""
+            }
+          }
+        },
+        "as": {
+          "name": "as",
+          "description": "Element to render; use `article` or `section` where it fits.",
+          "type": {
+            "required": false,
+            "name": "other",
+            "value": "ElementType | undefined"
+          },
+          "table": {
+            "type": {
+              "summary": "ElementType | undefined"
+            },
+            "defaultValue": {
+              "summary": "\"div\""
+            }
+          }
+        },
+        "eyebrow": {
+          "name": "eyebrow",
+          "description": "A mono line above the title: a handle, a date, a game.",
+          "type": {
+            "required": false,
+            "name": "other",
+            "value": "ReactNode"
+          },
+          "table": {
+            "type": {
+              "summary": "ReactNode"
+            }
+          }
+        },
+        "title": {
+          "name": "title",
+          "description": "The panel's heading.",
+          "type": {
+            "required": false,
+            "name": "other",
+            "value": "ReactNode"
+          },
+          "table": {
+            "type": {
+              "summary": "ReactNode"
+            }
+          }
+        },
+        "headingLevel": {
+          "name": "headingLevel",
+          "description": "Heading level for `title`.",
+          "type": {
+            "required": false,
+            "raw": "2 | 3 | 4 | 5 | 6",
+            "name": "enum",
+            "value": [
+              2,
+              3,
+              4,
+              5,
+              6
+            ]
+          },
+          "table": {
+            "type": {
+              "summary": "2 | 3 | 4 | 5 | 6"
+            },
+            "defaultValue": {
+              "summary": "3"
+            }
+          }
+        },
+        "footer": {
+          "name": "footer",
+          "description": "Actions or tags along the bottom.",
+          "type": {
+            "required": false,
+            "name": "other",
+            "value": "ReactNode"
+          },
+          "table": {
+            "type": {
+              "summary": "ReactNode"
+            }
+          }
+        },
+        "children": {
+          "name": "children",
+          "description": "The body.",
+          "type": {
+            "required": false,
+            "name": "other",
+            "value": "ReactNode"
+          },
+          "table": {
+            "type": {
+              "summary": "ReactNode"
+            }
+          }
+        }
+      }
+    }
+  }
+}

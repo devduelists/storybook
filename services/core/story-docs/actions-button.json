@@ -1,0 +1,368 @@
+{
+  "components": {
+    "actions-button": {
+      "id": "actions-button",
+      "name": "Button",
+      "path": "./src/components/Button/Button.stories.tsx",
+      "import": "import { Button, Panel } from '@devduelists/ds';",
+      "stories": {
+        "actions-button--primary": {
+          "id": "actions-button--primary",
+          "name": "Primary",
+          "snippet": "const Primary = () => <Button>Save deck</Button>;",
+          "template": [
+            "const Primary = () => <Button",
+            {
+              "kind": "attrs",
+              "spread": true,
+              "except": [
+                "children"
+              ],
+              "separator": " ",
+              "text": "",
+              "space": " "
+            },
+            ">",
+            {
+              "kind": "text",
+              "arg": "children",
+              "text": "Save deck"
+            },
+            "</Button>;"
+          ]
+        },
+        "actions-button--secondary": {
+          "id": "actions-button--secondary",
+          "name": "Secondary",
+          "snippet": "const Secondary = () => <Button variant=\"secondary\">Cancel</Button>;",
+          "template": [
+            "const Secondary = () => <Button",
+            {
+              "kind": "attr",
+              "arg": "variant",
+              "text": " variant=\"secondary\"",
+              "space": " "
+            },
+            {
+              "kind": "attrs",
+              "spread": true,
+              "except": [
+                "variant",
+                "children"
+              ],
+              "separator": " ",
+              "text": "",
+              "space": " "
+            },
+            ">",
+            {
+              "kind": "text",
+              "arg": "children",
+              "text": "Cancel"
+            },
+            "</Button>;"
+          ]
+        },
+        "actions-button--accent": {
+          "id": "actions-button--accent",
+          "name": "Accent",
+          "snippet": "const Accent = () => <Button variant=\"accent\">Take a seat</Button>;",
+          "template": [
+            "const Accent = () => <Button",
+            {
+              "kind": "attr",
+              "arg": "variant",
+              "text": " variant=\"accent\"",
+              "space": " "
+            },
+            {
+              "kind": "attrs",
+              "spread": true,
+              "except": [
+                "variant",
+                "children"
+              ],
+              "separator": " ",
+              "text": "",
+              "space": " "
+            },
+            ">",
+            {
+              "kind": "text",
+              "arg": "children",
+              "text": "Take a seat"
+            },
+            "</Button>;"
+          ]
+        },
+        "actions-button--danger": {
+          "id": "actions-button--danger",
+          "name": "Danger",
+          "snippet": "const Danger = () => <Button variant=\"danger\">Delete deck</Button>;",
+          "template": [
+            "const Danger = () => <Button",
+            {
+              "kind": "attr",
+              "arg": "variant",
+              "text": " variant=\"danger\"",
+              "space": " "
+            },
+            {
+              "kind": "attrs",
+              "spread": true,
+              "except": [
+                "variant",
+                "children"
+              ],
+              "separator": " ",
+              "text": "",
+              "space": " "
+            },
+            ">",
+            {
+              "kind": "text",
+              "arg": "children",
+              "text": "Delete deck"
+            },
+            "</Button>;"
+          ]
+        },
+        "actions-button--tones": {
+          "id": "actions-button--tones",
+          "name": "Tones",
+          "snippet": "const Tones = () => (\n  <div className=\"ds:flex ds:flex-wrap ds:gap-12\">\n    <Button variant=\"info\">Read the rules</Button>\n    <Button variant=\"success\">Done</Button>\n    <Button variant=\"warning\">Play anyway</Button>\n    <Button variant=\"fail\">Try again</Button>\n    <Button variant=\"danger\">Delete deck</Button>\n  </div>\n);",
+          "template": [
+            "const Tones = () => (\n  <div className=\"ds:flex ds:flex-wrap ds:gap-12\">\n    <Button variant=\"info\">Read the rules</Button>\n    <Button variant=\"success\">Done</Button>\n    <Button variant=\"warning\">Play anyway</Button>\n    <Button variant=\"fail\">Try again</Button>\n    <Button variant=\"danger\">Delete deck</Button>\n  </div>\n);"
+          ],
+          "description": "Every tone. `danger` is for an action that cannot be undone; `fail` for the way out of something that went wrong."
+        },
+        "actions-button--sizes": {
+          "id": "actions-button--sizes",
+          "name": "Sizes",
+          "snippet": "const Sizes = () => <div className=\"ds:flex ds:items-center ds:gap-12\">\n  <Button size=\"xs\">Save deck</Button>\n  <Button size=\"sm\">Save deck</Button>\n  <Button size=\"md\">Save deck</Button>\n  <Button size=\"lg\">Save deck</Button>\n</div>;",
+          "template": [
+            "const Sizes = () => <div className=\"ds:flex ds:items-center ds:gap-12\">\n  <Button",
+            {
+              "kind": "attrs",
+              "spread": true,
+              "except": [
+                "size",
+                "children"
+              ],
+              "separator": " ",
+              "text": "",
+              "space": " "
+            },
+            " size=\"xs\">",
+            {
+              "kind": "text",
+              "arg": "children",
+              "text": "Save deck"
+            },
+            "</Button>\n  <Button",
+            {
+              "kind": "attrs",
+              "spread": true,
+              "except": [
+                "size",
+                "children"
+              ],
+              "separator": " ",
+              "text": "",
+              "space": " "
+            },
+            " size=\"sm\">",
+            {
+              "kind": "text",
+              "arg": "children",
+              "text": "Save deck"
+            },
+            "</Button>\n  <Button",
+            {
+              "kind": "attrs",
+              "spread": true,
+              "except": [
+                "size",
+                "children"
+              ],
+              "separator": " ",
+              "text": "",
+              "space": " "
+            },
+            " size=\"md\">",
+            {
+              "kind": "text",
+              "arg": "children",
+              "text": "Save deck"
+            },
+            "</Button>\n  <Button",
+            {
+              "kind": "attrs",
+              "spread": true,
+              "except": [
+                "size",
+                "children"
+              ],
+              "separator": " ",
+              "text": "",
+              "space": " "
+            },
+            " size=\"lg\">",
+            {
+              "kind": "text",
+              "arg": "children",
+              "text": "Save deck"
+            },
+            "</Button>\n</div>;"
+          ]
+        },
+        "actions-button--loading": {
+          "id": "actions-button--loading",
+          "name": "Loading",
+          "snippet": "const Loading = () => <Button loading loadingLabel=\"Saving…\">Save deck</Button>;",
+          "template": [
+            "const Loading = () => <Button",
+            {
+              "kind": "attr",
+              "arg": "loading",
+              "text": " loading",
+              "space": " "
+            },
+            {
+              "kind": "attr",
+              "arg": "loadingLabel",
+              "text": " loadingLabel=\"Saving…\"",
+              "space": " "
+            },
+            {
+              "kind": "attrs",
+              "spread": true,
+              "except": [
+                "loading",
+                "loadingLabel",
+                "children"
+              ],
+              "separator": " ",
+              "text": "",
+              "space": " "
+            },
+            ">",
+            {
+              "kind": "text",
+              "arg": "children",
+              "text": "Save deck"
+            },
+            "</Button>;"
+          ]
+        },
+        "actions-button--disabled": {
+          "id": "actions-button--disabled",
+          "name": "Disabled",
+          "snippet": "const Disabled = () => <div className=\"ds:flex ds:gap-12\">\n  <Button disabled>Save deck</Button>\n  <Button variant=\"secondary\" disabled>Save deck</Button>\n  <Button variant=\"accent\" disabled>\n    Take a seat\n  </Button>\n</div>;",
+          "template": [
+            "const Disabled = () => <div className=\"ds:flex ds:gap-12\">\n  <Button",
+            {
+              "kind": "attrs",
+              "spread": true,
+              "except": [
+                "disabled",
+                "children"
+              ],
+              "separator": " ",
+              "text": "",
+              "space": " "
+            },
+            " disabled>",
+            {
+              "kind": "text",
+              "arg": "children",
+              "text": "Save deck"
+            },
+            "</Button>\n  <Button",
+            {
+              "kind": "attrs",
+              "spread": true,
+              "except": [
+                "variant",
+                "disabled",
+                "children"
+              ],
+              "separator": " ",
+              "text": "",
+              "space": " "
+            },
+            " variant=\"secondary\" disabled>",
+            {
+              "kind": "text",
+              "arg": "children",
+              "text": "Save deck"
+            },
+            "</Button>\n  <Button",
+            {
+              "kind": "attrs",
+              "spread": true,
+              "except": [
+                "variant",
+                "disabled",
+                "children"
+              ],
+              "separator": " ",
+              "text": "",
+              "space": " "
+            },
+            " variant=\"accent\" disabled>\n    Take a seat\n  </Button>\n</div>;"
+          ]
+        },
+        "actions-button--as-link": {
+          "id": "actions-button--as-link",
+          "name": "As Link",
+          "snippet": "const AsLink = () => (\n  <Button href=\"#rooms\" variant=\"secondary\">\n    See rooms\n  </Button>\n);",
+          "template": [
+            "const AsLink = () => (\n  <Button",
+            {
+              "kind": "attr",
+              "arg": "href",
+              "text": " href=\"#rooms\"",
+              "space": " "
+            },
+            {
+              "kind": "attr",
+              "arg": "variant",
+              "text": " variant=\"secondary\"",
+              "space": " "
+            },
+            {
+              "kind": "attrs",
+              "spread": true,
+              "except": [
+                "href",
+                "variant",
+                "children"
+              ],
+              "separator": " ",
+              "text": "",
+              "space": " "
+            },
+            ">",
+            {
+              "kind": "text",
+              "arg": "children",
+              "text": "\n    See rooms",
+              "space": "\n    "
+            },
+            "\n  </Button>\n);"
+          ]
+        },
+        "actions-button--on-panels": {
+          "id": "actions-button--on-panels",
+          "name": "On Panels",
+          "snippet": "const OnPanels = () => (\n  <div className=\"ds:flex ds:gap-24\">\n    {([\"outline\", \"solid\", \"silver\"] as const).map((variant) => (\n      <Panel\n        key={variant}\n        variant={variant}\n        title={variant}\n        footer={\n          <>\n            <Button>Save deck</Button>\n            <Button variant=\"secondary\">Cancel</Button>\n          </>\n        }\n      />\n    ))}\n  </div>\n);",
+          "template": [
+            "const OnPanels = () => (\n  <div className=\"ds:flex ds:gap-24\">\n    {([\"outline\", \"solid\", \"silver\"] as const).map((variant) => (\n      <Panel\n        key={variant}\n        variant={variant}\n        title={variant}\n        footer={\n          <>\n            <Button>Save deck</Button>\n            <Button variant=\"secondary\">Cancel</Button>\n          </>\n        }\n      />\n    ))}\n  </div>\n);"
+          ]
+        }
+      }
+    }
+  },
+  "nonManifestStories": {}
+}

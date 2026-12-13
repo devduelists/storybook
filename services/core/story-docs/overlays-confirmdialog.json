@@ -1,0 +1,441 @@
+{
+  "components": {
+    "overlays-confirmdialog": {
+      "id": "overlays-confirmdialog",
+      "name": "ConfirmDialog",
+      "path": "./src/components/ConfirmDialog/ConfirmDialog.stories.tsx",
+      "import": "import { Button, ConfirmDialog } from '@devduelists/ds';",
+      "stories": {
+        "overlays-confirmdialog--danger": {
+          "id": "overlays-confirmdialog--danger",
+          "name": "Danger",
+          "snippet": "const Danger = () => <ConfirmDialogDemo\n  open\n  title=\"Delete Branded Despia?\"\n  confirmLabel=\"Delete deck\"\n  tone=\"danger\"\n  onConfirm={() => {}}\n  onCancel={() => {}}\n  trigger=\"Delete deck\"\n>\n  This deletes the deck from this browser. You can't undo it.\n</ConfirmDialogDemo>;",
+          "template": [
+            "const Danger = () => <ConfirmDialogDemo",
+            {
+              "kind": "attr",
+              "arg": "open",
+              "text": "\n  open",
+              "space": "\n  "
+            },
+            {
+              "kind": "attr",
+              "arg": "title",
+              "text": "\n  title=\"Delete Branded Despia?\"",
+              "space": "\n  "
+            },
+            {
+              "kind": "attr",
+              "arg": "confirmLabel",
+              "text": "\n  confirmLabel=\"Delete deck\"",
+              "space": "\n  "
+            },
+            {
+              "kind": "attr",
+              "arg": "tone",
+              "text": "\n  tone=\"danger\"",
+              "space": "\n  "
+            },
+            {
+              "kind": "attr",
+              "arg": "onConfirm",
+              "text": "\n  onConfirm={() => {}}",
+              "space": "\n  "
+            },
+            {
+              "kind": "attr",
+              "arg": "onCancel",
+              "text": "\n  onCancel={() => {}}",
+              "space": "\n  "
+            },
+            {
+              "kind": "attrs",
+              "spread": true,
+              "except": [
+                "trigger",
+                "open",
+                "title",
+                "confirmLabel",
+                "tone",
+                "onConfirm",
+                "onCancel",
+                "children"
+              ],
+              "separator": "\n  ",
+              "text": "",
+              "space": "\n  "
+            },
+            "\n  trigger=\"Delete deck\"\n>",
+            {
+              "kind": "text",
+              "arg": "children",
+              "text": "\n  This deletes the deck from this browser. You can't undo it.",
+              "space": "\n  "
+            },
+            "\n</ConfirmDialogDemo>;"
+          ]
+        },
+        "overlays-confirmdialog--not-destructive": {
+          "id": "overlays-confirmdialog--not-destructive",
+          "name": "Not Destructive",
+          "snippet": "const NotDestructive = () => <ConfirmDialogDemo\n  open\n  title=\"Leave the duel?\"\n  confirmLabel=\"Leave duel\"\n  tone={undefined}\n  onConfirm={() => {}}\n  onCancel={() => {}}\n  trigger=\"Leave duel\"\n>\n  Your opponent wins this duel. The room stays open for a rematch.\n</ConfirmDialogDemo>;",
+          "template": [
+            "const NotDestructive = () => <ConfirmDialogDemo",
+            {
+              "kind": "attr",
+              "arg": "open",
+              "text": "\n  open",
+              "space": "\n  "
+            },
+            {
+              "kind": "attr",
+              "arg": "title",
+              "text": "\n  title=\"Leave the duel?\"",
+              "space": "\n  "
+            },
+            {
+              "kind": "attr",
+              "arg": "confirmLabel",
+              "text": "\n  confirmLabel=\"Leave duel\"",
+              "space": "\n  "
+            },
+            {
+              "kind": "attr",
+              "arg": "tone",
+              "text": "\n  tone={undefined}",
+              "space": "\n  "
+            },
+            {
+              "kind": "attr",
+              "arg": "onConfirm",
+              "text": "\n  onConfirm={() => {}}",
+              "space": "\n  "
+            },
+            {
+              "kind": "attr",
+              "arg": "onCancel",
+              "text": "\n  onCancel={() => {}}",
+              "space": "\n  "
+            },
+            {
+              "kind": "attrs",
+              "spread": true,
+              "except": [
+                "trigger",
+                "open",
+                "title",
+                "confirmLabel",
+                "tone",
+                "onConfirm",
+                "onCancel",
+                "children"
+              ],
+              "separator": "\n  ",
+              "text": "",
+              "space": "\n  "
+            },
+            "\n  trigger=\"Leave duel\"\n>",
+            {
+              "kind": "text",
+              "arg": "children",
+              "text": "\n  Your opponent wins this duel. The room stays open for a rematch.",
+              "space": "\n  "
+            },
+            "\n</ConfirmDialogDemo>;"
+          ]
+        },
+        "overlays-confirmdialog--warning": {
+          "id": "overlays-confirmdialog--warning",
+          "name": "Warning",
+          "snippet": "const Warning = () => <ConfirmDialogDemo\n  open\n  title=\"Play with a banned card?\"\n  confirmLabel=\"Play anyway\"\n  tone=\"warning\"\n  onConfirm={() => {}}\n  onCancel={() => {}}\n  trigger=\"Play anyway\"\n>\n  This deck has a card banned next month. Ranked games will refuse it then.\n</ConfirmDialogDemo>;",
+          "template": [
+            "const Warning = () => <ConfirmDialogDemo",
+            {
+              "kind": "attr",
+              "arg": "open",
+              "text": "\n  open",
+              "space": "\n  "
+            },
+            {
+              "kind": "attr",
+              "arg": "title",
+              "text": "\n  title=\"Play with a banned card?\"",
+              "space": "\n  "
+            },
+            {
+              "kind": "attr",
+              "arg": "confirmLabel",
+              "text": "\n  confirmLabel=\"Play anyway\"",
+              "space": "\n  "
+            },
+            {
+              "kind": "attr",
+              "arg": "tone",
+              "text": "\n  tone=\"warning\"",
+              "space": "\n  "
+            },
+            {
+              "kind": "attr",
+              "arg": "onConfirm",
+              "text": "\n  onConfirm={() => {}}",
+              "space": "\n  "
+            },
+            {
+              "kind": "attr",
+              "arg": "onCancel",
+              "text": "\n  onCancel={() => {}}",
+              "space": "\n  "
+            },
+            {
+              "kind": "attrs",
+              "spread": true,
+              "except": [
+                "trigger",
+                "open",
+                "title",
+                "confirmLabel",
+                "tone",
+                "onConfirm",
+                "onCancel",
+                "children"
+              ],
+              "separator": "\n  ",
+              "text": "",
+              "space": "\n  "
+            },
+            "\n  trigger=\"Play anyway\"\n>",
+            {
+              "kind": "text",
+              "arg": "children",
+              "text": "\n  This deck has a card banned next month. Ranked games will refuse it then.",
+              "space": "\n  "
+            },
+            "\n</ConfirmDialogDemo>;"
+          ]
+        },
+        "overlays-confirmdialog--loading": {
+          "id": "overlays-confirmdialog--loading",
+          "name": "Loading",
+          "snippet": "const Loading = () => <ConfirmDialogDemo\n  open\n  title=\"Delete Branded Despia?\"\n  confirmLabel=\"Delete deck\"\n  tone=\"danger\"\n  onConfirm={() => {}}\n  onCancel={() => {}}\n  loading\n  loadingLabel=\"Deleting…\"\n  trigger=\"Delete deck\"\n>\n  This deletes the deck from this browser. You can't undo it.\n</ConfirmDialogDemo>;",
+          "template": [
+            "const Loading = () => <ConfirmDialogDemo",
+            {
+              "kind": "attr",
+              "arg": "open",
+              "text": "\n  open",
+              "space": "\n  "
+            },
+            {
+              "kind": "attr",
+              "arg": "title",
+              "text": "\n  title=\"Delete Branded Despia?\"",
+              "space": "\n  "
+            },
+            {
+              "kind": "attr",
+              "arg": "confirmLabel",
+              "text": "\n  confirmLabel=\"Delete deck\"",
+              "space": "\n  "
+            },
+            {
+              "kind": "attr",
+              "arg": "tone",
+              "text": "\n  tone=\"danger\"",
+              "space": "\n  "
+            },
+            {
+              "kind": "attr",
+              "arg": "onConfirm",
+              "text": "\n  onConfirm={() => {}}",
+              "space": "\n  "
+            },
+            {
+              "kind": "attr",
+              "arg": "onCancel",
+              "text": "\n  onCancel={() => {}}",
+              "space": "\n  "
+            },
+            {
+              "kind": "attr",
+              "arg": "loading",
+              "text": "\n  loading",
+              "space": "\n  "
+            },
+            {
+              "kind": "attr",
+              "arg": "loadingLabel",
+              "text": "\n  loadingLabel=\"Deleting…\"",
+              "space": "\n  "
+            },
+            {
+              "kind": "attrs",
+              "spread": true,
+              "except": [
+                "trigger",
+                "open",
+                "title",
+                "confirmLabel",
+                "tone",
+                "onConfirm",
+                "onCancel",
+                "loading",
+                "loadingLabel",
+                "children"
+              ],
+              "separator": "\n  ",
+              "text": "",
+              "space": "\n  "
+            },
+            "\n  trigger=\"Delete deck\"\n>",
+            {
+              "kind": "text",
+              "arg": "children",
+              "text": "\n  This deletes the deck from this browser. You can't undo it.",
+              "space": "\n  "
+            },
+            "\n</ConfirmDialogDemo>;"
+          ]
+        },
+        "overlays-confirmdialog--title-only": {
+          "id": "overlays-confirmdialog--title-only",
+          "name": "Title Only",
+          "snippet": "const TitleOnly = () => <ConfirmDialogDemo\n  open\n  title=\"Delete Branded Despia?\"\n  confirmLabel=\"Delete deck\"\n  tone=\"danger\"\n  onConfirm={() => {}}\n  onCancel={() => {}}\n  trigger=\"Delete deck\"\n>\n  {undefined}\n</ConfirmDialogDemo>;",
+          "template": [
+            "const TitleOnly = () => <ConfirmDialogDemo",
+            {
+              "kind": "attr",
+              "arg": "open",
+              "text": "\n  open",
+              "space": "\n  "
+            },
+            {
+              "kind": "attr",
+              "arg": "title",
+              "text": "\n  title=\"Delete Branded Despia?\"",
+              "space": "\n  "
+            },
+            {
+              "kind": "attr",
+              "arg": "confirmLabel",
+              "text": "\n  confirmLabel=\"Delete deck\"",
+              "space": "\n  "
+            },
+            {
+              "kind": "attr",
+              "arg": "tone",
+              "text": "\n  tone=\"danger\"",
+              "space": "\n  "
+            },
+            {
+              "kind": "attr",
+              "arg": "onConfirm",
+              "text": "\n  onConfirm={() => {}}",
+              "space": "\n  "
+            },
+            {
+              "kind": "attr",
+              "arg": "onCancel",
+              "text": "\n  onCancel={() => {}}",
+              "space": "\n  "
+            },
+            {
+              "kind": "attrs",
+              "spread": true,
+              "except": [
+                "trigger",
+                "open",
+                "title",
+                "confirmLabel",
+                "tone",
+                "onConfirm",
+                "onCancel",
+                "children"
+              ],
+              "separator": "\n  ",
+              "text": "",
+              "space": "\n  "
+            },
+            "\n  trigger=\"Delete deck\"\n>",
+            {
+              "kind": "text",
+              "arg": "children",
+              "text": "\n  {undefined}",
+              "space": "\n  "
+            },
+            "\n</ConfirmDialogDemo>;"
+          ]
+        },
+        "overlays-confirmdialog--closed": {
+          "id": "overlays-confirmdialog--closed",
+          "name": "Closed",
+          "snippet": "const Closed = () => <ConfirmDialogDemo\n  open={false}\n  title=\"Delete Branded Despia?\"\n  confirmLabel=\"Delete deck\"\n  tone=\"danger\"\n  onConfirm={() => {}}\n  onCancel={() => {}}\n  trigger=\"Delete deck\"\n>\n  This deletes the deck from this browser. You can't undo it.\n</ConfirmDialogDemo>;",
+          "template": [
+            "const Closed = () => <ConfirmDialogDemo",
+            {
+              "kind": "attr",
+              "arg": "open",
+              "text": "\n  open={false}",
+              "space": "\n  "
+            },
+            {
+              "kind": "attr",
+              "arg": "title",
+              "text": "\n  title=\"Delete Branded Despia?\"",
+              "space": "\n  "
+            },
+            {
+              "kind": "attr",
+              "arg": "confirmLabel",
+              "text": "\n  confirmLabel=\"Delete deck\"",
+              "space": "\n  "
+            },
+            {
+              "kind": "attr",
+              "arg": "tone",
+              "text": "\n  tone=\"danger\"",
+              "space": "\n  "
+            },
+            {
+              "kind": "attr",
+              "arg": "onConfirm",
+              "text": "\n  onConfirm={() => {}}",
+              "space": "\n  "
+            },
+            {
+              "kind": "attr",
+              "arg": "onCancel",
+              "text": "\n  onCancel={() => {}}",
+              "space": "\n  "
+            },
+            {
+              "kind": "attrs",
+              "spread": true,
+              "except": [
+                "trigger",
+                "open",
+                "title",
+                "confirmLabel",
+                "tone",
+                "onConfirm",
+                "onCancel",
+                "children"
+              ],
+              "separator": "\n  ",
+              "text": "",
+              "space": "\n  "
+            },
+            "\n  trigger=\"Delete deck\"\n>",
+            {
+              "kind": "text",
+              "arg": "children",
+              "text": "\n  This deletes the deck from this browser. You can't undo it.",
+              "space": "\n  "
+            },
+            "\n</ConfirmDialogDemo>;"
+          ]
+        }
+      }
+    }
+  },
+  "nonManifestStories": {}
+}

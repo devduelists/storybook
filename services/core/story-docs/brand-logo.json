@@ -1,0 +1,152 @@
+{
+  "components": {
+    "brand-logo": {
+      "id": "brand-logo",
+      "name": "Logo",
+      "path": "./src/components/Logo/Logo.stories.tsx",
+      "import": "import { Logo } from '@devduelists/ds';",
+      "stories": {
+        "brand-logo--wordmark": {
+          "id": "brand-logo--wordmark",
+          "name": "Wordmark",
+          "snippet": "const Wordmark = () => <Logo variant=\"wordmark\" ground=\"dark\" />;",
+          "template": [
+            "const Wordmark = () => <Logo",
+            {
+              "kind": "attr",
+              "arg": "variant",
+              "text": " variant=\"wordmark\"",
+              "space": " "
+            },
+            {
+              "kind": "attr",
+              "arg": "ground",
+              "text": " ground=\"dark\"",
+              "space": " "
+            },
+            {
+              "kind": "attrs",
+              "spread": true,
+              "except": [
+                "variant",
+                "ground"
+              ],
+              "separator": " ",
+              "text": "",
+              "space": " "
+            },
+            " />;"
+          ],
+          "description": "Ivory ink on a charcoal ground."
+        },
+        "brand-logo--wordmark-on-light": {
+          "id": "brand-logo--wordmark-on-light",
+          "name": "Wordmark On Light",
+          "snippet": "const WordmarkOnLight = () => <Logo variant=\"wordmark\" ground=\"light\" />;",
+          "template": [
+            "const WordmarkOnLight = () => <Logo",
+            {
+              "kind": "attr",
+              "arg": "variant",
+              "text": " variant=\"wordmark\"",
+              "space": " "
+            },
+            {
+              "kind": "attr",
+              "arg": "ground",
+              "text": " ground=\"light\"",
+              "space": " "
+            },
+            {
+              "kind": "attrs",
+              "spread": true,
+              "except": [
+                "variant",
+                "ground"
+              ],
+              "separator": " ",
+              "text": "",
+              "space": " "
+            },
+            " />;"
+          ],
+          "description": "Charcoal ink on an ivory ground."
+        },
+        "brand-logo--mark": {
+          "id": "brand-logo--mark",
+          "name": "Mark",
+          "snippet": "const Mark = () => <Logo variant=\"mark\" ground=\"dark\" />;",
+          "template": [
+            "const Mark = () => <Logo",
+            {
+              "kind": "attr",
+              "arg": "variant",
+              "text": " variant=\"mark\"",
+              "space": " "
+            },
+            {
+              "kind": "attr",
+              "arg": "ground",
+              "text": " ground=\"dark\"",
+              "space": " "
+            },
+            {
+              "kind": "attrs",
+              "spread": true,
+              "except": [
+                "variant",
+                "ground"
+              ],
+              "separator": " ",
+              "text": "",
+              "space": " "
+            },
+            " />;"
+          ]
+        },
+        "brand-logo--mark-on-light": {
+          "id": "brand-logo--mark-on-light",
+          "name": "Mark On Light",
+          "snippet": "const MarkOnLight = () => <Logo variant=\"mark\" ground=\"light\" />;",
+          "template": [
+            "const MarkOnLight = () => <Logo",
+            {
+              "kind": "attr",
+              "arg": "variant",
+              "text": " variant=\"mark\"",
+              "space": " "
+            },
+            {
+              "kind": "attr",
+              "arg": "ground",
+              "text": " ground=\"light\"",
+              "space": " "
+            },
+            {
+              "kind": "attrs",
+              "spread": true,
+              "except": [
+                "variant",
+                "ground"
+              ],
+              "separator": " ",
+              "text": "",
+              "space": " "
+            },
+            " />;"
+          ]
+        },
+        "brand-logo--all-logos": {
+          "id": "brand-logo--all-logos",
+          "name": "All Logos",
+          "snippet": "const AllLogos = () => (\n  <div className=\"ds:grid ds:grid-cols-2\">\n    {([\"dark\", \"light\"] as const).map((ground) => (\n      <section\n        key={ground}\n        data-theme={ground}\n        className=\"ds:flex ds:flex-col ds:gap-32 ds:bg-ground ds:p-32 ds:text-text\"\n      >\n        <p className=\"ds:text-heading\">\n          {ground === \"dark\" ? \"Dark ground, Ivory ink\" : \"Light ground, Charcoal ink\"}\n        </p>\n        {INKS.map(({ variant, label }) => (\n          <figure key={variant} className=\"ds:m-0 ds:flex ds:flex-col ds:gap-12\">\n            <Logo variant={variant} ground={ground} />\n            <figcaption className=\"ds:text-small ds:text-text-muted\">{label}</figcaption>\n          </figure>\n        ))}\n        <figure className=\"ds:m-0 ds:flex ds:flex-col ds:gap-12\">\n          <div className=\"ds:flex ds:items-end ds:gap-24\">\n            {[19, 38, 56, 128].map((w) => (\n              <Logo key={w} variant=\"mark\" ground={ground} style={{ width: w }} alt=\"\" />\n            ))}\n          </div>\n          <figcaption className=\"ds:text-small ds:text-text-muted\">\n            DD mark at 16, 32, 48 and 108px tall\n          </figcaption>\n        </figure>\n      </section>\n    ))}\n    <section className=\"ds:col-span-2 ds:flex ds:items-end ds:gap-32 ds:border-t ds:border-rule-soft ds:bg-ground ds:p-32\">\n      <figure className=\"ds:m-0 ds:flex ds:flex-col ds:gap-12\">\n        <Logo variant=\"notch-corner\" />\n        <figcaption className=\"ds:text-small ds:text-text-muted\">Notch corner</figcaption>\n      </figure>\n      <figure className=\"ds:m-0 ds:flex ds:flex-col ds:gap-12\">\n        <Logo variant=\"notch-seat\" />\n        <figcaption className=\"ds:text-small ds:text-text-muted\">Notch seat</figcaption>\n      </figure>\n    </section>\n  </div>\n);",
+          "template": [
+            "const AllLogos = () => (\n  <div className=\"ds:grid ds:grid-cols-2\">\n    {([\"dark\", \"light\"] as const).map((ground) => (\n      <section\n        key={ground}\n        data-theme={ground}\n        className=\"ds:flex ds:flex-col ds:gap-32 ds:bg-ground ds:p-32 ds:text-text\"\n      >\n        <p className=\"ds:text-heading\">\n          {ground === \"dark\" ? \"Dark ground, Ivory ink\" : \"Light ground, Charcoal ink\"}\n        </p>\n        {INKS.map(({ variant, label }) => (\n          <figure key={variant} className=\"ds:m-0 ds:flex ds:flex-col ds:gap-12\">\n            <Logo variant={variant} ground={ground} />\n            <figcaption className=\"ds:text-small ds:text-text-muted\">{label}</figcaption>\n          </figure>\n        ))}\n        <figure className=\"ds:m-0 ds:flex ds:flex-col ds:gap-12\">\n          <div className=\"ds:flex ds:items-end ds:gap-24\">\n            {[19, 38, 56, 128].map((w) => (\n              <Logo key={w} variant=\"mark\" ground={ground} style={{ width: w }} alt=\"\" />\n            ))}\n          </div>\n          <figcaption className=\"ds:text-small ds:text-text-muted\">\n            DD mark at 16, 32, 48 and 108px tall\n          </figcaption>\n        </figure>\n      </section>\n    ))}\n    <section className=\"ds:col-span-2 ds:flex ds:items-end ds:gap-32 ds:border-t ds:border-rule-soft ds:bg-ground ds:p-32\">\n      <figure className=\"ds:m-0 ds:flex ds:flex-col ds:gap-12\">\n        <Logo variant=\"notch-corner\" />\n        <figcaption className=\"ds:text-small ds:text-text-muted\">Notch corner</figcaption>\n      </figure>\n      <figure className=\"ds:m-0 ds:flex ds:flex-col ds:gap-12\">\n        <Logo variant=\"notch-seat\" />\n        <figcaption className=\"ds:text-small ds:text-text-muted\">Notch seat</figcaption>\n      </figure>\n    </section>\n  </div>\n);"
+          ],
+          "description": "Every brand file on both grounds, the DD mark at its icon sizes, and the notch marks."
+        }
+      }
+    }
+  },
+  "nonManifestStories": {}
+}

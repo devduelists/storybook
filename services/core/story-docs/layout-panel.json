@@ -1,0 +1,189 @@
+{
+  "components": {
+    "layout-panel": {
+      "id": "layout-panel",
+      "name": "Panel",
+      "path": "./src/components/Panel/Panel.stories.tsx",
+      "import": "import { Button, Panel } from '@devduelists/ds';",
+      "stories": {
+        "layout-panel--outline": {
+          "id": "layout-panel--outline",
+          "name": "Outline",
+          "snippet": "const Outline = () => (\n  <Panel\n    eyebrow=\"friday_dev\"\n    title=\"Branded Despia.\"\n    footer={<Button variant=\"secondary\">Open deck</Button>}\n    className=\"ds:max-w-[360px]\"\n  >\n    <p>Forty cards, built around one fusion. Bring it to the next duel night.</p>\n  </Panel>\n);",
+          "template": [
+            "const Outline = () => (\n  <Panel",
+            {
+              "kind": "attr",
+              "arg": "eyebrow",
+              "text": "\n    eyebrow=\"friday_dev\"",
+              "space": "\n    "
+            },
+            {
+              "kind": "attr",
+              "arg": "title",
+              "text": "\n    title=\"Branded Despia.\"",
+              "space": "\n    "
+            },
+            {
+              "kind": "attr",
+              "arg": "footer",
+              "text": "\n    footer={<Button variant=\"secondary\">Open deck</Button>}",
+              "space": "\n    "
+            },
+            {
+              "kind": "attr",
+              "arg": "className",
+              "text": "\n    className=\"ds:max-w-[360px]\"",
+              "space": "\n    "
+            },
+            {
+              "kind": "attrs",
+              "spread": true,
+              "except": [
+                "eyebrow",
+                "title",
+                "footer",
+                "className",
+                "children"
+              ],
+              "separator": "\n    ",
+              "text": "",
+              "space": "\n    "
+            },
+            "\n  >",
+            {
+              "kind": "text",
+              "arg": "children",
+              "text": "\n    <p>Forty cards, built around one fusion. Bring it to the next duel night.</p>",
+              "space": "\n    "
+            },
+            "\n  </Panel>\n);"
+          ]
+        },
+        "layout-panel--solid": {
+          "id": "layout-panel--solid",
+          "name": "Solid",
+          "snippet": "const Solid = () => (\n  <Panel\n    eyebrow=\"friday_dev\"\n    title=\"Branded Despia.\"\n    footer={<Button variant=\"secondary\">Open deck</Button>}\n    className=\"ds:max-w-[360px]\"\n    variant=\"solid\"\n  >\n    <p>Forty cards, built around one fusion. Bring it to the next duel night.</p>\n  </Panel>\n);",
+          "template": [
+            "const Solid = () => (\n  <Panel",
+            {
+              "kind": "attr",
+              "arg": "eyebrow",
+              "text": "\n    eyebrow=\"friday_dev\"",
+              "space": "\n    "
+            },
+            {
+              "kind": "attr",
+              "arg": "title",
+              "text": "\n    title=\"Branded Despia.\"",
+              "space": "\n    "
+            },
+            {
+              "kind": "attr",
+              "arg": "footer",
+              "text": "\n    footer={<Button variant=\"secondary\">Open deck</Button>}",
+              "space": "\n    "
+            },
+            {
+              "kind": "attr",
+              "arg": "className",
+              "text": "\n    className=\"ds:max-w-[360px]\"",
+              "space": "\n    "
+            },
+            {
+              "kind": "attr",
+              "arg": "variant",
+              "text": "\n    variant=\"solid\"",
+              "space": "\n    "
+            },
+            {
+              "kind": "attrs",
+              "spread": true,
+              "except": [
+                "eyebrow",
+                "title",
+                "footer",
+                "className",
+                "variant",
+                "children"
+              ],
+              "separator": "\n    ",
+              "text": "",
+              "space": "\n    "
+            },
+            "\n  >",
+            {
+              "kind": "text",
+              "arg": "children",
+              "text": "\n    <p>Forty cards, built around one fusion. Bring it to the next duel night.</p>",
+              "space": "\n    "
+            },
+            "\n  </Panel>\n);"
+          ]
+        },
+        "layout-panel--silver": {
+          "id": "layout-panel--silver",
+          "name": "Silver",
+          "snippet": "const Silver = () => (\n  <Panel\n    eyebrow=\"friday_dev\"\n    title=\"Branded Despia.\"\n    footer={<Button variant=\"secondary\">Open deck</Button>}\n    className=\"ds:max-w-[360px]\"\n    variant=\"silver\"\n  >\n    <p>Forty cards, built around one fusion. Bring it to the next duel night.</p>\n  </Panel>\n);",
+          "template": [
+            "const Silver = () => (\n  <Panel",
+            {
+              "kind": "attr",
+              "arg": "eyebrow",
+              "text": "\n    eyebrow=\"friday_dev\"",
+              "space": "\n    "
+            },
+            {
+              "kind": "attr",
+              "arg": "title",
+              "text": "\n    title=\"Branded Despia.\"",
+              "space": "\n    "
+            },
+            {
+              "kind": "attr",
+              "arg": "footer",
+              "text": "\n    footer={<Button variant=\"secondary\">Open deck</Button>}",
+              "space": "\n    "
+            },
+            {
+              "kind": "attr",
+              "arg": "className",
+              "text": "\n    className=\"ds:max-w-[360px]\"",
+              "space": "\n    "
+            },
+            {
+              "kind": "attr",
+              "arg": "variant",
+              "text": "\n    variant=\"silver\"",
+              "space": "\n    "
+            },
+            {
+              "kind": "attrs",
+              "spread": true,
+              "except": [
+                "eyebrow",
+                "title",
+                "footer",
+                "className",
+                "variant",
+                "children"
+              ],
+              "separator": "\n    ",
+              "text": "",
+              "space": "\n    "
+            },
+            "\n  >",
+            {
+              "kind": "text",
+              "arg": "children",
+              "text": "\n    <p>Forty cards, built around one fusion. Bring it to the next duel night.</p>",
+              "space": "\n    "
+            },
+            "\n  </Panel>\n);"
+          ]
+        }
+      }
+    }
+  },
+  "nonManifestStories": {}
+}

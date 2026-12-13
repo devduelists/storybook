@@ -1,0 +1,552 @@
+{
+  "components": {
+    "rooms-roomcard": {
+      "id": "rooms-roomcard",
+      "name": "RoomCard",
+      "path": "./src/components/RoomCard/RoomCard.stories.tsx",
+      "import": "import { RoomCard, RoomGrid } from '@devduelists/ds';\nimport { loopAvatar as LOOP, patchAvatar as PATCH } from '@/foundations/storyAssets';",
+      "stories": {
+        "rooms-roomcard--open": {
+          "id": "rooms-roomcard--open",
+          "name": "Open",
+          "snippet": "const Open = () => (\n  <RoomCard\n    name=\"Friday night locals\"\n    host=\"friday_dev\"\n    taken={1}\n    avatars={[LOOP]}\n  />\n);",
+          "template": [
+            "const Open = () => (\n  <RoomCard",
+            {
+              "kind": "attr",
+              "arg": "name",
+              "text": "\n    name=\"Friday night locals\"",
+              "space": "\n    "
+            },
+            {
+              "kind": "attr",
+              "arg": "host",
+              "text": "\n    host=\"friday_dev\"",
+              "space": "\n    "
+            },
+            {
+              "kind": "attr",
+              "arg": "taken",
+              "text": "\n    taken={1}",
+              "space": "\n    "
+            },
+            {
+              "kind": "attr",
+              "arg": "avatars",
+              "text": "\n    avatars={[LOOP]}",
+              "space": "\n    "
+            },
+            {
+              "kind": "attrs",
+              "spread": true,
+              "except": [
+                "name",
+                "host",
+                "taken",
+                "avatars"
+              ],
+              "separator": "\n    ",
+              "text": "",
+              "space": "\n    "
+            },
+            "\n  />\n);"
+          ]
+        },
+        "rooms-roomcard--joining": {
+          "id": "rooms-roomcard--joining",
+          "name": "Joining",
+          "snippet": "const Joining = () => (\n  <RoomCard\n    name=\"Friday night locals\"\n    host=\"friday_dev\"\n    taken={1}\n    avatars={[LOOP]}\n    joining\n  />\n);",
+          "template": [
+            "const Joining = () => (\n  <RoomCard",
+            {
+              "kind": "attr",
+              "arg": "name",
+              "text": "\n    name=\"Friday night locals\"",
+              "space": "\n    "
+            },
+            {
+              "kind": "attr",
+              "arg": "host",
+              "text": "\n    host=\"friday_dev\"",
+              "space": "\n    "
+            },
+            {
+              "kind": "attr",
+              "arg": "taken",
+              "text": "\n    taken={1}",
+              "space": "\n    "
+            },
+            {
+              "kind": "attr",
+              "arg": "avatars",
+              "text": "\n    avatars={[LOOP]}",
+              "space": "\n    "
+            },
+            {
+              "kind": "attr",
+              "arg": "joining",
+              "text": "\n    joining",
+              "space": "\n    "
+            },
+            {
+              "kind": "attrs",
+              "spread": true,
+              "except": [
+                "name",
+                "host",
+                "taken",
+                "avatars",
+                "joining"
+              ],
+              "separator": "\n    ",
+              "text": "",
+              "space": "\n    "
+            },
+            "\n  />\n);"
+          ]
+        },
+        "rooms-roomcard--disabled": {
+          "id": "rooms-roomcard--disabled",
+          "name": "Disabled",
+          "snippet": "const Disabled = () => (\n  <RoomCard\n    name=\"Friday night locals\"\n    host=\"friday_dev\"\n    taken={1}\n    avatars={[LOOP]}\n    disabled\n  />\n);",
+          "template": [
+            "const Disabled = () => (\n  <RoomCard",
+            {
+              "kind": "attr",
+              "arg": "name",
+              "text": "\n    name=\"Friday night locals\"",
+              "space": "\n    "
+            },
+            {
+              "kind": "attr",
+              "arg": "host",
+              "text": "\n    host=\"friday_dev\"",
+              "space": "\n    "
+            },
+            {
+              "kind": "attr",
+              "arg": "taken",
+              "text": "\n    taken={1}",
+              "space": "\n    "
+            },
+            {
+              "kind": "attr",
+              "arg": "avatars",
+              "text": "\n    avatars={[LOOP]}",
+              "space": "\n    "
+            },
+            {
+              "kind": "attr",
+              "arg": "disabled",
+              "text": "\n    disabled",
+              "space": "\n    "
+            },
+            {
+              "kind": "attrs",
+              "spread": true,
+              "except": [
+                "name",
+                "host",
+                "taken",
+                "avatars",
+                "disabled"
+              ],
+              "separator": "\n    ",
+              "text": "",
+              "space": "\n    "
+            },
+            "\n  />\n);"
+          ]
+        },
+        "rooms-roomcard--full": {
+          "id": "rooms-roomcard--full",
+          "name": "Full",
+          "snippet": "const Full = () => (\n  <RoomCard\n    name=\"Friday night locals\"\n    host=\"friday_dev\"\n    taken={2}\n    avatars={[LOOP, PATCH]}\n    status=\"full\"\n  />\n);",
+          "template": [
+            "const Full = () => (\n  <RoomCard",
+            {
+              "kind": "attr",
+              "arg": "name",
+              "text": "\n    name=\"Friday night locals\"",
+              "space": "\n    "
+            },
+            {
+              "kind": "attr",
+              "arg": "host",
+              "text": "\n    host=\"friday_dev\"",
+              "space": "\n    "
+            },
+            {
+              "kind": "attr",
+              "arg": "taken",
+              "text": "\n    taken={2}",
+              "space": "\n    "
+            },
+            {
+              "kind": "attr",
+              "arg": "avatars",
+              "text": "\n    avatars={[LOOP, PATCH]}",
+              "space": "\n    "
+            },
+            {
+              "kind": "attr",
+              "arg": "status",
+              "text": "\n    status=\"full\"",
+              "space": "\n    "
+            },
+            {
+              "kind": "attrs",
+              "spread": true,
+              "except": [
+                "name",
+                "host",
+                "taken",
+                "avatars",
+                "status"
+              ],
+              "separator": "\n    ",
+              "text": "",
+              "space": "\n    "
+            },
+            "\n  />\n);"
+          ]
+        },
+        "rooms-roomcard--in-a-duel": {
+          "id": "rooms-roomcard--in-a-duel",
+          "name": "In A Duel",
+          "snippet": "const InADuel = () => (\n  <RoomCard\n    name=\"Friday night locals\"\n    host=\"friday_dev\"\n    taken={2}\n    avatars={[LOOP, PATCH]}\n    status=\"duel\"\n  />\n);",
+          "template": [
+            "const InADuel = () => (\n  <RoomCard",
+            {
+              "kind": "attr",
+              "arg": "name",
+              "text": "\n    name=\"Friday night locals\"",
+              "space": "\n    "
+            },
+            {
+              "kind": "attr",
+              "arg": "host",
+              "text": "\n    host=\"friday_dev\"",
+              "space": "\n    "
+            },
+            {
+              "kind": "attr",
+              "arg": "taken",
+              "text": "\n    taken={2}",
+              "space": "\n    "
+            },
+            {
+              "kind": "attr",
+              "arg": "avatars",
+              "text": "\n    avatars={[LOOP, PATCH]}",
+              "space": "\n    "
+            },
+            {
+              "kind": "attr",
+              "arg": "status",
+              "text": "\n    status=\"duel\"",
+              "space": "\n    "
+            },
+            {
+              "kind": "attrs",
+              "spread": true,
+              "except": [
+                "name",
+                "host",
+                "taken",
+                "avatars",
+                "status"
+              ],
+              "separator": "\n    ",
+              "text": "",
+              "space": "\n    "
+            },
+            "\n  />\n);"
+          ]
+        },
+        "rooms-roomcard--refused": {
+          "id": "rooms-roomcard--refused",
+          "name": "Refused",
+          "snippet": "const Refused = () => (\n  <RoomCard\n    name=\"Friday night locals\"\n    host=\"friday_dev\"\n    taken={1}\n    avatars={[LOOP]}\n    note=\"Someone took that seat first. Try another room.\"\n  />\n);",
+          "template": [
+            "const Refused = () => (\n  <RoomCard",
+            {
+              "kind": "attr",
+              "arg": "name",
+              "text": "\n    name=\"Friday night locals\"",
+              "space": "\n    "
+            },
+            {
+              "kind": "attr",
+              "arg": "host",
+              "text": "\n    host=\"friday_dev\"",
+              "space": "\n    "
+            },
+            {
+              "kind": "attr",
+              "arg": "taken",
+              "text": "\n    taken={1}",
+              "space": "\n    "
+            },
+            {
+              "kind": "attr",
+              "arg": "avatars",
+              "text": "\n    avatars={[LOOP]}",
+              "space": "\n    "
+            },
+            {
+              "kind": "attr",
+              "arg": "note",
+              "text": "\n    note=\"Someone took that seat first. Try another room.\"",
+              "space": "\n    "
+            },
+            {
+              "kind": "attrs",
+              "spread": true,
+              "except": [
+                "name",
+                "host",
+                "taken",
+                "avatars",
+                "note"
+              ],
+              "separator": "\n    ",
+              "text": "",
+              "space": "\n    "
+            },
+            "\n  />\n);"
+          ]
+        },
+        "rooms-roomcard--skeleton": {
+          "id": "rooms-roomcard--skeleton",
+          "name": "Skeleton",
+          "snippet": "const Skeleton = () => (\n  <RoomCard\n    name=\"Friday night locals\"\n    host=\"friday_dev\"\n    taken={1}\n    avatars={[LOOP]}\n    skeleton\n  />\n);",
+          "template": [
+            "const Skeleton = () => (\n  <RoomCard",
+            {
+              "kind": "attr",
+              "arg": "name",
+              "text": "\n    name=\"Friday night locals\"",
+              "space": "\n    "
+            },
+            {
+              "kind": "attr",
+              "arg": "host",
+              "text": "\n    host=\"friday_dev\"",
+              "space": "\n    "
+            },
+            {
+              "kind": "attr",
+              "arg": "taken",
+              "text": "\n    taken={1}",
+              "space": "\n    "
+            },
+            {
+              "kind": "attr",
+              "arg": "avatars",
+              "text": "\n    avatars={[LOOP]}",
+              "space": "\n    "
+            },
+            {
+              "kind": "attr",
+              "arg": "skeleton",
+              "text": "\n    skeleton",
+              "space": "\n    "
+            },
+            {
+              "kind": "attrs",
+              "spread": true,
+              "except": [
+                "name",
+                "host",
+                "taken",
+                "avatars",
+                "skeleton"
+              ],
+              "separator": "\n    ",
+              "text": "",
+              "space": "\n    "
+            },
+            "\n  />\n);"
+          ]
+        },
+        "rooms-roomcard--long-name": {
+          "id": "rooms-roomcard--long-name",
+          "name": "Long Name",
+          "snippet": "const LongName = () => (\n  <RoomCard\n    name=\"Branded Despia mirror, best of three\"\n    host=\"a_very_long_handle_from_the_ladder\"\n    taken={1}\n    avatars={[LOOP]}\n  />\n);",
+          "template": [
+            "const LongName = () => (\n  <RoomCard",
+            {
+              "kind": "attr",
+              "arg": "name",
+              "text": "\n    name=\"Branded Despia mirror, best of three\"",
+              "space": "\n    "
+            },
+            {
+              "kind": "attr",
+              "arg": "host",
+              "text": "\n    host=\"a_very_long_handle_from_the_ladder\"",
+              "space": "\n    "
+            },
+            {
+              "kind": "attr",
+              "arg": "taken",
+              "text": "\n    taken={1}",
+              "space": "\n    "
+            },
+            {
+              "kind": "attr",
+              "arg": "avatars",
+              "text": "\n    avatars={[LOOP]}",
+              "space": "\n    "
+            },
+            {
+              "kind": "attrs",
+              "spread": true,
+              "except": [
+                "name",
+                "host",
+                "taken",
+                "avatars"
+              ],
+              "separator": "\n    ",
+              "text": "",
+              "space": "\n    "
+            },
+            "\n  />\n);"
+          ]
+        },
+        "rooms-roomcard--row": {
+          "id": "rooms-roomcard--row",
+          "name": "Row",
+          "snippet": "const Row = () => (\n  <RoomCard\n    name=\"Friday night locals\"\n    host=\"friday_dev\"\n    taken={1}\n    avatars={[LOOP]}\n    layout=\"row\"\n  />\n);",
+          "template": [
+            "const Row = () => (\n  <RoomCard",
+            {
+              "kind": "attr",
+              "arg": "name",
+              "text": "\n    name=\"Friday night locals\"",
+              "space": "\n    "
+            },
+            {
+              "kind": "attr",
+              "arg": "host",
+              "text": "\n    host=\"friday_dev\"",
+              "space": "\n    "
+            },
+            {
+              "kind": "attr",
+              "arg": "taken",
+              "text": "\n    taken={1}",
+              "space": "\n    "
+            },
+            {
+              "kind": "attr",
+              "arg": "avatars",
+              "text": "\n    avatars={[LOOP]}",
+              "space": "\n    "
+            },
+            {
+              "kind": "attr",
+              "arg": "layout",
+              "text": "\n    layout=\"row\"",
+              "space": "\n    "
+            },
+            {
+              "kind": "attrs",
+              "spread": true,
+              "except": [
+                "name",
+                "host",
+                "taken",
+                "avatars",
+                "layout"
+              ],
+              "separator": "\n    ",
+              "text": "",
+              "space": "\n    "
+            },
+            "\n  />\n);"
+          ]
+        },
+        "rooms-roomcard--row-refused": {
+          "id": "rooms-roomcard--row-refused",
+          "name": "Row Refused",
+          "snippet": "const RowRefused = () => (\n  <RoomCard\n    name=\"Friday night locals\"\n    host=\"friday_dev\"\n    taken={1}\n    avatars={[LOOP]}\n    layout=\"row\"\n    note=\"Someone took that seat first. Try another room.\"\n  />\n);",
+          "template": [
+            "const RowRefused = () => (\n  <RoomCard",
+            {
+              "kind": "attr",
+              "arg": "name",
+              "text": "\n    name=\"Friday night locals\"",
+              "space": "\n    "
+            },
+            {
+              "kind": "attr",
+              "arg": "host",
+              "text": "\n    host=\"friday_dev\"",
+              "space": "\n    "
+            },
+            {
+              "kind": "attr",
+              "arg": "taken",
+              "text": "\n    taken={1}",
+              "space": "\n    "
+            },
+            {
+              "kind": "attr",
+              "arg": "avatars",
+              "text": "\n    avatars={[LOOP]}",
+              "space": "\n    "
+            },
+            {
+              "kind": "attr",
+              "arg": "layout",
+              "text": "\n    layout=\"row\"",
+              "space": "\n    "
+            },
+            {
+              "kind": "attr",
+              "arg": "note",
+              "text": "\n    note=\"Someone took that seat first. Try another room.\"",
+              "space": "\n    "
+            },
+            {
+              "kind": "attrs",
+              "spread": true,
+              "except": [
+                "name",
+                "host",
+                "taken",
+                "avatars",
+                "layout",
+                "note"
+              ],
+              "separator": "\n    ",
+              "text": "",
+              "space": "\n    "
+            },
+            "\n  />\n);"
+          ]
+        },
+        "rooms-roomcard--grid": {
+          "id": "rooms-roomcard--grid",
+          "name": "Grid",
+          "snippet": "const Grid = () => (\n  <RoomGrid className=\"ds:w-[640px]\">\n    <RoomCard name=\"Friday night locals\" host=\"friday_dev\" taken={1} avatars={[LOOP]} />\n    <RoomCard\n      name=\"Snake-Eye testing\"\n      host=\"loop\"\n      taken={2}\n      status=\"duel\"\n      avatars={[LOOP, PATCH]}\n    />\n    <RoomCard name=\"Tenpai ladder\" host=\"patch\" taken={2} status=\"full\" avatars={[PATCH]} />\n    <RoomCard name=\"Branded Despia\" host=\"mika\" taken={0} />\n    <RoomCard name=\"Loading\" host=\"\" taken={0} skeleton />\n    <RoomCard name=\"Loading\" host=\"\" taken={0} skeleton />\n  </RoomGrid>\n);",
+          "template": [
+            "const Grid = () => (\n  <RoomGrid className=\"ds:w-[640px]\">\n    <RoomCard name=\"Friday night locals\" host=\"friday_dev\" taken={1} avatars={[LOOP]} />\n    <RoomCard\n      name=\"Snake-Eye testing\"\n      host=\"loop\"\n      taken={2}\n      status=\"duel\"\n      avatars={[LOOP, PATCH]}\n    />\n    <RoomCard name=\"Tenpai ladder\" host=\"patch\" taken={2} status=\"full\" avatars={[PATCH]} />\n    <RoomCard name=\"Branded Despia\" host=\"mika\" taken={0} />\n    <RoomCard name=\"Loading\" host=\"\" taken={0} skeleton />\n    <RoomCard name=\"Loading\" host=\"\" taken={0} skeleton />\n  </RoomGrid>\n);"
+          ]
+        },
+        "rooms-roomcard--rows-on-a-phone": {
+          "id": "rooms-roomcard--rows-on-a-phone",
+          "name": "Rows On A Phone",
+          "snippet": "const RowsOnAPhone = () => (\n  <RoomGrid variant=\"rows\" className=\"ds:w-[343px]\">\n    <RoomCard\n      layout=\"row\"\n      name=\"Friday night locals\"\n      host=\"friday_dev\"\n      taken={1}\n      avatars={[LOOP]}\n    />\n    <RoomCard layout=\"row\" name=\"Snake-Eye testing\" host=\"loop\" taken={2} status=\"duel\" />\n    <RoomCard\n      layout=\"row\"\n      name=\"Tenpai ladder\"\n      host=\"patch\"\n      taken={1}\n      note=\"That room filled up.\"\n    />\n    <RoomCard layout=\"row\" name=\"Loading\" host=\"\" taken={0} skeleton />\n  </RoomGrid>\n);",
+          "template": [
+            "const RowsOnAPhone = () => (\n  <RoomGrid variant=\"rows\" className=\"ds:w-[343px]\">\n    <RoomCard\n      layout=\"row\"\n      name=\"Friday night locals\"\n      host=\"friday_dev\"\n      taken={1}\n      avatars={[LOOP]}\n    />\n    <RoomCard layout=\"row\" name=\"Snake-Eye testing\" host=\"loop\" taken={2} status=\"duel\" />\n    <RoomCard\n      layout=\"row\"\n      name=\"Tenpai ladder\"\n      host=\"patch\"\n      taken={1}\n      note=\"That room filled up.\"\n    />\n    <RoomCard layout=\"row\" name=\"Loading\" host=\"\" taken={0} skeleton />\n  </RoomGrid>\n);"
+          ]
+        }
+      }
+    }
+  },
+  "nonManifestStories": {}
+}

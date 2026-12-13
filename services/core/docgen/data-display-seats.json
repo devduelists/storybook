@@ -1,0 +1,263 @@
+{
+  "components": {
+    "data-display-seats": {
+      "id": "data-display-seats",
+      "path": "./src/components/Seats/Seats.stories.tsx",
+      "name": "Seats",
+      "description": "The stepped seat marks with the count written beside them.",
+      "jsDocTags": {
+        "example": [
+          "```tsx\n<Seats taken={1} total={2} />\n```"
+        ]
+      },
+      "reactComponentMeta": {
+        "displayName": "Seats",
+        "exportName": "Seats",
+        "filePath": "src/components/Seats/Seats.tsx",
+        "props": {
+          "size": {
+            "name": "size",
+            "required": false,
+            "type": {
+              "name": "enum",
+              "raw": "\"md\" | \"lg\"",
+              "value": [
+                {
+                  "value": "\"md\""
+                },
+                {
+                  "value": "\"lg\""
+                }
+              ]
+            },
+            "description": "`lg` (28 x 40px) leads a room row.",
+            "defaultValue": {
+              "value": "\"md\""
+            },
+            "parent": {
+              "name": "SeatsProps",
+              "fileName": "src/components/Seats/Seats.tsx"
+            },
+            "declarations": [
+              {
+                "name": "SeatsProps",
+                "fileName": "src/components/Seats/Seats.tsx"
+              }
+            ]
+          },
+          "avatars": {
+            "name": "avatars",
+            "required": false,
+            "type": {
+              "name": "ImageSource[]",
+              "element": {
+                "name": "ImageSource"
+              }
+            },
+            "description": "Pictures for the taken seats, in seat order: URLs of the `-ui.webp` files, or `<img />` or `<Character />` elements.",
+            "defaultValue": {
+              "value": "[]"
+            },
+            "parent": {
+              "name": "SeatsProps",
+              "fileName": "src/components/Seats/Seats.tsx"
+            },
+            "declarations": [
+              {
+                "name": "SeatsProps",
+                "fileName": "src/components/Seats/Seats.tsx"
+              }
+            ]
+          },
+          "taken": {
+            "name": "taken",
+            "required": true,
+            "type": {
+              "name": "number"
+            },
+            "description": "Seats taken.",
+            "defaultValue": {
+              "value": "0"
+            },
+            "parent": {
+              "name": "SeatsProps",
+              "fileName": "src/components/Seats/Seats.tsx"
+            },
+            "declarations": [
+              {
+                "name": "SeatsProps",
+                "fileName": "src/components/Seats/Seats.tsx"
+              }
+            ]
+          },
+          "total": {
+            "name": "total",
+            "required": false,
+            "type": {
+              "name": "number"
+            },
+            "description": "Seats in all.",
+            "defaultValue": {
+              "value": "2"
+            },
+            "parent": {
+              "name": "SeatsProps",
+              "fileName": "src/components/Seats/Seats.tsx"
+            },
+            "declarations": [
+              {
+                "name": "SeatsProps",
+                "fileName": "src/components/Seats/Seats.tsx"
+              }
+            ]
+          },
+          "hideCount": {
+            "name": "hideCount",
+            "required": false,
+            "type": {
+              "name": "boolean"
+            },
+            "description": "Hide the visible \"1/2\" when the count is shown elsewhere; screen readers still hear it.",
+            "defaultValue": {
+              "value": "false"
+            },
+            "parent": {
+              "name": "SeatsProps",
+              "fileName": "src/components/Seats/Seats.tsx"
+            },
+            "declarations": [
+              {
+                "name": "SeatsProps",
+                "fileName": "src/components/Seats/Seats.tsx"
+              }
+            ]
+          },
+          "className": {
+            "name": "className",
+            "required": false,
+            "type": {
+              "name": "string"
+            },
+            "description": "Extra classes, merged with `cn`.",
+            "defaultValue": null,
+            "parent": {
+              "name": "SeatsProps",
+              "fileName": "src/components/Seats/Seats.tsx"
+            },
+            "declarations": [
+              {
+                "name": "SeatsProps",
+                "fileName": "src/components/Seats/Seats.tsx"
+              }
+            ]
+          }
+        }
+      },
+      "argTypes": {
+        "size": {
+          "name": "size",
+          "description": "`lg` (28 x 40px) leads a room row.",
+          "type": {
+            "required": false,
+            "raw": "\"md\" | \"lg\"",
+            "name": "enum",
+            "value": [
+              "md",
+              "lg"
+            ]
+          },
+          "table": {
+            "type": {
+              "summary": "\"md\" | \"lg\""
+            },
+            "defaultValue": {
+              "summary": "\"md\""
+            }
+          }
+        },
+        "avatars": {
+          "name": "avatars",
+          "description": "Pictures for the taken seats, in seat order: URLs of the `-ui.webp` files, or `<img />` or `<Character />` elements.",
+          "type": {
+            "required": false,
+            "raw": "ImageSource[]",
+            "name": "array",
+            "value": {
+              "name": "other",
+              "value": "ImageSource"
+            }
+          },
+          "table": {
+            "type": {
+              "summary": "ImageSource[]"
+            },
+            "defaultValue": {
+              "summary": "[]"
+            }
+          }
+        },
+        "taken": {
+          "name": "taken",
+          "description": "Seats taken.",
+          "type": {
+            "required": true,
+            "name": "number"
+          },
+          "table": {
+            "type": {
+              "summary": "number"
+            },
+            "defaultValue": {
+              "summary": "0"
+            }
+          }
+        },
+        "total": {
+          "name": "total",
+          "description": "Seats in all.",
+          "type": {
+            "required": false,
+            "name": "number"
+          },
+          "table": {
+            "type": {
+              "summary": "number"
+            },
+            "defaultValue": {
+              "summary": "2"
+            }
+          }
+        },
+        "hideCount": {
+          "name": "hideCount",
+          "description": "Hide the visible \"1/2\" when the count is shown elsewhere; screen readers still hear it.",
+          "type": {
+            "required": false,
+            "name": "boolean"
+          },
+          "table": {
+            "type": {
+              "summary": "boolean"
+            },
+            "defaultValue": {
+              "summary": "false"
+            }
+          }
+        },
+        "className": {
+          "name": "className",
+          "description": "Extra classes, merged with `cn`.",
+          "type": {
+            "required": false,
+            "name": "string"
+          },
+          "table": {
+            "type": {
+              "summary": "string"
+            }
+          }
+        }
+      }
+    }
+  }
+}

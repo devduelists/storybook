@@ -1,0 +1,140 @@
+{
+  "components": {
+    "data-display-tag": {
+      "id": "data-display-tag",
+      "path": "./src/components/Tag/Tag.stories.tsx",
+      "name": "Tag",
+      "description": "A short static label in mono. Not a button, not a filter.",
+      "jsDocTags": {
+        "example": [
+          "```tsx\n<Tag variant=\"lime\">TypeScript</Tag>\n```"
+        ]
+      },
+      "reactComponentMeta": {
+        "displayName": "Tag",
+        "exportName": "Tag",
+        "filePath": "src/components/Tag/Tag.tsx",
+        "props": {
+          "variant": {
+            "name": "variant",
+            "required": false,
+            "type": {
+              "name": "enum",
+              "raw": "\"danger\" | \"fail\" | \"info\" | \"lime\" | \"neutral\" | \"silver\" | \"solid\" | \"success\" | \"warning\" | \"yellow\"",
+              "value": [
+                {
+                  "value": "\"danger\""
+                },
+                {
+                  "value": "\"fail\""
+                },
+                {
+                  "value": "\"info\""
+                },
+                {
+                  "value": "\"lime\""
+                },
+                {
+                  "value": "\"neutral\""
+                },
+                {
+                  "value": "\"silver\""
+                },
+                {
+                  "value": "\"solid\""
+                },
+                {
+                  "value": "\"success\""
+                },
+                {
+                  "value": "\"warning\""
+                },
+                {
+                  "value": "\"yellow\""
+                }
+              ]
+            },
+            "description": "`neutral`: outlined in text, for topics and languages. `silver`: a kind of thing (tool, deck, recap).\n`lime` and `yellow`: Loop's and Patch's accents, with an ink contour. `solid`: a finished state.\nThe tones read like Banner and Toast: `info`, `warning` and `fail` outline; `success` and `danger` fill.",
+            "defaultValue": {
+              "value": "\"neutral\""
+            },
+            "parent": {
+              "name": "TagProps",
+              "fileName": "src/components/Tag/Tag.tsx"
+            },
+            "declarations": [
+              {
+                "name": "TagProps",
+                "fileName": "src/components/Tag/Tag.tsx"
+              }
+            ]
+          },
+          "children": {
+            "name": "children",
+            "required": true,
+            "type": {
+              "name": "ReactNode"
+            },
+            "description": "One to three words.",
+            "defaultValue": null,
+            "parent": {
+              "name": "TagProps",
+              "fileName": "src/components/Tag/Tag.tsx"
+            },
+            "declarations": [
+              {
+                "name": "TagProps",
+                "fileName": "src/components/Tag/Tag.tsx"
+              }
+            ]
+          }
+        }
+      },
+      "argTypes": {
+        "variant": {
+          "name": "variant",
+          "description": "`neutral`: outlined in text, for topics and languages. `silver`: a kind of thing (tool, deck, recap).\n`lime` and `yellow`: Loop's and Patch's accents, with an ink contour. `solid`: a finished state.\nThe tones read like Banner and Toast: `info`, `warning` and `fail` outline; `success` and `danger` fill.",
+          "type": {
+            "required": false,
+            "raw": "\"danger\" | \"fail\" | \"info\" | \"lime\" | \"neutral\" | \"silver\" | \"solid\" | \"success\" | \"warning\" | \"yellow\"",
+            "name": "enum",
+            "value": [
+              "danger",
+              "fail",
+              "info",
+              "lime",
+              "neutral",
+              "silver",
+              "solid",
+              "success",
+              "warning",
+              "yellow"
+            ]
+          },
+          "table": {
+            "type": {
+              "summary": "\"danger\" | \"fail\" | \"info\" | \"lime\" | \"neutral\" | \"silver\" | \"solid\" | \"success\" | \"warning\" | \"yellow\""
+            },
+            "defaultValue": {
+              "summary": "\"neutral\""
+            }
+          }
+        },
+        "children": {
+          "name": "children",
+          "description": "One to three words.",
+          "type": {
+            "required": true,
+            "name": "other",
+            "value": "ReactNode"
+          },
+          "table": {
+            "type": {
+              "summary": "ReactNode"
+            }
+          }
+        }
+      }
+    }
+  }
+}

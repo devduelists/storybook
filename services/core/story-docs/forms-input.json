@@ -1,0 +1,561 @@
+{
+  "components": {
+    "forms-input": {
+      "id": "forms-input",
+      "name": "Input",
+      "path": "./src/components/Input/Input.stories.tsx",
+      "import": "import { Button, Input, InputButton } from '@devduelists/ds';",
+      "stories": {
+        "forms-input--default": {
+          "id": "forms-input--default",
+          "name": "Default",
+          "snippet": "const Default = () => (\n  <Input label=\"Nickname\" placeholder=\"friday_dev\" className=\"ds:w-[320px]\" />\n);",
+          "template": [
+            "const Default = () => (\n  <Input",
+            {
+              "kind": "attr",
+              "arg": "label",
+              "text": " label=\"Nickname\"",
+              "space": " "
+            },
+            {
+              "kind": "attr",
+              "arg": "placeholder",
+              "text": " placeholder=\"friday_dev\"",
+              "space": " "
+            },
+            {
+              "kind": "attr",
+              "arg": "className",
+              "text": " className=\"ds:w-[320px]\"",
+              "space": " "
+            },
+            {
+              "kind": "attrs",
+              "spread": true,
+              "except": [
+                "label",
+                "placeholder",
+                "className"
+              ],
+              "separator": " ",
+              "text": "",
+              "space": " "
+            },
+            " />\n);"
+          ]
+        },
+        "forms-input--with-hint": {
+          "id": "forms-input--with-hint",
+          "name": "With Hint",
+          "snippet": "const WithHint = () => (\n  <Input\n    label=\"Nickname\"\n    placeholder=\"friday_dev\"\n    className=\"ds:w-[320px]\"\n    hint=\"Other players see this name in rooms.\"\n  />\n);",
+          "template": [
+            "const WithHint = () => (\n  <Input",
+            {
+              "kind": "attr",
+              "arg": "label",
+              "text": "\n    label=\"Nickname\"",
+              "space": "\n    "
+            },
+            {
+              "kind": "attr",
+              "arg": "placeholder",
+              "text": "\n    placeholder=\"friday_dev\"",
+              "space": "\n    "
+            },
+            {
+              "kind": "attr",
+              "arg": "className",
+              "text": "\n    className=\"ds:w-[320px]\"",
+              "space": "\n    "
+            },
+            {
+              "kind": "attr",
+              "arg": "hint",
+              "text": "\n    hint=\"Other players see this name in rooms.\"",
+              "space": "\n    "
+            },
+            {
+              "kind": "attrs",
+              "spread": true,
+              "except": [
+                "label",
+                "placeholder",
+                "className",
+                "hint"
+              ],
+              "separator": "\n    ",
+              "text": "",
+              "space": "\n    "
+            },
+            "\n  />\n);"
+          ]
+        },
+        "forms-input--with-counter": {
+          "id": "forms-input--with-counter",
+          "name": "With Counter",
+          "snippet": "const WithCounter = () => (\n  <Input\n    label=\"Nickname\"\n    placeholder=\"friday_dev\"\n    className=\"ds:w-[320px]\"\n    maxLength={20}\n    defaultValue=\"friday\"\n  />\n);",
+          "template": [
+            "const WithCounter = () => (\n  <Input",
+            {
+              "kind": "attr",
+              "arg": "label",
+              "text": "\n    label=\"Nickname\"",
+              "space": "\n    "
+            },
+            {
+              "kind": "attr",
+              "arg": "placeholder",
+              "text": "\n    placeholder=\"friday_dev\"",
+              "space": "\n    "
+            },
+            {
+              "kind": "attr",
+              "arg": "className",
+              "text": "\n    className=\"ds:w-[320px]\"",
+              "space": "\n    "
+            },
+            {
+              "kind": "attr",
+              "arg": "maxLength",
+              "text": "\n    maxLength={20}",
+              "space": "\n    "
+            },
+            {
+              "kind": "attr",
+              "arg": "defaultValue",
+              "text": "\n    defaultValue=\"friday\"",
+              "space": "\n    "
+            },
+            {
+              "kind": "attrs",
+              "spread": true,
+              "except": [
+                "label",
+                "placeholder",
+                "className",
+                "maxLength",
+                "defaultValue"
+              ],
+              "separator": "\n    ",
+              "text": "",
+              "space": "\n    "
+            },
+            "\n  />\n);"
+          ]
+        },
+        "forms-input--required": {
+          "id": "forms-input--required",
+          "name": "Required",
+          "snippet": "const Required = () => (\n  <Input\n    label=\"Nickname\"\n    placeholder=\"friday_dev\"\n    className=\"ds:w-[320px]\"\n    required\n  />\n);",
+          "template": [
+            "const Required = () => (\n  <Input",
+            {
+              "kind": "attr",
+              "arg": "label",
+              "text": "\n    label=\"Nickname\"",
+              "space": "\n    "
+            },
+            {
+              "kind": "attr",
+              "arg": "placeholder",
+              "text": "\n    placeholder=\"friday_dev\"",
+              "space": "\n    "
+            },
+            {
+              "kind": "attr",
+              "arg": "className",
+              "text": "\n    className=\"ds:w-[320px]\"",
+              "space": "\n    "
+            },
+            {
+              "kind": "attr",
+              "arg": "required",
+              "text": "\n    required",
+              "space": "\n    "
+            },
+            {
+              "kind": "attrs",
+              "spread": true,
+              "except": [
+                "label",
+                "placeholder",
+                "className",
+                "required"
+              ],
+              "separator": "\n    ",
+              "text": "",
+              "space": "\n    "
+            },
+            "\n  />\n);"
+          ]
+        },
+        "forms-input--with-error": {
+          "id": "forms-input--with-error",
+          "name": "With Error",
+          "snippet": "const WithError = () => (\n  <Input\n    label=\"Nickname\"\n    placeholder=\"friday_dev\"\n    className=\"ds:w-[320px]\"\n    defaultValue=\"a\"\n    error=\"A nickname needs at least two characters. Type one more, then Save.\"\n  />\n);",
+          "template": [
+            "const WithError = () => (\n  <Input",
+            {
+              "kind": "attr",
+              "arg": "label",
+              "text": "\n    label=\"Nickname\"",
+              "space": "\n    "
+            },
+            {
+              "kind": "attr",
+              "arg": "placeholder",
+              "text": "\n    placeholder=\"friday_dev\"",
+              "space": "\n    "
+            },
+            {
+              "kind": "attr",
+              "arg": "className",
+              "text": "\n    className=\"ds:w-[320px]\"",
+              "space": "\n    "
+            },
+            {
+              "kind": "attr",
+              "arg": "defaultValue",
+              "text": "\n    defaultValue=\"a\"",
+              "space": "\n    "
+            },
+            {
+              "kind": "attr",
+              "arg": "error",
+              "text": "\n    error=\"A nickname needs at least two characters. Type one more, then Save.\"",
+              "space": "\n    "
+            },
+            {
+              "kind": "attrs",
+              "spread": true,
+              "except": [
+                "label",
+                "placeholder",
+                "className",
+                "defaultValue",
+                "error"
+              ],
+              "separator": "\n    ",
+              "text": "",
+              "space": "\n    "
+            },
+            "\n  />\n);"
+          ]
+        },
+        "forms-input--number-type": {
+          "id": "forms-input--number-type",
+          "name": "Number Type",
+          "snippet": "const NumberType = () => (\n  <Input\n    label=\"Port\"\n    placeholder=\"7911\"\n    className=\"ds:w-[320px]\"\n    type=\"number\"\n    min={1}\n    max={65535}\n  />\n);",
+          "template": [
+            "const NumberType = () => (\n  <Input",
+            {
+              "kind": "attr",
+              "arg": "label",
+              "text": "\n    label=\"Port\"",
+              "space": "\n    "
+            },
+            {
+              "kind": "attr",
+              "arg": "placeholder",
+              "text": "\n    placeholder=\"7911\"",
+              "space": "\n    "
+            },
+            {
+              "kind": "attr",
+              "arg": "className",
+              "text": "\n    className=\"ds:w-[320px]\"",
+              "space": "\n    "
+            },
+            {
+              "kind": "attr",
+              "arg": "type",
+              "text": "\n    type=\"number\"",
+              "space": "\n    "
+            },
+            {
+              "kind": "attr",
+              "arg": "min",
+              "text": "\n    min={1}",
+              "space": "\n    "
+            },
+            {
+              "kind": "attr",
+              "arg": "max",
+              "text": "\n    max={65535}",
+              "space": "\n    "
+            },
+            {
+              "kind": "attrs",
+              "spread": true,
+              "except": [
+                "label",
+                "placeholder",
+                "className",
+                "type",
+                "min",
+                "max"
+              ],
+              "separator": "\n    ",
+              "text": "",
+              "space": "\n    "
+            },
+            "\n  />\n);"
+          ]
+        },
+        "forms-input--mono": {
+          "id": "forms-input--mono",
+          "name": "Mono",
+          "snippet": "const Mono = () => (\n  <Input\n    label=\"Server\"\n    placeholder=\"friday_dev\"\n    className=\"ds:w-[320px]\"\n    mono\n    defaultValue=\"duel.devduelists.gg:7911\"\n  />\n);",
+          "template": [
+            "const Mono = () => (\n  <Input",
+            {
+              "kind": "attr",
+              "arg": "label",
+              "text": "\n    label=\"Server\"",
+              "space": "\n    "
+            },
+            {
+              "kind": "attr",
+              "arg": "placeholder",
+              "text": "\n    placeholder=\"friday_dev\"",
+              "space": "\n    "
+            },
+            {
+              "kind": "attr",
+              "arg": "className",
+              "text": "\n    className=\"ds:w-[320px]\"",
+              "space": "\n    "
+            },
+            {
+              "kind": "attr",
+              "arg": "mono",
+              "text": "\n    mono",
+              "space": "\n    "
+            },
+            {
+              "kind": "attr",
+              "arg": "defaultValue",
+              "text": "\n    defaultValue=\"duel.devduelists.gg:7911\"",
+              "space": "\n    "
+            },
+            {
+              "kind": "attrs",
+              "spread": true,
+              "except": [
+                "label",
+                "placeholder",
+                "className",
+                "mono",
+                "defaultValue"
+              ],
+              "separator": "\n    ",
+              "text": "",
+              "space": "\n    "
+            },
+            "\n  />\n);"
+          ]
+        },
+        "forms-input--with-icon-button": {
+          "id": "forms-input--with-icon-button",
+          "name": "With Icon Button",
+          "snippet": "const WithIconButton = () => <PasswordField />;",
+          "template": [
+            "const WithIconButton = () => <PasswordField />;"
+          ],
+          "description": "`action` with an icon `InputButton`: it toggles what the field shows."
+        },
+        "forms-input--with-word-and-button": {
+          "id": "forms-input--with-word-and-button",
+          "name": "With Word And Button",
+          "snippet": "const WithWordAndButton = () => (\n  <div className=\"ds:flex ds:flex-col ds:gap-24\">\n    <Input\n      label=\"Room code\"\n      mono\n      readOnly\n      defaultValue=\"FRI-7911\"\n      className=\"ds:w-[320px]\"\n      action={<InputButton label=\"Copy room code\">Copy</InputButton>}\n    />\n    <Input\n      label=\"Search cards\"\n      placeholder=\"Ash Blossom\"\n      className=\"ds:w-[320px]\"\n      action={\n        <Button size=\"xs\" variant=\"secondary\">\n          Search\n        </Button>\n      }\n    />\n  </div>\n);",
+          "template": [
+            "const WithWordAndButton = () => (\n  <div className=\"ds:flex ds:flex-col ds:gap-24\">\n    <Input\n      label=\"Room code\"\n      mono\n      readOnly\n      defaultValue=\"FRI-7911\"\n      className=\"ds:w-[320px]\"\n      action={<InputButton label=\"Copy room code\">Copy</InputButton>}\n    />\n    <Input\n      label=\"Search cards\"\n      placeholder=\"Ash Blossom\"\n      className=\"ds:w-[320px]\"\n      action={\n        <Button size=\"xs\" variant=\"secondary\">\n          Search\n        </Button>\n      }\n    />\n  </div>\n);"
+          ],
+          "description": "`action` with a short word, and with a small Button."
+        },
+        "forms-input--with-action-and-counter": {
+          "id": "forms-input--with-action-and-counter",
+          "name": "With Action And Counter",
+          "snippet": "const WithActionAndCounter = () => (\n  <Input\n    label=\"Nickname\"\n    placeholder=\"friday_dev\"\n    className=\"ds:w-[320px]\"\n    maxLength={20}\n    defaultValue=\"friday\"\n    action={<InputButton label=\"Clear nickname\">Clear</InputButton>}\n  />\n);",
+          "template": [
+            "const WithActionAndCounter = () => (\n  <Input",
+            {
+              "kind": "attr",
+              "arg": "label",
+              "text": "\n    label=\"Nickname\"",
+              "space": "\n    "
+            },
+            {
+              "kind": "attr",
+              "arg": "placeholder",
+              "text": "\n    placeholder=\"friday_dev\"",
+              "space": "\n    "
+            },
+            {
+              "kind": "attr",
+              "arg": "className",
+              "text": "\n    className=\"ds:w-[320px]\"",
+              "space": "\n    "
+            },
+            {
+              "kind": "attr",
+              "arg": "maxLength",
+              "text": "\n    maxLength={20}",
+              "space": "\n    "
+            },
+            {
+              "kind": "attr",
+              "arg": "defaultValue",
+              "text": "\n    defaultValue=\"friday\"",
+              "space": "\n    "
+            },
+            {
+              "kind": "attr",
+              "arg": "action",
+              "text": "\n    action={<InputButton label=\"Clear nickname\">Clear</InputButton>}",
+              "space": "\n    "
+            },
+            {
+              "kind": "attrs",
+              "spread": true,
+              "except": [
+                "label",
+                "placeholder",
+                "className",
+                "maxLength",
+                "defaultValue",
+                "action"
+              ],
+              "separator": "\n    ",
+              "text": "",
+              "space": "\n    "
+            },
+            "\n  />\n);"
+          ]
+        },
+        "forms-input--disabled-with-action": {
+          "id": "forms-input--disabled-with-action",
+          "name": "Disabled With Action",
+          "snippet": "const DisabledWithAction = () => (\n  <Input\n    label=\"Nickname\"\n    placeholder=\"friday_dev\"\n    className=\"ds:w-[320px]\"\n    disabled\n    defaultValue=\"FRI-7911\"\n    mono\n    action={<InputButton label=\"Copy room code\">Copy</InputButton>}\n  />\n);",
+          "template": [
+            "const DisabledWithAction = () => (\n  <Input",
+            {
+              "kind": "attr",
+              "arg": "label",
+              "text": "\n    label=\"Nickname\"",
+              "space": "\n    "
+            },
+            {
+              "kind": "attr",
+              "arg": "placeholder",
+              "text": "\n    placeholder=\"friday_dev\"",
+              "space": "\n    "
+            },
+            {
+              "kind": "attr",
+              "arg": "className",
+              "text": "\n    className=\"ds:w-[320px]\"",
+              "space": "\n    "
+            },
+            {
+              "kind": "attr",
+              "arg": "disabled",
+              "text": "\n    disabled",
+              "space": "\n    "
+            },
+            {
+              "kind": "attr",
+              "arg": "defaultValue",
+              "text": "\n    defaultValue=\"FRI-7911\"",
+              "space": "\n    "
+            },
+            {
+              "kind": "attr",
+              "arg": "mono",
+              "text": "\n    mono",
+              "space": "\n    "
+            },
+            {
+              "kind": "attr",
+              "arg": "action",
+              "text": "\n    action={<InputButton label=\"Copy room code\">Copy</InputButton>}",
+              "space": "\n    "
+            },
+            {
+              "kind": "attrs",
+              "spread": true,
+              "except": [
+                "label",
+                "placeholder",
+                "className",
+                "disabled",
+                "defaultValue",
+                "mono",
+                "action"
+              ],
+              "separator": "\n    ",
+              "text": "",
+              "space": "\n    "
+            },
+            "\n  />\n);"
+          ]
+        },
+        "forms-input--disabled": {
+          "id": "forms-input--disabled",
+          "name": "Disabled",
+          "snippet": "const Disabled = () => (\n  <Input\n    label=\"Nickname\"\n    placeholder=\"friday_dev\"\n    className=\"ds:w-[320px]\"\n    disabled\n    defaultValue=\"friday_dev\"\n  />\n);",
+          "template": [
+            "const Disabled = () => (\n  <Input",
+            {
+              "kind": "attr",
+              "arg": "label",
+              "text": "\n    label=\"Nickname\"",
+              "space": "\n    "
+            },
+            {
+              "kind": "attr",
+              "arg": "placeholder",
+              "text": "\n    placeholder=\"friday_dev\"",
+              "space": "\n    "
+            },
+            {
+              "kind": "attr",
+              "arg": "className",
+              "text": "\n    className=\"ds:w-[320px]\"",
+              "space": "\n    "
+            },
+            {
+              "kind": "attr",
+              "arg": "disabled",
+              "text": "\n    disabled",
+              "space": "\n    "
+            },
+            {
+              "kind": "attr",
+              "arg": "defaultValue",
+              "text": "\n    defaultValue=\"friday_dev\"",
+              "space": "\n    "
+            },
+            {
+              "kind": "attrs",
+              "spread": true,
+              "except": [
+                "label",
+                "placeholder",
+                "className",
+                "disabled",
+                "defaultValue"
+              ],
+              "separator": "\n    ",
+              "text": "",
+              "space": "\n    "
+            },
+            "\n  />\n);"
+          ]
+        }
+      }
+    }
+  },
+  "nonManifestStories": {}
+}

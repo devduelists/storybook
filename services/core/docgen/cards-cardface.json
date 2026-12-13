@@ -1,0 +1,270 @@
+{
+  "components": {
+    "cards-cardface": {
+      "id": "cards-cardface",
+      "path": "./src/components/CardFace/CardFace.stories.tsx",
+      "name": "CardFace",
+      "description": "A card drawn from parts: frame, art, name, attribute, stars, text, ATK/DEF, link arrows and\npendulum scales. One set of rules draws any size. Its pictures and fonts ship with the package.",
+      "jsDocTags": {
+        "example": [
+          "```tsx\n<CardFace card={card} art={artUrl} width={240} />\n```"
+        ]
+      },
+      "reactComponentMeta": {
+        "displayName": "CardFace",
+        "exportName": "CardFace",
+        "filePath": "src/components/CardFace/CardFace.tsx",
+        "props": {
+          "card": {
+            "name": "card",
+            "required": true,
+            "type": {
+              "name": "CardFaceRecord"
+            },
+            "description": "The card as the server sends it. The face works out its frame, icons, stars and text from it.",
+            "defaultValue": null,
+            "parent": {
+              "name": "CardFaceProps",
+              "fileName": "src/components/CardFace/CardFace.tsx"
+            },
+            "declarations": [
+              {
+                "name": "CardFaceProps",
+                "fileName": "src/components/CardFace/CardFace.tsx"
+              }
+            ]
+          },
+          "art": {
+            "name": "art",
+            "required": true,
+            "type": {
+              "name": "string | string[]"
+            },
+            "description": "The art window: one URL, or several tried in order. None loading shows the placeholder.",
+            "defaultValue": null,
+            "parent": {
+              "name": "CardFaceProps",
+              "fileName": "src/components/CardFace/CardFace.tsx"
+            },
+            "declarations": [
+              {
+                "name": "CardFaceProps",
+                "fileName": "src/components/CardFace/CardFace.tsx"
+              }
+            ]
+          },
+          "fullArt": {
+            "name": "fullArt",
+            "required": false,
+            "type": {
+              "name": "string"
+            },
+            "description": "A picture of the whole card, for an overframe card. It is loaded only when the card has the overframe\nflag, and covers the frame only if it loads with the card's shape. Pass it for every card.",
+            "defaultValue": null,
+            "parent": {
+              "name": "CardFaceProps",
+              "fileName": "src/components/CardFace/CardFace.tsx"
+            },
+            "declarations": [
+              {
+                "name": "CardFaceProps",
+                "fileName": "src/components/CardFace/CardFace.tsx"
+              }
+            ]
+          },
+          "strings": {
+            "name": "strings",
+            "required": false,
+            "type": {
+              "name": "CardStrings"
+            },
+            "description": "The names from the server's strings file. Without them, English names are used.",
+            "defaultValue": null,
+            "parent": {
+              "name": "CardFaceProps",
+              "fileName": "src/components/CardFace/CardFace.tsx"
+            },
+            "declarations": [
+              {
+                "name": "CardFaceProps",
+                "fileName": "src/components/CardFace/CardFace.tsx"
+              }
+            ]
+          },
+          "variant": {
+            "name": "variant",
+            "required": false,
+            "type": {
+              "name": "enum",
+              "raw": "\"full\" | \"thumb\"",
+              "value": [
+                {
+                  "value": "\"full\""
+                },
+                {
+                  "value": "\"thumb\""
+                }
+              ]
+            },
+            "description": "`full` (default) draws everything. `thumb` is for lists and grids: it leaves out the type line,\nthe text box and the pendulum text, so no text is measured to fit.",
+            "defaultValue": {
+              "value": "\"full\""
+            },
+            "parent": {
+              "name": "CardFaceProps",
+              "fileName": "src/components/CardFace/CardFace.tsx"
+            },
+            "declarations": [
+              {
+                "name": "CardFaceProps",
+                "fileName": "src/components/CardFace/CardFace.tsx"
+              }
+            ]
+          },
+          "width": {
+            "name": "width",
+            "required": false,
+            "type": {
+              "name": "number"
+            },
+            "description": "Width in pixels. Without it the card fills its container. The height follows: 813 to 1185.",
+            "defaultValue": null,
+            "parent": {
+              "name": "CardFaceProps",
+              "fileName": "src/components/CardFace/CardFace.tsx"
+            },
+            "declarations": [
+              {
+                "name": "CardFaceProps",
+                "fileName": "src/components/CardFace/CardFace.tsx"
+              }
+            ]
+          },
+          "className": {
+            "name": "className",
+            "required": false,
+            "type": {
+              "name": "string"
+            },
+            "description": "Extra classes, merged with `cn`.",
+            "defaultValue": null,
+            "parent": {
+              "name": "CardFaceProps",
+              "fileName": "src/components/CardFace/CardFace.tsx"
+            },
+            "declarations": [
+              {
+                "name": "CardFaceProps",
+                "fileName": "src/components/CardFace/CardFace.tsx"
+              }
+            ]
+          }
+        }
+      },
+      "argTypes": {
+        "card": {
+          "name": "card",
+          "description": "The card as the server sends it. The face works out its frame, icons, stars and text from it.",
+          "type": {
+            "required": true,
+            "name": "other",
+            "value": "CardFaceRecord"
+          },
+          "table": {
+            "type": {
+              "summary": "CardFaceRecord"
+            }
+          }
+        },
+        "art": {
+          "name": "art",
+          "description": "The art window: one URL, or several tried in order. None loading shows the placeholder.",
+          "type": {
+            "required": true,
+            "name": "other",
+            "value": "string | string[]"
+          },
+          "table": {
+            "type": {
+              "summary": "string | string[]"
+            }
+          }
+        },
+        "fullArt": {
+          "name": "fullArt",
+          "description": "A picture of the whole card, for an overframe card. It is loaded only when the card has the overframe\nflag, and covers the frame only if it loads with the card's shape. Pass it for every card.",
+          "type": {
+            "required": false,
+            "name": "string"
+          },
+          "table": {
+            "type": {
+              "summary": "string"
+            }
+          }
+        },
+        "strings": {
+          "name": "strings",
+          "description": "The names from the server's strings file. Without them, English names are used.",
+          "type": {
+            "required": false,
+            "name": "other",
+            "value": "CardStrings"
+          },
+          "table": {
+            "type": {
+              "summary": "CardStrings"
+            }
+          }
+        },
+        "variant": {
+          "name": "variant",
+          "description": "`full` (default) draws everything. `thumb` is for lists and grids: it leaves out the type line,\nthe text box and the pendulum text, so no text is measured to fit.",
+          "type": {
+            "required": false,
+            "raw": "\"full\" | \"thumb\"",
+            "name": "enum",
+            "value": [
+              "full",
+              "thumb"
+            ]
+          },
+          "table": {
+            "type": {
+              "summary": "\"full\" | \"thumb\""
+            },
+            "defaultValue": {
+              "summary": "\"full\""
+            }
+          }
+        },
+        "width": {
+          "name": "width",
+          "description": "Width in pixels. Without it the card fills its container. The height follows: 813 to 1185.",
+          "type": {
+            "required": false,
+            "name": "number"
+          },
+          "table": {
+            "type": {
+              "summary": "number"
+            }
+          }
+        },
+        "className": {
+          "name": "className",
+          "description": "Extra classes, merged with `cn`.",
+          "type": {
+            "required": false,
+            "name": "string"
+          },
+          "table": {
+            "type": {
+              "summary": "string"
+            }
+          }
+        }
+      }
+    }
+  }
+}

@@ -1,0 +1,271 @@
+{
+  "components": {
+    "forms-textarea": {
+      "id": "forms-textarea",
+      "path": "./src/components/Textarea/Textarea.stories.tsx",
+      "name": "Textarea",
+      "description": "A labelled multi-line field. With `maxLength` it shows a live counter under it.",
+      "jsDocTags": {
+        "example": [
+          "```tsx\n<Textarea label=\"Notes\" rows={5} maxLength={280} />\n```"
+        ]
+      },
+      "reactComponentMeta": {
+        "displayName": "Textarea",
+        "exportName": "Textarea",
+        "filePath": "src/components/Textarea/Textarea.tsx",
+        "props": {
+          "label": {
+            "name": "label",
+            "required": true,
+            "type": {
+              "name": "ReactNode"
+            },
+            "description": "Visible label. Required: never rely on a placeholder alone.",
+            "defaultValue": null,
+            "parent": {
+              "name": "TextareaProps",
+              "fileName": "src/components/Textarea/Textarea.tsx"
+            },
+            "declarations": [
+              {
+                "name": "TextareaProps",
+                "fileName": "src/components/Textarea/Textarea.tsx"
+              }
+            ]
+          },
+          "hint": {
+            "name": "hint",
+            "required": false,
+            "type": {
+              "name": "ReactNode"
+            },
+            "description": "Help text under the label, linked by aria-describedby.",
+            "defaultValue": null,
+            "parent": {
+              "name": "TextareaProps",
+              "fileName": "src/components/Textarea/Textarea.tsx"
+            },
+            "declarations": [
+              {
+                "name": "TextareaProps",
+                "fileName": "src/components/Textarea/Textarea.tsx"
+              }
+            ]
+          },
+          "error": {
+            "name": "error",
+            "required": false,
+            "type": {
+              "name": "ReactNode"
+            },
+            "description": "Error message. Sets aria-invalid, a danger border and \"Error:\" before the text.",
+            "defaultValue": null,
+            "parent": {
+              "name": "TextareaProps",
+              "fileName": "src/components/Textarea/Textarea.tsx"
+            },
+            "declarations": [
+              {
+                "name": "TextareaProps",
+                "fileName": "src/components/Textarea/Textarea.tsx"
+              }
+            ]
+          },
+          "required": {
+            "name": "required",
+            "required": false,
+            "type": {
+              "name": "boolean"
+            },
+            "description": "Appends \"(required)\" to the label and sets the native attribute.",
+            "defaultValue": null,
+            "parent": {
+              "name": "TextareaProps",
+              "fileName": "src/components/Textarea/Textarea.tsx"
+            },
+            "declarations": [
+              {
+                "name": "TextareaProps",
+                "fileName": "src/components/Textarea/Textarea.tsx"
+              }
+            ]
+          },
+          "requiredMark": {
+            "name": "requiredMark",
+            "required": false,
+            "type": {
+              "name": "enum",
+              "raw": "\"text\" | \"none\"",
+              "value": [
+                {
+                  "value": "\"text\""
+                },
+                {
+                  "value": "\"none\""
+                }
+              ]
+            },
+            "description": "`none` hides the visible \"(required)\" when every field of the form is required.",
+            "defaultValue": null,
+            "parent": {
+              "name": "TextareaProps",
+              "fileName": "src/components/Textarea/Textarea.tsx"
+            },
+            "declarations": [
+              {
+                "name": "TextareaProps",
+                "fileName": "src/components/Textarea/Textarea.tsx"
+              }
+            ]
+          },
+          "rows": {
+            "name": "rows",
+            "required": false,
+            "type": {
+              "name": "number"
+            },
+            "description": "Visible lines.",
+            "defaultValue": {
+              "value": "3"
+            },
+            "parent": {
+              "name": "TextareaProps",
+              "fileName": "src/components/Textarea/Textarea.tsx"
+            },
+            "declarations": [
+              {
+                "name": "TextareaProps",
+                "fileName": "src/components/Textarea/Textarea.tsx"
+              }
+            ]
+          },
+          "ref": {
+            "name": "ref",
+            "required": false,
+            "type": {
+              "name": "Ref<HTMLTextAreaElement> | undefined"
+            },
+            "description": "Forwarded to the native `<textarea>`.",
+            "defaultValue": null,
+            "parent": {
+              "name": "TextareaProps",
+              "fileName": "src/components/Textarea/Textarea.tsx"
+            },
+            "declarations": [
+              {
+                "name": "TextareaProps",
+                "fileName": "src/components/Textarea/Textarea.tsx"
+              }
+            ]
+          }
+        }
+      },
+      "argTypes": {
+        "label": {
+          "name": "label",
+          "description": "Visible label. Required: never rely on a placeholder alone.",
+          "type": {
+            "required": true,
+            "name": "other",
+            "value": "ReactNode"
+          },
+          "table": {
+            "type": {
+              "summary": "ReactNode"
+            }
+          }
+        },
+        "hint": {
+          "name": "hint",
+          "description": "Help text under the label, linked by aria-describedby.",
+          "type": {
+            "required": false,
+            "name": "other",
+            "value": "ReactNode"
+          },
+          "table": {
+            "type": {
+              "summary": "ReactNode"
+            }
+          }
+        },
+        "error": {
+          "name": "error",
+          "description": "Error message. Sets aria-invalid, a danger border and \"Error:\" before the text.",
+          "type": {
+            "required": false,
+            "name": "other",
+            "value": "ReactNode"
+          },
+          "table": {
+            "type": {
+              "summary": "ReactNode"
+            }
+          }
+        },
+        "required": {
+          "name": "required",
+          "description": "Appends \"(required)\" to the label and sets the native attribute.",
+          "type": {
+            "required": false,
+            "name": "boolean"
+          },
+          "table": {
+            "type": {
+              "summary": "boolean"
+            }
+          }
+        },
+        "requiredMark": {
+          "name": "requiredMark",
+          "description": "`none` hides the visible \"(required)\" when every field of the form is required.",
+          "type": {
+            "required": false,
+            "raw": "\"text\" | \"none\"",
+            "name": "enum",
+            "value": [
+              "text",
+              "none"
+            ]
+          },
+          "table": {
+            "type": {
+              "summary": "\"text\" | \"none\""
+            }
+          }
+        },
+        "rows": {
+          "name": "rows",
+          "description": "Visible lines.",
+          "type": {
+            "required": false,
+            "name": "number"
+          },
+          "table": {
+            "type": {
+              "summary": "number"
+            },
+            "defaultValue": {
+              "summary": "3"
+            }
+          }
+        },
+        "ref": {
+          "name": "ref",
+          "description": "Forwarded to the native `<textarea>`.",
+          "type": {
+            "required": false,
+            "name": "other",
+            "value": "Ref<HTMLTextAreaElement> | undefined"
+          },
+          "table": {
+            "type": {
+              "summary": "Ref<HTMLTextAreaElement> | undefined"
+            }
+          }
+        }
+      }
+    }
+  }
+}

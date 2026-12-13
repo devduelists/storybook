@@ -1,0 +1,229 @@
+{
+  "components": {
+    "layout-disclosure": {
+      "id": "layout-disclosure",
+      "name": "Disclosure",
+      "path": "./src/components/Disclosure/Disclosure.stories.tsx",
+      "import": "import { Checkbox, Disclosure, NumberField } from '@devduelists/ds';",
+      "stories": {
+        "layout-disclosure--closed": {
+          "id": "layout-disclosure--closed",
+          "name": "Closed",
+          "snippet": "const Closed = () => (\n  <Disclosure\n    label=\"Room rules\"\n    summary=\"8000 life points, 5 cards in hand, draw 1 per turn\"\n    className=\"ds:w-[400px]\"\n  >\n    <>\n      <NumberField label=\"Life points\" min={1000} max={16000} step={1000} defaultValue=\"8000\" />\n      <NumberField label=\"Starting hand\" min={0} max={10} defaultValue=\"5\" />\n      <Checkbox label=\"Side deck allowed\" defaultChecked />\n    </>\n  </Disclosure>\n);",
+          "template": [
+            "const Closed = () => (\n  <Disclosure",
+            {
+              "kind": "attr",
+              "arg": "label",
+              "text": "\n    label=\"Room rules\"",
+              "space": "\n    "
+            },
+            {
+              "kind": "attr",
+              "arg": "summary",
+              "text": "\n    summary=\"8000 life points, 5 cards in hand, draw 1 per turn\"",
+              "space": "\n    "
+            },
+            {
+              "kind": "attr",
+              "arg": "className",
+              "text": "\n    className=\"ds:w-[400px]\"",
+              "space": "\n    "
+            },
+            {
+              "kind": "attrs",
+              "spread": true,
+              "except": [
+                "label",
+                "summary",
+                "className",
+                "children"
+              ],
+              "separator": "\n    ",
+              "text": "",
+              "space": "\n    "
+            },
+            "\n  >",
+            {
+              "kind": "text",
+              "arg": "children",
+              "text": "\n    <>\n      <NumberField label=\"Life points\" min={1000} max={16000} step={1000} defaultValue=\"8000\" />\n      <NumberField label=\"Starting hand\" min={0} max={10} defaultValue=\"5\" />\n      <Checkbox label=\"Side deck allowed\" defaultChecked />\n    </>",
+              "space": "\n    "
+            },
+            "\n  </Disclosure>\n);"
+          ]
+        },
+        "layout-disclosure--open": {
+          "id": "layout-disclosure--open",
+          "name": "Open",
+          "snippet": "const Open = () => (\n  <Disclosure\n    label=\"Room rules\"\n    summary=\"8000 life points, 5 cards in hand, draw 1 per turn\"\n    className=\"ds:w-[400px]\"\n    defaultOpen\n  >\n    <>\n      <NumberField label=\"Life points\" min={1000} max={16000} step={1000} defaultValue=\"8000\" />\n      <NumberField label=\"Starting hand\" min={0} max={10} defaultValue=\"5\" />\n      <Checkbox label=\"Side deck allowed\" defaultChecked />\n    </>\n  </Disclosure>\n);",
+          "template": [
+            "const Open = () => (\n  <Disclosure",
+            {
+              "kind": "attr",
+              "arg": "label",
+              "text": "\n    label=\"Room rules\"",
+              "space": "\n    "
+            },
+            {
+              "kind": "attr",
+              "arg": "summary",
+              "text": "\n    summary=\"8000 life points, 5 cards in hand, draw 1 per turn\"",
+              "space": "\n    "
+            },
+            {
+              "kind": "attr",
+              "arg": "className",
+              "text": "\n    className=\"ds:w-[400px]\"",
+              "space": "\n    "
+            },
+            {
+              "kind": "attr",
+              "arg": "defaultOpen",
+              "text": "\n    defaultOpen",
+              "space": "\n    "
+            },
+            {
+              "kind": "attrs",
+              "spread": true,
+              "except": [
+                "label",
+                "summary",
+                "className",
+                "defaultOpen",
+                "children"
+              ],
+              "separator": "\n    ",
+              "text": "",
+              "space": "\n    "
+            },
+            "\n  >",
+            {
+              "kind": "text",
+              "arg": "children",
+              "text": "\n    <>\n      <NumberField label=\"Life points\" min={1000} max={16000} step={1000} defaultValue=\"8000\" />\n      <NumberField label=\"Starting hand\" min={0} max={10} defaultValue=\"5\" />\n      <Checkbox label=\"Side deck allowed\" defaultChecked />\n    </>",
+              "space": "\n    "
+            },
+            "\n  </Disclosure>\n);"
+          ]
+        },
+        "layout-disclosure--custom-labels": {
+          "id": "layout-disclosure--custom-labels",
+          "name": "Custom Labels",
+          "snippet": "const CustomLabels = () => (\n  <Disclosure\n    label=\"Room rules\"\n    summary=\"8000 life points, 5 cards in hand, draw 1 per turn\"\n    className=\"ds:w-[400px]\"\n    openLabel=\"Edit\"\n    closeLabel=\"Done\"\n  >\n    <>\n      <NumberField label=\"Life points\" min={1000} max={16000} step={1000} defaultValue=\"8000\" />\n      <NumberField label=\"Starting hand\" min={0} max={10} defaultValue=\"5\" />\n      <Checkbox label=\"Side deck allowed\" defaultChecked />\n    </>\n  </Disclosure>\n);",
+          "template": [
+            "const CustomLabels = () => (\n  <Disclosure",
+            {
+              "kind": "attr",
+              "arg": "label",
+              "text": "\n    label=\"Room rules\"",
+              "space": "\n    "
+            },
+            {
+              "kind": "attr",
+              "arg": "summary",
+              "text": "\n    summary=\"8000 life points, 5 cards in hand, draw 1 per turn\"",
+              "space": "\n    "
+            },
+            {
+              "kind": "attr",
+              "arg": "className",
+              "text": "\n    className=\"ds:w-[400px]\"",
+              "space": "\n    "
+            },
+            {
+              "kind": "attr",
+              "arg": "openLabel",
+              "text": "\n    openLabel=\"Edit\"",
+              "space": "\n    "
+            },
+            {
+              "kind": "attr",
+              "arg": "closeLabel",
+              "text": "\n    closeLabel=\"Done\"",
+              "space": "\n    "
+            },
+            {
+              "kind": "attrs",
+              "spread": true,
+              "except": [
+                "label",
+                "summary",
+                "className",
+                "openLabel",
+                "closeLabel",
+                "children"
+              ],
+              "separator": "\n    ",
+              "text": "",
+              "space": "\n    "
+            },
+            "\n  >",
+            {
+              "kind": "text",
+              "arg": "children",
+              "text": "\n    <>\n      <NumberField label=\"Life points\" min={1000} max={16000} step={1000} defaultValue=\"8000\" />\n      <NumberField label=\"Starting hand\" min={0} max={10} defaultValue=\"5\" />\n      <Checkbox label=\"Side deck allowed\" defaultChecked />\n    </>",
+              "space": "\n    "
+            },
+            "\n  </Disclosure>\n);"
+          ]
+        },
+        "layout-disclosure--with-error": {
+          "id": "layout-disclosure--with-error",
+          "name": "With Error",
+          "snippet": "const WithError = () => (\n  <Disclosure\n    label=\"Room rules\"\n    summary=\"12 cards in hand\"\n    className=\"ds:w-[400px]\"\n    defaultOpen\n  >\n    <NumberField\n      label=\"Starting hand\"\n      min={0}\n      max={10}\n      defaultValue=\"12\"\n      error=\"Use a whole number from 0 to 10.\"\n    />\n  </Disclosure>\n);",
+          "template": [
+            "const WithError = () => (\n  <Disclosure",
+            {
+              "kind": "attr",
+              "arg": "label",
+              "text": "\n    label=\"Room rules\"",
+              "space": "\n    "
+            },
+            {
+              "kind": "attr",
+              "arg": "summary",
+              "text": "\n    summary=\"12 cards in hand\"",
+              "space": "\n    "
+            },
+            {
+              "kind": "attr",
+              "arg": "className",
+              "text": "\n    className=\"ds:w-[400px]\"",
+              "space": "\n    "
+            },
+            {
+              "kind": "attr",
+              "arg": "defaultOpen",
+              "text": "\n    defaultOpen",
+              "space": "\n    "
+            },
+            {
+              "kind": "attrs",
+              "spread": true,
+              "except": [
+                "label",
+                "summary",
+                "className",
+                "defaultOpen",
+                "children"
+              ],
+              "separator": "\n    ",
+              "text": "",
+              "space": "\n    "
+            },
+            "\n  >",
+            {
+              "kind": "text",
+              "arg": "children",
+              "text": "\n    <NumberField\n      label=\"Starting hand\"\n      min={0}\n      max={10}\n      defaultValue=\"12\"\n      error=\"Use a whole number from 0 to 10.\"\n    />",
+              "space": "\n    "
+            },
+            "\n  </Disclosure>\n);"
+          ]
+        }
+      }
+    }
+  },
+  "nonManifestStories": {}
+}

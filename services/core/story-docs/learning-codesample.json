@@ -1,0 +1,290 @@
+{
+  "components": {
+    "learning-codesample": {
+      "id": "learning-codesample",
+      "name": "CodeSample",
+      "path": "./src/components/CodeSample/CodeSample.stories.tsx",
+      "import": "import { CodeSample } from '@devduelists/ds';",
+      "stories": {
+        "learning-codesample--with-card": {
+          "id": "learning-codesample--with-card",
+          "name": "With Card",
+          "snippet": "const WithCard = () => (\n  <CodeSample\n    code={`// an object groups values under names\nconst card = {\n  name: \"Ember Wyrm\",\n  type: \"Dragon\",\n  attack: 1800,\n  defense: 1200,\n};`}\n    language=\"JavaScript\"\n    card={{\n      name: \"Ember Wyrm\",\n      type: \"Dragon / Effect\",\n      text: \"When this card is summoned, draw one card.\",\n      stats: \"ATK 1800 / DEF 1200\",\n    }}\n    className=\"ds:max-w-[720px]\"\n  >\n    The card's name, type and numbers become the object's keys and values.\n  </CodeSample>\n);",
+          "template": [
+            "const WithCard = () => (\n  <CodeSample",
+            {
+              "kind": "attr",
+              "arg": "code",
+              "text": "\n    code={`// an object groups values under names\nconst card = {\n  name: \"Ember Wyrm\",\n  type: \"Dragon\",\n  attack: 1800,\n  defense: 1200,\n};`}",
+              "space": "\n    "
+            },
+            {
+              "kind": "attr",
+              "arg": "language",
+              "text": "\n    language=\"JavaScript\"",
+              "space": "\n    "
+            },
+            {
+              "kind": "attr",
+              "arg": "card",
+              "text": "\n    card={{\n      name: \"Ember Wyrm\",\n      type: \"Dragon / Effect\",\n      text: \"When this card is summoned, draw one card.\",\n      stats: \"ATK 1800 / DEF 1200\",\n    }}",
+              "space": "\n    "
+            },
+            {
+              "kind": "attr",
+              "arg": "className",
+              "text": "\n    className=\"ds:max-w-[720px]\"",
+              "space": "\n    "
+            },
+            {
+              "kind": "attrs",
+              "spread": true,
+              "except": [
+                "code",
+                "language",
+                "card",
+                "className",
+                "children"
+              ],
+              "separator": "\n    ",
+              "text": "",
+              "space": "\n    "
+            },
+            "\n  >",
+            {
+              "kind": "text",
+              "arg": "children",
+              "text": "\n    The card's name, type and numbers become the object's keys and values.",
+              "space": "\n    "
+            },
+            "\n  </CodeSample>\n);"
+          ]
+        },
+        "learning-codesample--card-name-only": {
+          "id": "learning-codesample--card-name-only",
+          "name": "Card Name Only",
+          "snippet": "const CardNameOnly = () => (\n  <CodeSample\n    code={`// an object groups values under names\nconst card = {\n  name: \"Ember Wyrm\",\n  type: \"Dragon\",\n  attack: 1800,\n  defense: 1200,\n};`}\n    language=\"JavaScript\"\n    card={{ name: \"Ember Wyrm\" }}\n    className=\"ds:max-w-[720px]\"\n  >\n    The card's name, type and numbers become the object's keys and values.\n  </CodeSample>\n);",
+          "template": [
+            "const CardNameOnly = () => (\n  <CodeSample",
+            {
+              "kind": "attr",
+              "arg": "code",
+              "text": "\n    code={`// an object groups values under names\nconst card = {\n  name: \"Ember Wyrm\",\n  type: \"Dragon\",\n  attack: 1800,\n  defense: 1200,\n};`}",
+              "space": "\n    "
+            },
+            {
+              "kind": "attr",
+              "arg": "language",
+              "text": "\n    language=\"JavaScript\"",
+              "space": "\n    "
+            },
+            {
+              "kind": "attr",
+              "arg": "card",
+              "text": "\n    card={{ name: \"Ember Wyrm\" }}",
+              "space": "\n    "
+            },
+            {
+              "kind": "attr",
+              "arg": "className",
+              "text": "\n    className=\"ds:max-w-[720px]\"",
+              "space": "\n    "
+            },
+            {
+              "kind": "attrs",
+              "spread": true,
+              "except": [
+                "code",
+                "language",
+                "card",
+                "className",
+                "children"
+              ],
+              "separator": "\n    ",
+              "text": "",
+              "space": "\n    "
+            },
+            "\n  >",
+            {
+              "kind": "text",
+              "arg": "children",
+              "text": "\n    The card's name, type and numbers become the object's keys and values.",
+              "space": "\n    "
+            },
+            "\n  </CodeSample>\n);"
+          ]
+        },
+        "learning-codesample--plain": {
+          "id": "learning-codesample--plain",
+          "name": "Plain",
+          "snippet": "const Plain = () => (\n  <CodeSample\n    code={`// an object groups values under names\nconst card = {\n  name: \"Ember Wyrm\",\n  type: \"Dragon\",\n  attack: 1800,\n  defense: 1200,\n};`}\n    language=\"JavaScript\"\n    card={undefined}\n    className=\"ds:max-w-[720px]\"\n  >\n    The card's name, type and numbers become the object's keys and values.\n  </CodeSample>\n);",
+          "template": [
+            "const Plain = () => (\n  <CodeSample",
+            {
+              "kind": "attr",
+              "arg": "code",
+              "text": "\n    code={`// an object groups values under names\nconst card = {\n  name: \"Ember Wyrm\",\n  type: \"Dragon\",\n  attack: 1800,\n  defense: 1200,\n};`}",
+              "space": "\n    "
+            },
+            {
+              "kind": "attr",
+              "arg": "language",
+              "text": "\n    language=\"JavaScript\"",
+              "space": "\n    "
+            },
+            {
+              "kind": "attr",
+              "arg": "card",
+              "text": "\n    card={undefined}",
+              "space": "\n    "
+            },
+            {
+              "kind": "attr",
+              "arg": "className",
+              "text": "\n    className=\"ds:max-w-[720px]\"",
+              "space": "\n    "
+            },
+            {
+              "kind": "attrs",
+              "spread": true,
+              "except": [
+                "code",
+                "language",
+                "card",
+                "className",
+                "children"
+              ],
+              "separator": "\n    ",
+              "text": "",
+              "space": "\n    "
+            },
+            "\n  >",
+            {
+              "kind": "text",
+              "arg": "children",
+              "text": "\n    The card's name, type and numbers become the object's keys and values.",
+              "space": "\n    "
+            },
+            "\n  </CodeSample>\n);"
+          ]
+        },
+        "learning-codesample--without-caption": {
+          "id": "learning-codesample--without-caption",
+          "name": "Without Caption",
+          "snippet": "const WithoutCaption = () => (\n  <CodeSample\n    code={`// an object groups values under names\nconst card = {\n  name: \"Ember Wyrm\",\n  type: \"Dragon\",\n  attack: 1800,\n  defense: 1200,\n};`}\n    language=\"JavaScript\"\n    card={undefined}\n    className=\"ds:max-w-[720px]\"\n  >\n    {undefined}\n  </CodeSample>\n);",
+          "template": [
+            "const WithoutCaption = () => (\n  <CodeSample",
+            {
+              "kind": "attr",
+              "arg": "code",
+              "text": "\n    code={`// an object groups values under names\nconst card = {\n  name: \"Ember Wyrm\",\n  type: \"Dragon\",\n  attack: 1800,\n  defense: 1200,\n};`}",
+              "space": "\n    "
+            },
+            {
+              "kind": "attr",
+              "arg": "language",
+              "text": "\n    language=\"JavaScript\"",
+              "space": "\n    "
+            },
+            {
+              "kind": "attr",
+              "arg": "card",
+              "text": "\n    card={undefined}",
+              "space": "\n    "
+            },
+            {
+              "kind": "attr",
+              "arg": "className",
+              "text": "\n    className=\"ds:max-w-[720px]\"",
+              "space": "\n    "
+            },
+            {
+              "kind": "attrs",
+              "spread": true,
+              "except": [
+                "code",
+                "language",
+                "card",
+                "className",
+                "children"
+              ],
+              "separator": "\n    ",
+              "text": "",
+              "space": "\n    "
+            },
+            "\n  >",
+            {
+              "kind": "text",
+              "arg": "children",
+              "text": "\n    {undefined}",
+              "space": "\n    "
+            },
+            "\n  </CodeSample>\n);"
+          ]
+        },
+        "learning-codesample--long-code": {
+          "id": "learning-codesample--long-code",
+          "name": "Long Code",
+          "snippet": "const LongCode = () => (\n  <CodeSample\n    code={Array.from(\n      { length: 30 },\n      (_, i) => `deck.push({ name: \"Card ${i + 1}\", copies: 1 });`,\n    ).join(\"\\n\")}\n    language=\"JavaScript\"\n    card={undefined}\n    className=\"ds:max-w-[720px]\"\n    codeLabel=\"A deck as an array of cards\"\n  >\n    An array keeps cards in order. The block scrolls; focus it and use the arrow keys.\n  </CodeSample>\n);",
+          "template": [
+            "const LongCode = () => (\n  <CodeSample",
+            {
+              "kind": "attr",
+              "arg": "code",
+              "text": "\n    code={Array.from(\n      { length: 30 },\n      (_, i) => `deck.push({ name: \"Card ${i + 1}\", copies: 1 });`,\n    ).join(\"\\n\")}",
+              "space": "\n    "
+            },
+            {
+              "kind": "attr",
+              "arg": "language",
+              "text": "\n    language=\"JavaScript\"",
+              "space": "\n    "
+            },
+            {
+              "kind": "attr",
+              "arg": "card",
+              "text": "\n    card={undefined}",
+              "space": "\n    "
+            },
+            {
+              "kind": "attr",
+              "arg": "className",
+              "text": "\n    className=\"ds:max-w-[720px]\"",
+              "space": "\n    "
+            },
+            {
+              "kind": "attr",
+              "arg": "codeLabel",
+              "text": "\n    codeLabel=\"A deck as an array of cards\"",
+              "space": "\n    "
+            },
+            {
+              "kind": "attrs",
+              "spread": true,
+              "except": [
+                "code",
+                "language",
+                "card",
+                "className",
+                "codeLabel",
+                "children"
+              ],
+              "separator": "\n    ",
+              "text": "",
+              "space": "\n    "
+            },
+            "\n  >",
+            {
+              "kind": "text",
+              "arg": "children",
+              "text": "\n    An array keeps cards in order. The block scrolls; focus it and use the arrow keys.",
+              "space": "\n    "
+            },
+            "\n  </CodeSample>\n);"
+          ]
+        }
+      }
+    }
+  },
+  "nonManifestStories": {}
+}

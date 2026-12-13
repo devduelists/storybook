@@ -1,0 +1,219 @@
+{
+  "components": {
+    "feedback-progress": {
+      "id": "feedback-progress",
+      "path": "./src/components/Progress/Progress.stories.tsx",
+      "name": "Progress",
+      "description": "A labelled bar for work with a known size; text only when the size is unknown. No spinner.",
+      "jsDocTags": {
+        "example": [
+          "```tsx\n<Progress label=\"Importing cards\" value={4210} max={13060} detail=\"4,210 / 13,060 cards\" />\n```"
+        ]
+      },
+      "reactComponentMeta": {
+        "displayName": "Progress",
+        "exportName": "Progress",
+        "filePath": "src/components/Progress/Progress.tsx",
+        "props": {
+          "error": {
+            "name": "error",
+            "required": false,
+            "type": {
+              "name": "ReactNode"
+            },
+            "description": "A sentence with the next step, shown when the work stops.",
+            "defaultValue": null,
+            "parent": {
+              "name": "ProgressProps",
+              "fileName": "src/components/Progress/Progress.tsx"
+            },
+            "declarations": [
+              {
+                "name": "ProgressProps",
+                "fileName": "src/components/Progress/Progress.tsx"
+              }
+            ]
+          },
+          "label": {
+            "name": "label",
+            "required": true,
+            "type": {
+              "name": "ReactNode"
+            },
+            "description": "What is running: \"Importing cards\".",
+            "defaultValue": null,
+            "parent": {
+              "name": "ProgressProps",
+              "fileName": "src/components/Progress/Progress.tsx"
+            },
+            "declarations": [
+              {
+                "name": "ProgressProps",
+                "fileName": "src/components/Progress/Progress.tsx"
+              }
+            ]
+          },
+          "value": {
+            "name": "value",
+            "required": false,
+            "type": {
+              "name": "number"
+            },
+            "description": "Done so far. With `max`, draws the bar; without, the work reads as text only.",
+            "defaultValue": null,
+            "parent": {
+              "name": "ProgressProps",
+              "fileName": "src/components/Progress/Progress.tsx"
+            },
+            "declarations": [
+              {
+                "name": "ProgressProps",
+                "fileName": "src/components/Progress/Progress.tsx"
+              }
+            ]
+          },
+          "max": {
+            "name": "max",
+            "required": false,
+            "type": {
+              "name": "number"
+            },
+            "description": "The total. Without it, no bar is drawn.",
+            "defaultValue": null,
+            "parent": {
+              "name": "ProgressProps",
+              "fileName": "src/components/Progress/Progress.tsx"
+            },
+            "declarations": [
+              {
+                "name": "ProgressProps",
+                "fileName": "src/components/Progress/Progress.tsx"
+              }
+            ]
+          },
+          "detail": {
+            "name": "detail",
+            "required": false,
+            "type": {
+              "name": "ReactNode"
+            },
+            "description": "Mono detail on the right: \"4,210 / 13,060 cards\".",
+            "defaultValue": null,
+            "parent": {
+              "name": "ProgressProps",
+              "fileName": "src/components/Progress/Progress.tsx"
+            },
+            "declarations": [
+              {
+                "name": "ProgressProps",
+                "fileName": "src/components/Progress/Progress.tsx"
+              }
+            ]
+          },
+          "className": {
+            "name": "className",
+            "required": false,
+            "type": {
+              "name": "string"
+            },
+            "description": "Extra classes, merged with `cn`.",
+            "defaultValue": null,
+            "parent": {
+              "name": "ProgressProps",
+              "fileName": "src/components/Progress/Progress.tsx"
+            },
+            "declarations": [
+              {
+                "name": "ProgressProps",
+                "fileName": "src/components/Progress/Progress.tsx"
+              }
+            ]
+          }
+        }
+      },
+      "argTypes": {
+        "error": {
+          "name": "error",
+          "description": "A sentence with the next step, shown when the work stops.",
+          "type": {
+            "required": false,
+            "name": "other",
+            "value": "ReactNode"
+          },
+          "table": {
+            "type": {
+              "summary": "ReactNode"
+            }
+          }
+        },
+        "label": {
+          "name": "label",
+          "description": "What is running: \"Importing cards\".",
+          "type": {
+            "required": true,
+            "name": "other",
+            "value": "ReactNode"
+          },
+          "table": {
+            "type": {
+              "summary": "ReactNode"
+            }
+          }
+        },
+        "value": {
+          "name": "value",
+          "description": "Done so far. With `max`, draws the bar; without, the work reads as text only.",
+          "type": {
+            "required": false,
+            "name": "number"
+          },
+          "table": {
+            "type": {
+              "summary": "number"
+            }
+          }
+        },
+        "max": {
+          "name": "max",
+          "description": "The total. Without it, no bar is drawn.",
+          "type": {
+            "required": false,
+            "name": "number"
+          },
+          "table": {
+            "type": {
+              "summary": "number"
+            }
+          }
+        },
+        "detail": {
+          "name": "detail",
+          "description": "Mono detail on the right: \"4,210 / 13,060 cards\".",
+          "type": {
+            "required": false,
+            "name": "other",
+            "value": "ReactNode"
+          },
+          "table": {
+            "type": {
+              "summary": "ReactNode"
+            }
+          }
+        },
+        "className": {
+          "name": "className",
+          "description": "Extra classes, merged with `cn`.",
+          "type": {
+            "required": false,
+            "name": "string"
+          },
+          "table": {
+            "type": {
+              "summary": "string"
+            }
+          }
+        }
+      }
+    }
+  }
+}

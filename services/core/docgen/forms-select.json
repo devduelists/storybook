@@ -1,0 +1,306 @@
+{
+  "components": {
+    "forms-select": {
+      "id": "forms-select",
+      "path": "./src/components/Select/Select.stories.tsx",
+      "name": "Select",
+      "description": "A native select, styled to the system: the platform's own picker opens on every device.",
+      "jsDocTags": {
+        "example": [
+          "```tsx\n<Select label=\"Format\" placeholder=\"Pick one\" options={[{ value: \"tcg\", label: \"TCG\" }]} />\n```"
+        ]
+      },
+      "reactComponentMeta": {
+        "displayName": "Select",
+        "exportName": "Select",
+        "filePath": "src/components/Select/Select.tsx",
+        "props": {
+          "label": {
+            "name": "label",
+            "required": true,
+            "type": {
+              "name": "ReactNode"
+            },
+            "description": "Visible label. Required: never rely on a placeholder alone.",
+            "defaultValue": null,
+            "parent": {
+              "name": "SelectProps",
+              "fileName": "src/components/Select/Select.tsx"
+            },
+            "declarations": [
+              {
+                "name": "SelectProps",
+                "fileName": "src/components/Select/Select.tsx"
+              }
+            ]
+          },
+          "hint": {
+            "name": "hint",
+            "required": false,
+            "type": {
+              "name": "ReactNode"
+            },
+            "description": "Help text under the label, linked by aria-describedby.",
+            "defaultValue": null,
+            "parent": {
+              "name": "SelectProps",
+              "fileName": "src/components/Select/Select.tsx"
+            },
+            "declarations": [
+              {
+                "name": "SelectProps",
+                "fileName": "src/components/Select/Select.tsx"
+              }
+            ]
+          },
+          "error": {
+            "name": "error",
+            "required": false,
+            "type": {
+              "name": "ReactNode"
+            },
+            "description": "Error message. Sets aria-invalid, a danger border and \"Error:\" before the text.",
+            "defaultValue": null,
+            "parent": {
+              "name": "SelectProps",
+              "fileName": "src/components/Select/Select.tsx"
+            },
+            "declarations": [
+              {
+                "name": "SelectProps",
+                "fileName": "src/components/Select/Select.tsx"
+              }
+            ]
+          },
+          "required": {
+            "name": "required",
+            "required": false,
+            "type": {
+              "name": "boolean"
+            },
+            "description": "Appends \"(required)\" to the label and sets the native attribute.",
+            "defaultValue": null,
+            "parent": {
+              "name": "SelectProps",
+              "fileName": "src/components/Select/Select.tsx"
+            },
+            "declarations": [
+              {
+                "name": "SelectProps",
+                "fileName": "src/components/Select/Select.tsx"
+              }
+            ]
+          },
+          "requiredMark": {
+            "name": "requiredMark",
+            "required": false,
+            "type": {
+              "name": "enum",
+              "raw": "\"text\" | \"none\"",
+              "value": [
+                {
+                  "value": "\"text\""
+                },
+                {
+                  "value": "\"none\""
+                }
+              ]
+            },
+            "description": "`none` hides the visible \"(required)\" when every field of the form is required.",
+            "defaultValue": null,
+            "parent": {
+              "name": "SelectProps",
+              "fileName": "src/components/Select/Select.tsx"
+            },
+            "declarations": [
+              {
+                "name": "SelectProps",
+                "fileName": "src/components/Select/Select.tsx"
+              }
+            ]
+          },
+          "options": {
+            "name": "options",
+            "required": true,
+            "type": {
+              "name": "SelectOption[]",
+              "element": {
+                "name": "SelectOption"
+              }
+            },
+            "description": "The choices, named as the player knows them.",
+            "defaultValue": null,
+            "parent": {
+              "name": "SelectProps",
+              "fileName": "src/components/Select/Select.tsx"
+            },
+            "declarations": [
+              {
+                "name": "SelectProps",
+                "fileName": "src/components/Select/Select.tsx"
+              }
+            ]
+          },
+          "placeholder": {
+            "name": "placeholder",
+            "required": false,
+            "type": {
+              "name": "string"
+            },
+            "description": "A disabled first option shown until a choice is made.",
+            "defaultValue": null,
+            "parent": {
+              "name": "SelectProps",
+              "fileName": "src/components/Select/Select.tsx"
+            },
+            "declarations": [
+              {
+                "name": "SelectProps",
+                "fileName": "src/components/Select/Select.tsx"
+              }
+            ]
+          },
+          "ref": {
+            "name": "ref",
+            "required": false,
+            "type": {
+              "name": "Ref<HTMLSelectElement> | undefined"
+            },
+            "description": "Forwarded to the native `<select>`.",
+            "defaultValue": null,
+            "parent": {
+              "name": "SelectProps",
+              "fileName": "src/components/Select/Select.tsx"
+            },
+            "declarations": [
+              {
+                "name": "SelectProps",
+                "fileName": "src/components/Select/Select.tsx"
+              }
+            ]
+          }
+        }
+      },
+      "argTypes": {
+        "label": {
+          "name": "label",
+          "description": "Visible label. Required: never rely on a placeholder alone.",
+          "type": {
+            "required": true,
+            "name": "other",
+            "value": "ReactNode"
+          },
+          "table": {
+            "type": {
+              "summary": "ReactNode"
+            }
+          }
+        },
+        "hint": {
+          "name": "hint",
+          "description": "Help text under the label, linked by aria-describedby.",
+          "type": {
+            "required": false,
+            "name": "other",
+            "value": "ReactNode"
+          },
+          "table": {
+            "type": {
+              "summary": "ReactNode"
+            }
+          }
+        },
+        "error": {
+          "name": "error",
+          "description": "Error message. Sets aria-invalid, a danger border and \"Error:\" before the text.",
+          "type": {
+            "required": false,
+            "name": "other",
+            "value": "ReactNode"
+          },
+          "table": {
+            "type": {
+              "summary": "ReactNode"
+            }
+          }
+        },
+        "required": {
+          "name": "required",
+          "description": "Appends \"(required)\" to the label and sets the native attribute.",
+          "type": {
+            "required": false,
+            "name": "boolean"
+          },
+          "table": {
+            "type": {
+              "summary": "boolean"
+            }
+          }
+        },
+        "requiredMark": {
+          "name": "requiredMark",
+          "description": "`none` hides the visible \"(required)\" when every field of the form is required.",
+          "type": {
+            "required": false,
+            "raw": "\"text\" | \"none\"",
+            "name": "enum",
+            "value": [
+              "text",
+              "none"
+            ]
+          },
+          "table": {
+            "type": {
+              "summary": "\"text\" | \"none\""
+            }
+          }
+        },
+        "options": {
+          "name": "options",
+          "description": "The choices, named as the player knows them.",
+          "type": {
+            "required": true,
+            "raw": "SelectOption[]",
+            "name": "array",
+            "value": {
+              "name": "other",
+              "value": "SelectOption"
+            }
+          },
+          "table": {
+            "type": {
+              "summary": "SelectOption[]"
+            }
+          }
+        },
+        "placeholder": {
+          "name": "placeholder",
+          "description": "A disabled first option shown until a choice is made.",
+          "type": {
+            "required": false,
+            "name": "string"
+          },
+          "table": {
+            "type": {
+              "summary": "string"
+            }
+          }
+        },
+        "ref": {
+          "name": "ref",
+          "description": "Forwarded to the native `<select>`.",
+          "type": {
+            "required": false,
+            "name": "other",
+            "value": "Ref<HTMLSelectElement> | undefined"
+          },
+          "table": {
+            "type": {
+              "summary": "Ref<HTMLSelectElement> | undefined"
+            }
+          }
+        }
+      }
+    }
+  }
+}

@@ -1,0 +1,432 @@
+{
+  "components": {
+    "forms-numberfield": {
+      "id": "forms-numberfield",
+      "path": "./src/components/NumberField/NumberField.stories.tsx",
+      "name": "NumberField",
+      "description": "A whole-number field with − and + steppers, held to a range. Arrow up and down step it.",
+      "jsDocTags": {
+        "example": [
+          "```tsx\n<NumberField label=\"Rounds\" min={1} max={5} value={rounds} onValueChange={setRounds} />\n```"
+        ]
+      },
+      "reactComponentMeta": {
+        "displayName": "NumberField",
+        "exportName": "NumberField",
+        "filePath": "src/components/NumberField/NumberField.tsx",
+        "props": {
+          "label": {
+            "name": "label",
+            "required": true,
+            "type": {
+              "name": "ReactNode"
+            },
+            "description": "Visible label. Required: never rely on a placeholder alone.",
+            "defaultValue": null,
+            "parent": {
+              "name": "NumberFieldProps",
+              "fileName": "src/components/NumberField/NumberField.tsx"
+            },
+            "declarations": [
+              {
+                "name": "NumberFieldProps",
+                "fileName": "src/components/NumberField/NumberField.tsx"
+              }
+            ]
+          },
+          "hint": {
+            "name": "hint",
+            "required": false,
+            "type": {
+              "name": "ReactNode"
+            },
+            "description": "Help text under the label, linked by aria-describedby.",
+            "defaultValue": null,
+            "parent": {
+              "name": "NumberFieldProps",
+              "fileName": "src/components/NumberField/NumberField.tsx"
+            },
+            "declarations": [
+              {
+                "name": "NumberFieldProps",
+                "fileName": "src/components/NumberField/NumberField.tsx"
+              }
+            ]
+          },
+          "error": {
+            "name": "error",
+            "required": false,
+            "type": {
+              "name": "ReactNode"
+            },
+            "description": "Error message. State the range: \"Use a whole number from 0 to 10.\"",
+            "defaultValue": null,
+            "parent": {
+              "name": "NumberFieldProps",
+              "fileName": "src/components/NumberField/NumberField.tsx"
+            },
+            "declarations": [
+              {
+                "name": "NumberFieldProps",
+                "fileName": "src/components/NumberField/NumberField.tsx"
+              }
+            ]
+          },
+          "required": {
+            "name": "required",
+            "required": false,
+            "type": {
+              "name": "boolean"
+            },
+            "description": "Appends \"(required)\" to the label and sets the native attribute.",
+            "defaultValue": null,
+            "parent": {
+              "name": "NumberFieldProps",
+              "fileName": "src/components/NumberField/NumberField.tsx"
+            },
+            "declarations": [
+              {
+                "name": "NumberFieldProps",
+                "fileName": "src/components/NumberField/NumberField.tsx"
+              }
+            ]
+          },
+          "requiredMark": {
+            "name": "requiredMark",
+            "required": false,
+            "type": {
+              "name": "enum",
+              "raw": "\"text\" | \"none\"",
+              "value": [
+                {
+                  "value": "\"text\""
+                },
+                {
+                  "value": "\"none\""
+                }
+              ]
+            },
+            "description": "`none` hides the visible \"(required)\" when every field of the form is required.",
+            "defaultValue": null,
+            "parent": {
+              "name": "NumberFieldProps",
+              "fileName": "src/components/NumberField/NumberField.tsx"
+            },
+            "declarations": [
+              {
+                "name": "NumberFieldProps",
+                "fileName": "src/components/NumberField/NumberField.tsx"
+              }
+            ]
+          },
+          "min": {
+            "name": "min",
+            "required": false,
+            "type": {
+              "name": "number"
+            },
+            "description": "Lowest value; − stops there.",
+            "defaultValue": null,
+            "parent": {
+              "name": "NumberFieldProps",
+              "fileName": "src/components/NumberField/NumberField.tsx"
+            },
+            "declarations": [
+              {
+                "name": "NumberFieldProps",
+                "fileName": "src/components/NumberField/NumberField.tsx"
+              }
+            ]
+          },
+          "max": {
+            "name": "max",
+            "required": false,
+            "type": {
+              "name": "number"
+            },
+            "description": "Highest value; + stops there.",
+            "defaultValue": null,
+            "parent": {
+              "name": "NumberFieldProps",
+              "fileName": "src/components/NumberField/NumberField.tsx"
+            },
+            "declarations": [
+              {
+                "name": "NumberFieldProps",
+                "fileName": "src/components/NumberField/NumberField.tsx"
+              }
+            ]
+          },
+          "step": {
+            "name": "step",
+            "required": false,
+            "type": {
+              "name": "number"
+            },
+            "description": "Stepper increment.",
+            "defaultValue": {
+              "value": "1"
+            },
+            "parent": {
+              "name": "NumberFieldProps",
+              "fileName": "src/components/NumberField/NumberField.tsx"
+            },
+            "declarations": [
+              {
+                "name": "NumberFieldProps",
+                "fileName": "src/components/NumberField/NumberField.tsx"
+              }
+            ]
+          },
+          "value": {
+            "name": "value",
+            "required": false,
+            "type": {
+              "name": "string"
+            },
+            "description": "Controlled value, as a string of digits.",
+            "defaultValue": null,
+            "parent": {
+              "name": "NumberFieldProps",
+              "fileName": "src/components/NumberField/NumberField.tsx"
+            },
+            "declarations": [
+              {
+                "name": "NumberFieldProps",
+                "fileName": "src/components/NumberField/NumberField.tsx"
+              }
+            ]
+          },
+          "defaultValue": {
+            "name": "defaultValue",
+            "required": false,
+            "type": {
+              "name": "string"
+            },
+            "description": "Starting value when uncontrolled, as a string of digits.",
+            "defaultValue": null,
+            "parent": {
+              "name": "NumberFieldProps",
+              "fileName": "src/components/NumberField/NumberField.tsx"
+            },
+            "declarations": [
+              {
+                "name": "NumberFieldProps",
+                "fileName": "src/components/NumberField/NumberField.tsx"
+              }
+            ]
+          },
+          "onValueChange": {
+            "name": "onValueChange",
+            "required": false,
+            "type": {
+              "name": "(value: string) => void"
+            },
+            "description": "Called with the new value (string) on typing and on steps.",
+            "defaultValue": null,
+            "parent": {
+              "name": "NumberFieldProps",
+              "fileName": "src/components/NumberField/NumberField.tsx"
+            },
+            "declarations": [
+              {
+                "name": "NumberFieldProps",
+                "fileName": "src/components/NumberField/NumberField.tsx"
+              }
+            ]
+          },
+          "ref": {
+            "name": "ref",
+            "required": false,
+            "type": {
+              "name": "Ref<HTMLInputElement> | undefined"
+            },
+            "description": "Forwarded to the native `<input>`.",
+            "defaultValue": null,
+            "parent": {
+              "name": "NumberFieldProps",
+              "fileName": "src/components/NumberField/NumberField.tsx"
+            },
+            "declarations": [
+              {
+                "name": "NumberFieldProps",
+                "fileName": "src/components/NumberField/NumberField.tsx"
+              }
+            ]
+          }
+        }
+      },
+      "argTypes": {
+        "label": {
+          "name": "label",
+          "description": "Visible label. Required: never rely on a placeholder alone.",
+          "type": {
+            "required": true,
+            "name": "other",
+            "value": "ReactNode"
+          },
+          "table": {
+            "type": {
+              "summary": "ReactNode"
+            }
+          }
+        },
+        "hint": {
+          "name": "hint",
+          "description": "Help text under the label, linked by aria-describedby.",
+          "type": {
+            "required": false,
+            "name": "other",
+            "value": "ReactNode"
+          },
+          "table": {
+            "type": {
+              "summary": "ReactNode"
+            }
+          }
+        },
+        "error": {
+          "name": "error",
+          "description": "Error message. State the range: \"Use a whole number from 0 to 10.\"",
+          "type": {
+            "required": false,
+            "name": "other",
+            "value": "ReactNode"
+          },
+          "table": {
+            "type": {
+              "summary": "ReactNode"
+            }
+          }
+        },
+        "required": {
+          "name": "required",
+          "description": "Appends \"(required)\" to the label and sets the native attribute.",
+          "type": {
+            "required": false,
+            "name": "boolean"
+          },
+          "table": {
+            "type": {
+              "summary": "boolean"
+            }
+          }
+        },
+        "requiredMark": {
+          "name": "requiredMark",
+          "description": "`none` hides the visible \"(required)\" when every field of the form is required.",
+          "type": {
+            "required": false,
+            "raw": "\"text\" | \"none\"",
+            "name": "enum",
+            "value": [
+              "text",
+              "none"
+            ]
+          },
+          "table": {
+            "type": {
+              "summary": "\"text\" | \"none\""
+            }
+          }
+        },
+        "min": {
+          "name": "min",
+          "description": "Lowest value; − stops there.",
+          "type": {
+            "required": false,
+            "name": "number"
+          },
+          "table": {
+            "type": {
+              "summary": "number"
+            }
+          }
+        },
+        "max": {
+          "name": "max",
+          "description": "Highest value; + stops there.",
+          "type": {
+            "required": false,
+            "name": "number"
+          },
+          "table": {
+            "type": {
+              "summary": "number"
+            }
+          }
+        },
+        "step": {
+          "name": "step",
+          "description": "Stepper increment.",
+          "type": {
+            "required": false,
+            "name": "number"
+          },
+          "table": {
+            "type": {
+              "summary": "number"
+            },
+            "defaultValue": {
+              "summary": "1"
+            }
+          }
+        },
+        "value": {
+          "name": "value",
+          "description": "Controlled value, as a string of digits.",
+          "type": {
+            "required": false,
+            "name": "string"
+          },
+          "table": {
+            "type": {
+              "summary": "string"
+            }
+          }
+        },
+        "defaultValue": {
+          "name": "defaultValue",
+          "description": "Starting value when uncontrolled, as a string of digits.",
+          "type": {
+            "required": false,
+            "name": "string"
+          },
+          "table": {
+            "type": {
+              "summary": "string"
+            }
+          }
+        },
+        "onValueChange": {
+          "name": "onValueChange",
+          "description": "Called with the new value (string) on typing and on steps.",
+          "type": {
+            "required": false,
+            "name": "function",
+            "value": "(value: string) => void"
+          },
+          "table": {
+            "type": {
+              "summary": "(value: string) => void"
+            }
+          }
+        },
+        "ref": {
+          "name": "ref",
+          "description": "Forwarded to the native `<input>`.",
+          "type": {
+            "required": false,
+            "name": "other",
+            "value": "Ref<HTMLInputElement> | undefined"
+          },
+          "table": {
+            "type": {
+              "summary": "Ref<HTMLInputElement> | undefined"
+            }
+          }
+        }
+      }
+    }
+  }
+}

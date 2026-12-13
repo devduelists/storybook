@@ -1,0 +1,209 @@
+{
+  "components": {
+    "learning-lessonstep": {
+      "id": "learning-lessonstep",
+      "name": "LessonStep",
+      "path": "./src/components/LessonStep/LessonStep.stories.tsx",
+      "import": "import { Button, LessonStep } from '@devduelists/ds';",
+      "stories": {
+        "learning-lessonstep--todo": {
+          "id": "learning-lessonstep--todo",
+          "name": "Todo",
+          "snippet": "const Todo = () => (\n  <LessonStep number={2} title=\"Take a seat\">\n    <p>Pick a room with a free seat. The empty seat is the invitation.</p>\n  </LessonStep>\n);",
+          "template": [
+            "const Todo = () => (\n  <LessonStep",
+            {
+              "kind": "attr",
+              "arg": "number",
+              "text": " number={2}",
+              "space": " "
+            },
+            {
+              "kind": "attr",
+              "arg": "title",
+              "text": " title=\"Take a seat\"",
+              "space": " "
+            },
+            {
+              "kind": "attrs",
+              "spread": true,
+              "except": [
+                "number",
+                "title",
+                "children"
+              ],
+              "separator": " ",
+              "text": "",
+              "space": " "
+            },
+            ">",
+            {
+              "kind": "text",
+              "arg": "children",
+              "text": "\n    <p>Pick a room with a free seat. The empty seat is the invitation.</p>",
+              "space": "\n    "
+            },
+            "\n  </LessonStep>\n);"
+          ]
+        },
+        "learning-lessonstep--current": {
+          "id": "learning-lessonstep--current",
+          "name": "Current",
+          "snippet": "const Current = () => (\n  <LessonStep\n    number={2}\n    title=\"Take a seat\"\n    state=\"current\"\n    action={<Button variant=\"secondary\">Start step</Button>}\n  >\n    <p>Pick a room with a free seat. The empty seat is the invitation.</p>\n  </LessonStep>\n);",
+          "template": [
+            "const Current = () => (\n  <LessonStep",
+            {
+              "kind": "attr",
+              "arg": "number",
+              "text": "\n    number={2}",
+              "space": "\n    "
+            },
+            {
+              "kind": "attr",
+              "arg": "title",
+              "text": "\n    title=\"Take a seat\"",
+              "space": "\n    "
+            },
+            {
+              "kind": "attr",
+              "arg": "state",
+              "text": "\n    state=\"current\"",
+              "space": "\n    "
+            },
+            {
+              "kind": "attr",
+              "arg": "action",
+              "text": "\n    action={<Button variant=\"secondary\">Start step</Button>}",
+              "space": "\n    "
+            },
+            {
+              "kind": "attrs",
+              "spread": true,
+              "except": [
+                "number",
+                "title",
+                "state",
+                "action",
+                "children"
+              ],
+              "separator": "\n    ",
+              "text": "",
+              "space": "\n    "
+            },
+            "\n  >",
+            {
+              "kind": "text",
+              "arg": "children",
+              "text": "\n    <p>Pick a room with a free seat. The empty seat is the invitation.</p>",
+              "space": "\n    "
+            },
+            "\n  </LessonStep>\n);"
+          ]
+        },
+        "learning-lessonstep--done": {
+          "id": "learning-lessonstep--done",
+          "name": "Done",
+          "snippet": "const Done = () => (\n  <LessonStep number={2} title=\"Take a seat\" state=\"done\">\n    <p>Pick a room with a free seat. The empty seat is the invitation.</p>\n  </LessonStep>\n);",
+          "template": [
+            "const Done = () => (\n  <LessonStep",
+            {
+              "kind": "attr",
+              "arg": "number",
+              "text": " number={2}",
+              "space": " "
+            },
+            {
+              "kind": "attr",
+              "arg": "title",
+              "text": " title=\"Take a seat\"",
+              "space": " "
+            },
+            {
+              "kind": "attr",
+              "arg": "state",
+              "text": " state=\"done\"",
+              "space": " "
+            },
+            {
+              "kind": "attrs",
+              "spread": true,
+              "except": [
+                "number",
+                "title",
+                "state",
+                "children"
+              ],
+              "separator": " ",
+              "text": "",
+              "space": " "
+            },
+            ">",
+            {
+              "kind": "text",
+              "arg": "children",
+              "text": "\n    <p>Pick a room with a free seat. The empty seat is the invitation.</p>",
+              "space": "\n    "
+            },
+            "\n  </LessonStep>\n);"
+          ]
+        },
+        "learning-lessonstep--without-number": {
+          "id": "learning-lessonstep--without-number",
+          "name": "Without Number",
+          "snippet": "const WithoutNumber = () => (\n  <LessonStep number={undefined} title=\"Take a seat\" state=\"current\">\n    <p>Pick a room with a free seat. The empty seat is the invitation.</p>\n  </LessonStep>\n);",
+          "template": [
+            "const WithoutNumber = () => (\n  <LessonStep",
+            {
+              "kind": "attr",
+              "arg": "number",
+              "text": " number={undefined}",
+              "space": " "
+            },
+            {
+              "kind": "attr",
+              "arg": "title",
+              "text": " title=\"Take a seat\"",
+              "space": " "
+            },
+            {
+              "kind": "attr",
+              "arg": "state",
+              "text": " state=\"current\"",
+              "space": " "
+            },
+            {
+              "kind": "attrs",
+              "spread": true,
+              "except": [
+                "number",
+                "title",
+                "state",
+                "children"
+              ],
+              "separator": " ",
+              "text": "",
+              "space": " "
+            },
+            ">",
+            {
+              "kind": "text",
+              "arg": "children",
+              "text": "\n    <p>Pick a room with a free seat. The empty seat is the invitation.</p>",
+              "space": "\n    "
+            },
+            "\n  </LessonStep>\n);"
+          ]
+        },
+        "learning-lessonstep--a-path": {
+          "id": "learning-lessonstep--a-path",
+          "name": "A Path",
+          "snippet": "const APath = () => (\n  <>\n    <LessonStep number={1} state=\"done\" title=\"Read the room list\">\n      <p>Every room shows its two seats, its host and one action.</p>\n    </LessonStep>\n    <LessonStep\n      number={2}\n      state=\"current\"\n      title=\"Take a seat\"\n      action={<Button variant=\"secondary\">Start step</Button>}\n    >\n      <p>Pick a room with a free seat. The empty seat is the invitation.</p>\n    </LessonStep>\n    <LessonStep number={3} title=\"Play your first duel\">\n      <p>Bring a deck you know. Nobody keeps score on the first night.</p>\n    </LessonStep>\n  </>\n);",
+          "template": [
+            "const APath = () => (\n  <>\n    <LessonStep number={1} state=\"done\" title=\"Read the room list\">\n      <p>Every room shows its two seats, its host and one action.</p>\n    </LessonStep>\n    <LessonStep\n      number={2}\n      state=\"current\"\n      title=\"Take a seat\"\n      action={<Button variant=\"secondary\">Start step</Button>}\n    >\n      <p>Pick a room with a free seat. The empty seat is the invitation.</p>\n    </LessonStep>\n    <LessonStep number={3} title=\"Play your first duel\">\n      <p>Bring a deck you know. Nobody keeps score on the first night.</p>\n    </LessonStep>\n  </>\n);"
+          ]
+        }
+      }
+    }
+  },
+  "nonManifestStories": {}
+}

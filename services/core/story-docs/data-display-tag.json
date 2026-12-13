@@ -1,0 +1,183 @@
+{
+  "components": {
+    "data-display-tag": {
+      "id": "data-display-tag",
+      "name": "Tag",
+      "path": "./src/components/Tag/Tag.stories.tsx",
+      "import": "import { Tag } from '@devduelists/ds';",
+      "stories": {
+        "data-display-tag--neutral": {
+          "id": "data-display-tag--neutral",
+          "name": "Neutral",
+          "snippet": "const Neutral = () => <Tag>typescript</Tag>;",
+          "template": [
+            "const Neutral = () => <Tag",
+            {
+              "kind": "attrs",
+              "spread": true,
+              "except": [
+                "children"
+              ],
+              "separator": " ",
+              "text": "",
+              "space": " "
+            },
+            ">",
+            {
+              "kind": "text",
+              "arg": "children",
+              "text": "typescript"
+            },
+            "</Tag>;"
+          ]
+        },
+        "data-display-tag--silver": {
+          "id": "data-display-tag--silver",
+          "name": "Silver",
+          "snippet": "const Silver = () => <Tag variant=\"silver\">tool</Tag>;",
+          "template": [
+            "const Silver = () => <Tag",
+            {
+              "kind": "attr",
+              "arg": "variant",
+              "text": " variant=\"silver\"",
+              "space": " "
+            },
+            {
+              "kind": "attrs",
+              "spread": true,
+              "except": [
+                "variant",
+                "children"
+              ],
+              "separator": " ",
+              "text": "",
+              "space": " "
+            },
+            ">",
+            {
+              "kind": "text",
+              "arg": "children",
+              "text": "tool"
+            },
+            "</Tag>;"
+          ]
+        },
+        "data-display-tag--lime": {
+          "id": "data-display-tag--lime",
+          "name": "Lime",
+          "snippet": "const Lime = () => <Tag variant=\"lime\">live</Tag>;",
+          "template": [
+            "const Lime = () => <Tag",
+            {
+              "kind": "attr",
+              "arg": "variant",
+              "text": " variant=\"lime\"",
+              "space": " "
+            },
+            {
+              "kind": "attrs",
+              "spread": true,
+              "except": [
+                "variant",
+                "children"
+              ],
+              "separator": " ",
+              "text": "",
+              "space": " "
+            },
+            ">",
+            {
+              "kind": "text",
+              "arg": "children",
+              "text": "live"
+            },
+            "</Tag>;"
+          ]
+        },
+        "data-display-tag--yellow": {
+          "id": "data-display-tag--yellow",
+          "name": "Yellow",
+          "snippet": "const Yellow = () => <Tag variant=\"yellow\">help wanted</Tag>;",
+          "template": [
+            "const Yellow = () => <Tag",
+            {
+              "kind": "attr",
+              "arg": "variant",
+              "text": " variant=\"yellow\"",
+              "space": " "
+            },
+            {
+              "kind": "attrs",
+              "spread": true,
+              "except": [
+                "variant",
+                "children"
+              ],
+              "separator": " ",
+              "text": "",
+              "space": " "
+            },
+            ">",
+            {
+              "kind": "text",
+              "arg": "children",
+              "text": "help wanted"
+            },
+            "</Tag>;"
+          ]
+        },
+        "data-display-tag--solid": {
+          "id": "data-display-tag--solid",
+          "name": "Solid",
+          "snippet": "const Solid = () => <Tag variant=\"solid\">Deck accepted</Tag>;",
+          "template": [
+            "const Solid = () => <Tag",
+            {
+              "kind": "attr",
+              "arg": "variant",
+              "text": " variant=\"solid\"",
+              "space": " "
+            },
+            {
+              "kind": "attrs",
+              "spread": true,
+              "except": [
+                "variant",
+                "children"
+              ],
+              "separator": " ",
+              "text": "",
+              "space": " "
+            },
+            ">",
+            {
+              "kind": "text",
+              "arg": "children",
+              "text": "Deck accepted"
+            },
+            "</Tag>;"
+          ]
+        },
+        "data-display-tag--tones": {
+          "id": "data-display-tag--tones",
+          "name": "Tones",
+          "snippet": "const Tones = () => (\n  <div className=\"ds:flex ds:flex-wrap ds:gap-12\">\n    <Tag variant=\"info\">Queued</Tag>\n    <Tag variant=\"success\">Deck accepted</Tag>\n    <Tag variant=\"warning\">Banned soon</Tag>\n    <Tag variant=\"fail\">Rejected</Tag>\n    <Tag variant=\"danger\">Forfeit</Tag>\n  </div>\n);",
+          "template": [
+            "const Tones = () => (\n  <div className=\"ds:flex ds:flex-wrap ds:gap-12\">\n    <Tag variant=\"info\">Queued</Tag>\n    <Tag variant=\"success\">Deck accepted</Tag>\n    <Tag variant=\"warning\">Banned soon</Tag>\n    <Tag variant=\"fail\">Rejected</Tag>\n    <Tag variant=\"danger\">Forfeit</Tag>\n  </div>\n);"
+          ],
+          "description": "The five tones. Each word says the state too, so colour never carries it alone."
+        },
+        "data-display-tag--in-a-row": {
+          "id": "data-display-tag--in-a-row",
+          "name": "In A Row",
+          "snippet": "const InARow = () => (\n  <div className=\"ds:flex ds:flex-wrap ds:gap-12\">\n    <Tag>typescript</Tag>\n    <Tag>yu-gi-oh</Tag>\n    <Tag variant=\"silver\">deck</Tag>\n    <Tag variant=\"solid\">Ready</Tag>\n  </div>\n);",
+          "template": [
+            "const InARow = () => (\n  <div className=\"ds:flex ds:flex-wrap ds:gap-12\">\n    <Tag>typescript</Tag>\n    <Tag>yu-gi-oh</Tag>\n    <Tag variant=\"silver\">deck</Tag>\n    <Tag variant=\"solid\">Ready</Tag>\n  </div>\n);"
+          ]
+        }
+      }
+    }
+  },
+  "nonManifestStories": {}
+}

@@ -1,0 +1,247 @@
+{
+  "components": {
+    "navigation-link": {
+      "id": "navigation-link",
+      "path": "./src/components/Link/Link.stories.tsx",
+      "name": "Link",
+      "description": "A text link, inline in prose or as a mono navigation item.",
+      "jsDocTags": {
+        "example": [
+          "```tsx\n<Link href=\"/rooms\" variant=\"nav\" current>Rooms</Link>\n```"
+        ]
+      },
+      "reactComponentMeta": {
+        "displayName": "Link",
+        "exportName": "Link",
+        "filePath": "src/components/Link/Link.tsx",
+        "props": {
+          "variant": {
+            "name": "variant",
+            "required": false,
+            "type": {
+              "name": "enum",
+              "raw": "\"inline\" | \"nav\"",
+              "value": [
+                {
+                  "value": "\"inline\""
+                },
+                {
+                  "value": "\"nav\""
+                }
+              ]
+            },
+            "description": "`inline`: underlined, in the surrounding type. `nav`: mono 14px, underlined on hover and for the current page.",
+            "defaultValue": {
+              "value": "\"inline\""
+            },
+            "parent": {
+              "name": "LinkProps",
+              "fileName": "src/components/Link/Link.tsx"
+            },
+            "declarations": [
+              {
+                "name": "LinkProps",
+                "fileName": "src/components/Link/Link.tsx"
+              }
+            ]
+          },
+          "href": {
+            "name": "href",
+            "required": true,
+            "type": {
+              "name": "string"
+            },
+            "description": "Where it goes.",
+            "defaultValue": null,
+            "parent": {
+              "name": "LinkProps",
+              "fileName": "src/components/Link/Link.tsx"
+            },
+            "declarations": [
+              {
+                "name": "LinkProps",
+                "fileName": "src/components/Link/Link.tsx"
+              }
+            ]
+          },
+          "external": {
+            "name": "external",
+            "required": false,
+            "type": {
+              "name": "boolean"
+            },
+            "description": "Opens in a new tab and tells screen readers so.",
+            "defaultValue": {
+              "value": "false"
+            },
+            "parent": {
+              "name": "LinkProps",
+              "fileName": "src/components/Link/Link.tsx"
+            },
+            "declarations": [
+              {
+                "name": "LinkProps",
+                "fileName": "src/components/Link/Link.tsx"
+              }
+            ]
+          },
+          "current": {
+            "name": "current",
+            "required": false,
+            "type": {
+              "name": "boolean"
+            },
+            "description": "Marks the nav item for the page you are on (aria-current=\"page\").",
+            "defaultValue": {
+              "value": "false"
+            },
+            "parent": {
+              "name": "LinkProps",
+              "fileName": "src/components/Link/Link.tsx"
+            },
+            "declarations": [
+              {
+                "name": "LinkProps",
+                "fileName": "src/components/Link/Link.tsx"
+              }
+            ]
+          },
+          "children": {
+            "name": "children",
+            "required": true,
+            "type": {
+              "name": "ReactNode"
+            },
+            "description": "Where it goes, in words: never \"Click here\".",
+            "defaultValue": null,
+            "parent": {
+              "name": "LinkProps",
+              "fileName": "src/components/Link/Link.tsx"
+            },
+            "declarations": [
+              {
+                "name": "LinkProps",
+                "fileName": "src/components/Link/Link.tsx"
+              }
+            ]
+          },
+          "ref": {
+            "name": "ref",
+            "required": false,
+            "type": {
+              "name": "Ref<HTMLAnchorElement> | undefined"
+            },
+            "description": "Forwarded to the `<a>`.",
+            "defaultValue": null,
+            "parent": {
+              "name": "LinkProps",
+              "fileName": "src/components/Link/Link.tsx"
+            },
+            "declarations": [
+              {
+                "name": "LinkProps",
+                "fileName": "src/components/Link/Link.tsx"
+              }
+            ]
+          }
+        }
+      },
+      "argTypes": {
+        "variant": {
+          "name": "variant",
+          "description": "`inline`: underlined, in the surrounding type. `nav`: mono 14px, underlined on hover and for the current page.",
+          "type": {
+            "required": false,
+            "raw": "\"inline\" | \"nav\"",
+            "name": "enum",
+            "value": [
+              "inline",
+              "nav"
+            ]
+          },
+          "table": {
+            "type": {
+              "summary": "\"inline\" | \"nav\""
+            },
+            "defaultValue": {
+              "summary": "\"inline\""
+            }
+          }
+        },
+        "href": {
+          "name": "href",
+          "description": "Where it goes.",
+          "type": {
+            "required": true,
+            "name": "string"
+          },
+          "table": {
+            "type": {
+              "summary": "string"
+            }
+          }
+        },
+        "external": {
+          "name": "external",
+          "description": "Opens in a new tab and tells screen readers so.",
+          "type": {
+            "required": false,
+            "name": "boolean"
+          },
+          "table": {
+            "type": {
+              "summary": "boolean"
+            },
+            "defaultValue": {
+              "summary": "false"
+            }
+          }
+        },
+        "current": {
+          "name": "current",
+          "description": "Marks the nav item for the page you are on (aria-current=\"page\").",
+          "type": {
+            "required": false,
+            "name": "boolean"
+          },
+          "table": {
+            "type": {
+              "summary": "boolean"
+            },
+            "defaultValue": {
+              "summary": "false"
+            }
+          }
+        },
+        "children": {
+          "name": "children",
+          "description": "Where it goes, in words: never \"Click here\".",
+          "type": {
+            "required": true,
+            "name": "other",
+            "value": "ReactNode"
+          },
+          "table": {
+            "type": {
+              "summary": "ReactNode"
+            }
+          }
+        },
+        "ref": {
+          "name": "ref",
+          "description": "Forwarded to the `<a>`.",
+          "type": {
+            "required": false,
+            "name": "other",
+            "value": "Ref<HTMLAnchorElement> | undefined"
+          },
+          "table": {
+            "type": {
+              "summary": "Ref<HTMLAnchorElement> | undefined"
+            }
+          }
+        }
+      }
+    }
+  }
+}

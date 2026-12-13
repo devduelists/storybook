@@ -1,0 +1,713 @@
+{
+  "components": {
+    "rooms-roomcard": {
+      "id": "rooms-roomcard",
+      "path": "./src/components/RoomCard/RoomCard.stories.tsx",
+      "name": "RoomCard",
+      "description": "One room as a duel table: two seats, the room, its host, then the action or the reason there is none.",
+      "jsDocTags": {
+        "example": [
+          "```tsx\n<RoomGrid>\n  <RoomCard name=\"Friday locals\" host=\"kaiba\" taken={1} onJoin={join} />\n</RoomGrid>\n```"
+        ]
+      },
+      "reactComponentMeta": {
+        "displayName": "RoomCard",
+        "exportName": "RoomCard",
+        "filePath": "src/components/RoomCard/RoomCard.tsx",
+        "props": {
+          "name": {
+            "name": "name",
+            "required": true,
+            "type": {
+              "name": "ReactNode"
+            },
+            "description": "The room's name.",
+            "defaultValue": null,
+            "parent": {
+              "name": "RoomCardProps",
+              "fileName": "src/components/RoomCard/RoomCard.tsx"
+            },
+            "declarations": [
+              {
+                "name": "RoomCardProps",
+                "fileName": "src/components/RoomCard/RoomCard.tsx"
+              }
+            ]
+          },
+          "host": {
+            "name": "host",
+            "required": true,
+            "type": {
+              "name": "ReactNode"
+            },
+            "description": "Who opened it.",
+            "defaultValue": null,
+            "parent": {
+              "name": "RoomCardProps",
+              "fileName": "src/components/RoomCard/RoomCard.tsx"
+            },
+            "declarations": [
+              {
+                "name": "RoomCardProps",
+                "fileName": "src/components/RoomCard/RoomCard.tsx"
+              }
+            ]
+          },
+          "taken": {
+            "name": "taken",
+            "required": true,
+            "type": {
+              "name": "number"
+            },
+            "description": "Seats taken: 0 to `total`.",
+            "defaultValue": {
+              "value": "0"
+            },
+            "parent": {
+              "name": "RoomCardProps",
+              "fileName": "src/components/RoomCard/RoomCard.tsx"
+            },
+            "declarations": [
+              {
+                "name": "RoomCardProps",
+                "fileName": "src/components/RoomCard/RoomCard.tsx"
+              }
+            ]
+          },
+          "total": {
+            "name": "total",
+            "required": false,
+            "type": {
+              "name": "number"
+            },
+            "description": "Seats in all.",
+            "defaultValue": {
+              "value": "2"
+            },
+            "parent": {
+              "name": "RoomCardProps",
+              "fileName": "src/components/RoomCard/RoomCard.tsx"
+            },
+            "declarations": [
+              {
+                "name": "RoomCardProps",
+                "fileName": "src/components/RoomCard/RoomCard.tsx"
+              }
+            ]
+          },
+          "status": {
+            "name": "status",
+            "required": false,
+            "type": {
+              "name": "enum",
+              "raw": "\"open\" | \"full\" | \"duel\"",
+              "value": [
+                {
+                  "value": "\"open\""
+                },
+                {
+                  "value": "\"full\""
+                },
+                {
+                  "value": "\"duel\""
+                }
+              ]
+            },
+            "description": "`open` takes players, `full` has no seat left, `duel` is playing.",
+            "defaultValue": {
+              "value": "\"open\""
+            },
+            "parent": {
+              "name": "RoomCardProps",
+              "fileName": "src/components/RoomCard/RoomCard.tsx"
+            },
+            "declarations": [
+              {
+                "name": "RoomCardProps",
+                "fileName": "src/components/RoomCard/RoomCard.tsx"
+              }
+            ]
+          },
+          "avatars": {
+            "name": "avatars",
+            "required": false,
+            "type": {
+              "name": "ImageSource[]",
+              "element": {
+                "name": "ImageSource"
+              }
+            },
+            "description": "Pictures for the taken seats, in seat order: URLs of the `-ui.webp` files, or `<img />` or `<Character />` elements.",
+            "defaultValue": null,
+            "parent": {
+              "name": "RoomCardProps",
+              "fileName": "src/components/RoomCard/RoomCard.tsx"
+            },
+            "declarations": [
+              {
+                "name": "RoomCardProps",
+                "fileName": "src/components/RoomCard/RoomCard.tsx"
+              }
+            ]
+          },
+          "note": {
+            "name": "note",
+            "required": false,
+            "type": {
+              "name": "ReactNode"
+            },
+            "description": "What the server said about this room; replaces the action.",
+            "defaultValue": null,
+            "parent": {
+              "name": "RoomCardProps",
+              "fileName": "src/components/RoomCard/RoomCard.tsx"
+            },
+            "declarations": [
+              {
+                "name": "RoomCardProps",
+                "fileName": "src/components/RoomCard/RoomCard.tsx"
+              }
+            ]
+          },
+          "joining": {
+            "name": "joining",
+            "required": false,
+            "type": {
+              "name": "boolean"
+            },
+            "description": "Waiting on the server after a join: the action shows `loadingLabel`.",
+            "defaultValue": {
+              "value": "false"
+            },
+            "parent": {
+              "name": "RoomCardProps",
+              "fileName": "src/components/RoomCard/RoomCard.tsx"
+            },
+            "declarations": [
+              {
+                "name": "RoomCardProps",
+                "fileName": "src/components/RoomCard/RoomCard.tsx"
+              }
+            ]
+          },
+          "disabled": {
+            "name": "disabled",
+            "required": false,
+            "type": {
+              "name": "boolean"
+            },
+            "description": "Disables the action.",
+            "defaultValue": null,
+            "parent": {
+              "name": "RoomCardProps",
+              "fileName": "src/components/RoomCard/RoomCard.tsx"
+            },
+            "declarations": [
+              {
+                "name": "RoomCardProps",
+                "fileName": "src/components/RoomCard/RoomCard.tsx"
+              }
+            ]
+          },
+          "onJoin": {
+            "name": "onJoin",
+            "required": false,
+            "type": {
+              "name": "() => void"
+            },
+            "description": "Called when the player takes a seat.",
+            "defaultValue": null,
+            "parent": {
+              "name": "RoomCardProps",
+              "fileName": "src/components/RoomCard/RoomCard.tsx"
+            },
+            "declarations": [
+              {
+                "name": "RoomCardProps",
+                "fileName": "src/components/RoomCard/RoomCard.tsx"
+              }
+            ]
+          },
+          "layout": {
+            "name": "layout",
+            "required": false,
+            "type": {
+              "name": "enum",
+              "raw": "\"card\" | \"row\"",
+              "value": [
+                {
+                  "value": "\"card\""
+                },
+                {
+                  "value": "\"row\""
+                }
+              ]
+            },
+            "description": "`card` for grids; `row` is the compact form for phones.",
+            "defaultValue": {
+              "value": "\"card\""
+            },
+            "parent": {
+              "name": "RoomCardProps",
+              "fileName": "src/components/RoomCard/RoomCard.tsx"
+            },
+            "declarations": [
+              {
+                "name": "RoomCardProps",
+                "fileName": "src/components/RoomCard/RoomCard.tsx"
+              }
+            ]
+          },
+          "skeleton": {
+            "name": "skeleton",
+            "required": false,
+            "type": {
+              "name": "boolean"
+            },
+            "description": "Draws the empty shape while rooms load.",
+            "defaultValue": {
+              "value": "false"
+            },
+            "parent": {
+              "name": "RoomCardProps",
+              "fileName": "src/components/RoomCard/RoomCard.tsx"
+            },
+            "declarations": [
+              {
+                "name": "RoomCardProps",
+                "fileName": "src/components/RoomCard/RoomCard.tsx"
+              }
+            ]
+          },
+          "actionLabel": {
+            "name": "actionLabel",
+            "required": false,
+            "type": {
+              "name": "string"
+            },
+            "description": "The action's word.",
+            "defaultValue": {
+              "value": "\"Take a seat\""
+            },
+            "parent": {
+              "name": "RoomCardProps",
+              "fileName": "src/components/RoomCard/RoomCard.tsx"
+            },
+            "declarations": [
+              {
+                "name": "RoomCardProps",
+                "fileName": "src/components/RoomCard/RoomCard.tsx"
+              }
+            ]
+          },
+          "loadingLabel": {
+            "name": "loadingLabel",
+            "required": false,
+            "type": {
+              "name": "string"
+            },
+            "description": "The action's word while joining.",
+            "defaultValue": {
+              "value": "\"Joining…\""
+            },
+            "parent": {
+              "name": "RoomCardProps",
+              "fileName": "src/components/RoomCard/RoomCard.tsx"
+            },
+            "declarations": [
+              {
+                "name": "RoomCardProps",
+                "fileName": "src/components/RoomCard/RoomCard.tsx"
+              }
+            ]
+          },
+          "fullLabel": {
+            "name": "fullLabel",
+            "required": false,
+            "type": {
+              "name": "string"
+            },
+            "description": "Said in place of the action when the room is full.",
+            "defaultValue": {
+              "value": "\"Full\""
+            },
+            "parent": {
+              "name": "RoomCardProps",
+              "fileName": "src/components/RoomCard/RoomCard.tsx"
+            },
+            "declarations": [
+              {
+                "name": "RoomCardProps",
+                "fileName": "src/components/RoomCard/RoomCard.tsx"
+              }
+            ]
+          },
+          "duelLabel": {
+            "name": "duelLabel",
+            "required": false,
+            "type": {
+              "name": "string"
+            },
+            "description": "Said in place of the action while a duel is on.",
+            "defaultValue": {
+              "value": "\"In a duel\""
+            },
+            "parent": {
+              "name": "RoomCardProps",
+              "fileName": "src/components/RoomCard/RoomCard.tsx"
+            },
+            "declarations": [
+              {
+                "name": "RoomCardProps",
+                "fileName": "src/components/RoomCard/RoomCard.tsx"
+              }
+            ]
+          },
+          "as": {
+            "name": "as",
+            "required": false,
+            "type": {
+              "name": "enum",
+              "raw": "\"li\" | \"div\"",
+              "value": [
+                {
+                  "value": "\"li\""
+                },
+                {
+                  "value": "\"div\""
+                }
+              ]
+            },
+            "description": "Element to render: with `li`, put cards in a `RoomGrid`.",
+            "defaultValue": {
+              "value": "\"li\""
+            },
+            "parent": {
+              "name": "RoomCardProps",
+              "fileName": "src/components/RoomCard/RoomCard.tsx"
+            },
+            "declarations": [
+              {
+                "name": "RoomCardProps",
+                "fileName": "src/components/RoomCard/RoomCard.tsx"
+              }
+            ]
+          },
+          "className": {
+            "name": "className",
+            "required": false,
+            "type": {
+              "name": "string"
+            },
+            "description": "Extra classes, merged with `cn`.",
+            "defaultValue": null,
+            "parent": {
+              "name": "RoomCardProps",
+              "fileName": "src/components/RoomCard/RoomCard.tsx"
+            },
+            "declarations": [
+              {
+                "name": "RoomCardProps",
+                "fileName": "src/components/RoomCard/RoomCard.tsx"
+              }
+            ]
+          }
+        }
+      },
+      "argTypes": {
+        "name": {
+          "name": "name",
+          "description": "The room's name.",
+          "type": {
+            "required": true,
+            "name": "other",
+            "value": "ReactNode"
+          },
+          "table": {
+            "type": {
+              "summary": "ReactNode"
+            }
+          }
+        },
+        "host": {
+          "name": "host",
+          "description": "Who opened it.",
+          "type": {
+            "required": true,
+            "name": "other",
+            "value": "ReactNode"
+          },
+          "table": {
+            "type": {
+              "summary": "ReactNode"
+            }
+          }
+        },
+        "taken": {
+          "name": "taken",
+          "description": "Seats taken: 0 to `total`.",
+          "type": {
+            "required": true,
+            "name": "number"
+          },
+          "table": {
+            "type": {
+              "summary": "number"
+            },
+            "defaultValue": {
+              "summary": "0"
+            }
+          }
+        },
+        "total": {
+          "name": "total",
+          "description": "Seats in all.",
+          "type": {
+            "required": false,
+            "name": "number"
+          },
+          "table": {
+            "type": {
+              "summary": "number"
+            },
+            "defaultValue": {
+              "summary": "2"
+            }
+          }
+        },
+        "status": {
+          "name": "status",
+          "description": "`open` takes players, `full` has no seat left, `duel` is playing.",
+          "type": {
+            "required": false,
+            "raw": "\"open\" | \"full\" | \"duel\"",
+            "name": "enum",
+            "value": [
+              "open",
+              "full",
+              "duel"
+            ]
+          },
+          "table": {
+            "type": {
+              "summary": "\"open\" | \"full\" | \"duel\""
+            },
+            "defaultValue": {
+              "summary": "\"open\""
+            }
+          }
+        },
+        "avatars": {
+          "name": "avatars",
+          "description": "Pictures for the taken seats, in seat order: URLs of the `-ui.webp` files, or `<img />` or `<Character />` elements.",
+          "type": {
+            "required": false,
+            "raw": "ImageSource[]",
+            "name": "array",
+            "value": {
+              "name": "other",
+              "value": "ImageSource"
+            }
+          },
+          "table": {
+            "type": {
+              "summary": "ImageSource[]"
+            }
+          }
+        },
+        "note": {
+          "name": "note",
+          "description": "What the server said about this room; replaces the action.",
+          "type": {
+            "required": false,
+            "name": "other",
+            "value": "ReactNode"
+          },
+          "table": {
+            "type": {
+              "summary": "ReactNode"
+            }
+          }
+        },
+        "joining": {
+          "name": "joining",
+          "description": "Waiting on the server after a join: the action shows `loadingLabel`.",
+          "type": {
+            "required": false,
+            "name": "boolean"
+          },
+          "table": {
+            "type": {
+              "summary": "boolean"
+            },
+            "defaultValue": {
+              "summary": "false"
+            }
+          }
+        },
+        "disabled": {
+          "name": "disabled",
+          "description": "Disables the action.",
+          "type": {
+            "required": false,
+            "name": "boolean"
+          },
+          "table": {
+            "type": {
+              "summary": "boolean"
+            }
+          }
+        },
+        "onJoin": {
+          "name": "onJoin",
+          "description": "Called when the player takes a seat.",
+          "type": {
+            "required": false,
+            "name": "function",
+            "value": "() => void"
+          },
+          "table": {
+            "type": {
+              "summary": "() => void"
+            }
+          }
+        },
+        "layout": {
+          "name": "layout",
+          "description": "`card` for grids; `row` is the compact form for phones.",
+          "type": {
+            "required": false,
+            "raw": "\"card\" | \"row\"",
+            "name": "enum",
+            "value": [
+              "card",
+              "row"
+            ]
+          },
+          "table": {
+            "type": {
+              "summary": "\"card\" | \"row\""
+            },
+            "defaultValue": {
+              "summary": "\"card\""
+            }
+          }
+        },
+        "skeleton": {
+          "name": "skeleton",
+          "description": "Draws the empty shape while rooms load.",
+          "type": {
+            "required": false,
+            "name": "boolean"
+          },
+          "table": {
+            "type": {
+              "summary": "boolean"
+            },
+            "defaultValue": {
+              "summary": "false"
+            }
+          }
+        },
+        "actionLabel": {
+          "name": "actionLabel",
+          "description": "The action's word.",
+          "type": {
+            "required": false,
+            "name": "string"
+          },
+          "table": {
+            "type": {
+              "summary": "string"
+            },
+            "defaultValue": {
+              "summary": "\"Take a seat\""
+            }
+          }
+        },
+        "loadingLabel": {
+          "name": "loadingLabel",
+          "description": "The action's word while joining.",
+          "type": {
+            "required": false,
+            "name": "string"
+          },
+          "table": {
+            "type": {
+              "summary": "string"
+            },
+            "defaultValue": {
+              "summary": "\"Joining…\""
+            }
+          }
+        },
+        "fullLabel": {
+          "name": "fullLabel",
+          "description": "Said in place of the action when the room is full.",
+          "type": {
+            "required": false,
+            "name": "string"
+          },
+          "table": {
+            "type": {
+              "summary": "string"
+            },
+            "defaultValue": {
+              "summary": "\"Full\""
+            }
+          }
+        },
+        "duelLabel": {
+          "name": "duelLabel",
+          "description": "Said in place of the action while a duel is on.",
+          "type": {
+            "required": false,
+            "name": "string"
+          },
+          "table": {
+            "type": {
+              "summary": "string"
+            },
+            "defaultValue": {
+              "summary": "\"In a duel\""
+            }
+          }
+        },
+        "as": {
+          "name": "as",
+          "description": "Element to render: with `li`, put cards in a `RoomGrid`.",
+          "type": {
+            "required": false,
+            "raw": "\"li\" | \"div\"",
+            "name": "enum",
+            "value": [
+              "li",
+              "div"
+            ]
+          },
+          "table": {
+            "type": {
+              "summary": "\"li\" | \"div\""
+            },
+            "defaultValue": {
+              "summary": "\"li\""
+            }
+          }
+        },
+        "className": {
+          "name": "className",
+          "description": "Extra classes, merged with `cn`.",
+          "type": {
+            "required": false,
+            "name": "string"
+          },
+          "table": {
+            "type": {
+              "summary": "string"
+            }
+          }
+        }
+      }
+    }
+  }
+}

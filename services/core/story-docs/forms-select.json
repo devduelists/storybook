@@ -1,0 +1,317 @@
+{
+  "components": {
+    "forms-select": {
+      "id": "forms-select",
+      "name": "Select",
+      "path": "./src/components/Select/Select.stories.tsx",
+      "import": "import { Select } from '@devduelists/ds';",
+      "stories": {
+        "forms-select--default": {
+          "id": "forms-select--default",
+          "name": "Default",
+          "snippet": "const Default = () => (\n  <Select\n    label=\"Deck\"\n    options={[\n      { value: \"branded\", label: \"Branded Despia\" },\n      { value: \"snake-eye\", label: \"Snake-Eye Fire King\" },\n      { value: \"tenpai\", label: \"Tenpai Dragon\" },\n      { value: \"labrynth\", label: \"Labrynth\" },\n      { value: \"kashtira\", label: \"Kashtira\", disabled: true },\n    ]}\n    className=\"ds:w-[320px]\"\n    defaultValue=\"branded\"\n  />\n);",
+          "template": [
+            "const Default = () => (\n  <Select",
+            {
+              "kind": "attr",
+              "arg": "label",
+              "text": "\n    label=\"Deck\"",
+              "space": "\n    "
+            },
+            {
+              "kind": "attr",
+              "arg": "options",
+              "text": "\n    options={[\n      { value: \"branded\", label: \"Branded Despia\" },\n      { value: \"snake-eye\", label: \"Snake-Eye Fire King\" },\n      { value: \"tenpai\", label: \"Tenpai Dragon\" },\n      { value: \"labrynth\", label: \"Labrynth\" },\n      { value: \"kashtira\", label: \"Kashtira\", disabled: true },\n    ]}",
+              "space": "\n    "
+            },
+            {
+              "kind": "attr",
+              "arg": "className",
+              "text": "\n    className=\"ds:w-[320px]\"",
+              "space": "\n    "
+            },
+            {
+              "kind": "attr",
+              "arg": "defaultValue",
+              "text": "\n    defaultValue=\"branded\"",
+              "space": "\n    "
+            },
+            {
+              "kind": "attrs",
+              "spread": true,
+              "except": [
+                "label",
+                "options",
+                "className",
+                "defaultValue"
+              ],
+              "separator": "\n    ",
+              "text": "",
+              "space": "\n    "
+            },
+            "\n  />\n);"
+          ]
+        },
+        "forms-select--with-placeholder": {
+          "id": "forms-select--with-placeholder",
+          "name": "With Placeholder",
+          "snippet": "const WithPlaceholder = () => (\n  <Select\n    label=\"Deck\"\n    options={[\n      { value: \"branded\", label: \"Branded Despia\" },\n      { value: \"snake-eye\", label: \"Snake-Eye Fire King\" },\n      { value: \"tenpai\", label: \"Tenpai Dragon\" },\n      { value: \"labrynth\", label: \"Labrynth\" },\n      { value: \"kashtira\", label: \"Kashtira\", disabled: true },\n    ]}\n    className=\"ds:w-[320px]\"\n    placeholder=\"Choose a deck\"\n  />\n);",
+          "template": [
+            "const WithPlaceholder = () => (\n  <Select",
+            {
+              "kind": "attr",
+              "arg": "label",
+              "text": "\n    label=\"Deck\"",
+              "space": "\n    "
+            },
+            {
+              "kind": "attr",
+              "arg": "options",
+              "text": "\n    options={[\n      { value: \"branded\", label: \"Branded Despia\" },\n      { value: \"snake-eye\", label: \"Snake-Eye Fire King\" },\n      { value: \"tenpai\", label: \"Tenpai Dragon\" },\n      { value: \"labrynth\", label: \"Labrynth\" },\n      { value: \"kashtira\", label: \"Kashtira\", disabled: true },\n    ]}",
+              "space": "\n    "
+            },
+            {
+              "kind": "attr",
+              "arg": "className",
+              "text": "\n    className=\"ds:w-[320px]\"",
+              "space": "\n    "
+            },
+            {
+              "kind": "attr",
+              "arg": "placeholder",
+              "text": "\n    placeholder=\"Choose a deck\"",
+              "space": "\n    "
+            },
+            {
+              "kind": "attrs",
+              "spread": true,
+              "except": [
+                "label",
+                "options",
+                "className",
+                "placeholder"
+              ],
+              "separator": "\n    ",
+              "text": "",
+              "space": "\n    "
+            },
+            "\n  />\n);"
+          ]
+        },
+        "forms-select--with-hint": {
+          "id": "forms-select--with-hint",
+          "name": "With Hint",
+          "snippet": "const WithHint = () => (\n  <Select\n    label=\"Deck\"\n    options={[\n      { value: \"branded\", label: \"Branded Despia\" },\n      { value: \"snake-eye\", label: \"Snake-Eye Fire King\" },\n      { value: \"tenpai\", label: \"Tenpai Dragon\" },\n      { value: \"labrynth\", label: \"Labrynth\" },\n      { value: \"kashtira\", label: \"Kashtira\", disabled: true },\n    ]}\n    className=\"ds:w-[320px]\"\n    placeholder=\"Choose a deck\"\n    hint=\"Only decks that pass the ban list appear here.\"\n  />\n);",
+          "template": [
+            "const WithHint = () => (\n  <Select",
+            {
+              "kind": "attr",
+              "arg": "label",
+              "text": "\n    label=\"Deck\"",
+              "space": "\n    "
+            },
+            {
+              "kind": "attr",
+              "arg": "options",
+              "text": "\n    options={[\n      { value: \"branded\", label: \"Branded Despia\" },\n      { value: \"snake-eye\", label: \"Snake-Eye Fire King\" },\n      { value: \"tenpai\", label: \"Tenpai Dragon\" },\n      { value: \"labrynth\", label: \"Labrynth\" },\n      { value: \"kashtira\", label: \"Kashtira\", disabled: true },\n    ]}",
+              "space": "\n    "
+            },
+            {
+              "kind": "attr",
+              "arg": "className",
+              "text": "\n    className=\"ds:w-[320px]\"",
+              "space": "\n    "
+            },
+            {
+              "kind": "attr",
+              "arg": "placeholder",
+              "text": "\n    placeholder=\"Choose a deck\"",
+              "space": "\n    "
+            },
+            {
+              "kind": "attr",
+              "arg": "hint",
+              "text": "\n    hint=\"Only decks that pass the ban list appear here.\"",
+              "space": "\n    "
+            },
+            {
+              "kind": "attrs",
+              "spread": true,
+              "except": [
+                "label",
+                "options",
+                "className",
+                "placeholder",
+                "hint"
+              ],
+              "separator": "\n    ",
+              "text": "",
+              "space": "\n    "
+            },
+            "\n  />\n);"
+          ]
+        },
+        "forms-select--required": {
+          "id": "forms-select--required",
+          "name": "Required",
+          "snippet": "const Required = () => (\n  <Select\n    label=\"Deck\"\n    options={[\n      { value: \"branded\", label: \"Branded Despia\" },\n      { value: \"snake-eye\", label: \"Snake-Eye Fire King\" },\n      { value: \"tenpai\", label: \"Tenpai Dragon\" },\n      { value: \"labrynth\", label: \"Labrynth\" },\n      { value: \"kashtira\", label: \"Kashtira\", disabled: true },\n    ]}\n    className=\"ds:w-[320px]\"\n    placeholder=\"Choose a deck\"\n    required\n  />\n);",
+          "template": [
+            "const Required = () => (\n  <Select",
+            {
+              "kind": "attr",
+              "arg": "label",
+              "text": "\n    label=\"Deck\"",
+              "space": "\n    "
+            },
+            {
+              "kind": "attr",
+              "arg": "options",
+              "text": "\n    options={[\n      { value: \"branded\", label: \"Branded Despia\" },\n      { value: \"snake-eye\", label: \"Snake-Eye Fire King\" },\n      { value: \"tenpai\", label: \"Tenpai Dragon\" },\n      { value: \"labrynth\", label: \"Labrynth\" },\n      { value: \"kashtira\", label: \"Kashtira\", disabled: true },\n    ]}",
+              "space": "\n    "
+            },
+            {
+              "kind": "attr",
+              "arg": "className",
+              "text": "\n    className=\"ds:w-[320px]\"",
+              "space": "\n    "
+            },
+            {
+              "kind": "attr",
+              "arg": "placeholder",
+              "text": "\n    placeholder=\"Choose a deck\"",
+              "space": "\n    "
+            },
+            {
+              "kind": "attr",
+              "arg": "required",
+              "text": "\n    required",
+              "space": "\n    "
+            },
+            {
+              "kind": "attrs",
+              "spread": true,
+              "except": [
+                "label",
+                "options",
+                "className",
+                "placeholder",
+                "required"
+              ],
+              "separator": "\n    ",
+              "text": "",
+              "space": "\n    "
+            },
+            "\n  />\n);"
+          ]
+        },
+        "forms-select--with-error": {
+          "id": "forms-select--with-error",
+          "name": "With Error",
+          "snippet": "const WithError = () => (\n  <Select\n    label=\"Deck\"\n    options={[\n      { value: \"branded\", label: \"Branded Despia\" },\n      { value: \"snake-eye\", label: \"Snake-Eye Fire King\" },\n      { value: \"tenpai\", label: \"Tenpai Dragon\" },\n      { value: \"labrynth\", label: \"Labrynth\" },\n      { value: \"kashtira\", label: \"Kashtira\", disabled: true },\n    ]}\n    className=\"ds:w-[320px]\"\n    placeholder=\"Choose a deck\"\n    error=\"Choose a deck before you take a seat.\"\n  />\n);",
+          "template": [
+            "const WithError = () => (\n  <Select",
+            {
+              "kind": "attr",
+              "arg": "label",
+              "text": "\n    label=\"Deck\"",
+              "space": "\n    "
+            },
+            {
+              "kind": "attr",
+              "arg": "options",
+              "text": "\n    options={[\n      { value: \"branded\", label: \"Branded Despia\" },\n      { value: \"snake-eye\", label: \"Snake-Eye Fire King\" },\n      { value: \"tenpai\", label: \"Tenpai Dragon\" },\n      { value: \"labrynth\", label: \"Labrynth\" },\n      { value: \"kashtira\", label: \"Kashtira\", disabled: true },\n    ]}",
+              "space": "\n    "
+            },
+            {
+              "kind": "attr",
+              "arg": "className",
+              "text": "\n    className=\"ds:w-[320px]\"",
+              "space": "\n    "
+            },
+            {
+              "kind": "attr",
+              "arg": "placeholder",
+              "text": "\n    placeholder=\"Choose a deck\"",
+              "space": "\n    "
+            },
+            {
+              "kind": "attr",
+              "arg": "error",
+              "text": "\n    error=\"Choose a deck before you take a seat.\"",
+              "space": "\n    "
+            },
+            {
+              "kind": "attrs",
+              "spread": true,
+              "except": [
+                "label",
+                "options",
+                "className",
+                "placeholder",
+                "error"
+              ],
+              "separator": "\n    ",
+              "text": "",
+              "space": "\n    "
+            },
+            "\n  />\n);"
+          ]
+        },
+        "forms-select--disabled": {
+          "id": "forms-select--disabled",
+          "name": "Disabled",
+          "snippet": "const Disabled = () => (\n  <Select\n    label=\"Deck\"\n    options={[\n      { value: \"branded\", label: \"Branded Despia\" },\n      { value: \"snake-eye\", label: \"Snake-Eye Fire King\" },\n      { value: \"tenpai\", label: \"Tenpai Dragon\" },\n      { value: \"labrynth\", label: \"Labrynth\" },\n      { value: \"kashtira\", label: \"Kashtira\", disabled: true },\n    ]}\n    className=\"ds:w-[320px]\"\n    defaultValue=\"branded\"\n    disabled\n  />\n);",
+          "template": [
+            "const Disabled = () => (\n  <Select",
+            {
+              "kind": "attr",
+              "arg": "label",
+              "text": "\n    label=\"Deck\"",
+              "space": "\n    "
+            },
+            {
+              "kind": "attr",
+              "arg": "options",
+              "text": "\n    options={[\n      { value: \"branded\", label: \"Branded Despia\" },\n      { value: \"snake-eye\", label: \"Snake-Eye Fire King\" },\n      { value: \"tenpai\", label: \"Tenpai Dragon\" },\n      { value: \"labrynth\", label: \"Labrynth\" },\n      { value: \"kashtira\", label: \"Kashtira\", disabled: true },\n    ]}",
+              "space": "\n    "
+            },
+            {
+              "kind": "attr",
+              "arg": "className",
+              "text": "\n    className=\"ds:w-[320px]\"",
+              "space": "\n    "
+            },
+            {
+              "kind": "attr",
+              "arg": "defaultValue",
+              "text": "\n    defaultValue=\"branded\"",
+              "space": "\n    "
+            },
+            {
+              "kind": "attr",
+              "arg": "disabled",
+              "text": "\n    disabled",
+              "space": "\n    "
+            },
+            {
+              "kind": "attrs",
+              "spread": true,
+              "except": [
+                "label",
+                "options",
+                "className",
+                "defaultValue",
+                "disabled"
+              ],
+              "separator": "\n    ",
+              "text": "",
+              "space": "\n    "
+            },
+            "\n  />\n);"
+          ]
+        }
+      }
+    }
+  },
+  "nonManifestStories": {}
+}

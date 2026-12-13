@@ -1,0 +1,312 @@
+{
+  "components": {
+    "feedback-toast": {
+      "id": "feedback-toast",
+      "name": "Toast",
+      "path": "./src/components/Toast/Toast.stories.tsx",
+      "import": "import { Button, Toast, ToastProvider } from '@devduelists/ds';",
+      "stories": {
+        "feedback-toast--info": {
+          "id": "feedback-toast--info",
+          "name": "Info",
+          "snippet": "const Info = () => (\n  <Toast className=\"ds:w-dialog-w\">\n    Friday night locals opens in 5 minutes.\n  </Toast>\n);",
+          "template": [
+            "const Info = () => (\n  <Toast",
+            {
+              "kind": "attr",
+              "arg": "className",
+              "text": " className=\"ds:w-dialog-w\"",
+              "space": " "
+            },
+            {
+              "kind": "attrs",
+              "spread": true,
+              "except": [
+                "className",
+                "children"
+              ],
+              "separator": " ",
+              "text": "",
+              "space": " "
+            },
+            ">",
+            {
+              "kind": "text",
+              "arg": "children",
+              "text": "\n    Friday night locals opens in 5 minutes.",
+              "space": "\n    "
+            },
+            "\n  </Toast>\n);"
+          ]
+        },
+        "feedback-toast--success": {
+          "id": "feedback-toast--success",
+          "name": "Success",
+          "snippet": "const Success = () => (\n  <Toast className=\"ds:w-dialog-w\" status=\"success\" onDismiss={() => {}}>\n    Deck saved.\n  </Toast>\n);",
+          "template": [
+            "const Success = () => (\n  <Toast",
+            {
+              "kind": "attr",
+              "arg": "className",
+              "text": " className=\"ds:w-dialog-w\"",
+              "space": " "
+            },
+            {
+              "kind": "attr",
+              "arg": "status",
+              "text": " status=\"success\"",
+              "space": " "
+            },
+            {
+              "kind": "attr",
+              "arg": "onDismiss",
+              "text": " onDismiss={() => {}}",
+              "space": " "
+            },
+            {
+              "kind": "attrs",
+              "spread": true,
+              "except": [
+                "className",
+                "status",
+                "onDismiss",
+                "children"
+              ],
+              "separator": " ",
+              "text": "",
+              "space": " "
+            },
+            ">",
+            {
+              "kind": "text",
+              "arg": "children",
+              "text": "\n    Deck saved.",
+              "space": "\n    "
+            },
+            "\n  </Toast>\n);"
+          ]
+        },
+        "feedback-toast--warning": {
+          "id": "feedback-toast--warning",
+          "name": "Warning",
+          "snippet": "const Warning = () => (\n  <Toast className=\"ds:w-dialog-w\" status=\"warning\" onDismiss={() => {}}>\n    The connection is slow. Moves may take a few seconds to show.\n  </Toast>\n);",
+          "template": [
+            "const Warning = () => (\n  <Toast",
+            {
+              "kind": "attr",
+              "arg": "className",
+              "text": " className=\"ds:w-dialog-w\"",
+              "space": " "
+            },
+            {
+              "kind": "attr",
+              "arg": "status",
+              "text": " status=\"warning\"",
+              "space": " "
+            },
+            {
+              "kind": "attr",
+              "arg": "onDismiss",
+              "text": " onDismiss={() => {}}",
+              "space": " "
+            },
+            {
+              "kind": "attrs",
+              "spread": true,
+              "except": [
+                "className",
+                "status",
+                "onDismiss",
+                "children"
+              ],
+              "separator": " ",
+              "text": "",
+              "space": " "
+            },
+            ">",
+            {
+              "kind": "text",
+              "arg": "children",
+              "text": "\n    The connection is slow. Moves may take a few seconds to show.",
+              "space": "\n    "
+            },
+            "\n  </Toast>\n);"
+          ]
+        },
+        "feedback-toast--error-message": {
+          "id": "feedback-toast--error-message",
+          "name": "Error Message",
+          "snippet": "const ErrorMessage = () => (\n  <Toast className=\"ds:w-dialog-w\" status=\"fail\" onDismiss={() => {}}>\n    The server refused the deck: it has 61 cards. Remove one, then Save deck.\n  </Toast>\n);",
+          "template": [
+            "const ErrorMessage = () => (\n  <Toast",
+            {
+              "kind": "attr",
+              "arg": "className",
+              "text": " className=\"ds:w-dialog-w\"",
+              "space": " "
+            },
+            {
+              "kind": "attr",
+              "arg": "status",
+              "text": " status=\"fail\"",
+              "space": " "
+            },
+            {
+              "kind": "attr",
+              "arg": "onDismiss",
+              "text": " onDismiss={() => {}}",
+              "space": " "
+            },
+            {
+              "kind": "attrs",
+              "spread": true,
+              "except": [
+                "className",
+                "status",
+                "onDismiss",
+                "children"
+              ],
+              "separator": " ",
+              "text": "",
+              "space": " "
+            },
+            ">",
+            {
+              "kind": "text",
+              "arg": "children",
+              "text": "\n    The server refused the deck: it has 61 cards. Remove one, then Save deck.",
+              "space": "\n    "
+            },
+            "\n  </Toast>\n);"
+          ]
+        },
+        "feedback-toast--danger": {
+          "id": "feedback-toast--danger",
+          "name": "Danger",
+          "snippet": "const Danger = () => (\n  <Toast className=\"ds:w-dialog-w\" status=\"danger\" onDismiss={() => {}}>\n    Leaving now forfeits the duel.\n  </Toast>\n);",
+          "template": [
+            "const Danger = () => (\n  <Toast",
+            {
+              "kind": "attr",
+              "arg": "className",
+              "text": " className=\"ds:w-dialog-w\"",
+              "space": " "
+            },
+            {
+              "kind": "attr",
+              "arg": "status",
+              "text": " status=\"danger\"",
+              "space": " "
+            },
+            {
+              "kind": "attr",
+              "arg": "onDismiss",
+              "text": " onDismiss={() => {}}",
+              "space": " "
+            },
+            {
+              "kind": "attrs",
+              "spread": true,
+              "except": [
+                "className",
+                "status",
+                "onDismiss",
+                "children"
+              ],
+              "separator": " ",
+              "text": "",
+              "space": " "
+            },
+            ">",
+            {
+              "kind": "text",
+              "arg": "children",
+              "text": "\n    Leaving now forfeits the duel.",
+              "space": "\n    "
+            },
+            "\n  </Toast>\n);"
+          ]
+        },
+        "feedback-toast--with-title-and-action": {
+          "id": "feedback-toast--with-title-and-action",
+          "name": "With Title And Action",
+          "snippet": "const WithTitleAndAction = () => (\n  <Toast\n    className=\"ds:w-dialog-w\"\n    status=\"info\"\n    title=\"Card removed.\"\n    action={<Button size=\"sm\" variant=\"secondary\">\n      Undo\n    </Button>}\n    onDismiss={() => {}}\n  >\n    Ash Blossom left the side deck.\n  </Toast>\n);",
+          "template": [
+            "const WithTitleAndAction = () => (\n  <Toast",
+            {
+              "kind": "attr",
+              "arg": "className",
+              "text": "\n    className=\"ds:w-dialog-w\"",
+              "space": "\n    "
+            },
+            {
+              "kind": "attr",
+              "arg": "status",
+              "text": "\n    status=\"info\"",
+              "space": "\n    "
+            },
+            {
+              "kind": "attr",
+              "arg": "title",
+              "text": "\n    title=\"Card removed.\"",
+              "space": "\n    "
+            },
+            {
+              "kind": "attr",
+              "arg": "action",
+              "text": "\n    action={<Button size=\"sm\" variant=\"secondary\">\n      Undo\n    </Button>}",
+              "space": "\n    "
+            },
+            {
+              "kind": "attr",
+              "arg": "onDismiss",
+              "text": "\n    onDismiss={() => {}}",
+              "space": "\n    "
+            },
+            {
+              "kind": "attrs",
+              "spread": true,
+              "except": [
+                "className",
+                "status",
+                "title",
+                "action",
+                "onDismiss",
+                "children"
+              ],
+              "separator": "\n    ",
+              "text": "",
+              "space": "\n    "
+            },
+            "\n  >",
+            {
+              "kind": "text",
+              "arg": "children",
+              "text": "\n    Ash Blossom left the side deck.",
+              "space": "\n    "
+            },
+            "\n  </Toast>\n);"
+          ]
+        },
+        "feedback-toast--all-statuses": {
+          "id": "feedback-toast--all-statuses",
+          "name": "All Statuses",
+          "snippet": "const AllStatuses = () => (\n  <div className=\"ds:flex ds:w-dialog-w ds:flex-col ds:gap-8\">\n    <Toast status=\"info\">Friday night locals opens in 5 minutes.</Toast>\n    <Toast status=\"success\">Deck saved.</Toast>\n    <Toast status=\"warning\">The connection is slow.</Toast>\n    <Toast status=\"fail\">The server refused the deck. Remove one card, then Save deck.</Toast>\n    <Toast status=\"danger\">Leaving now forfeits the duel.</Toast>\n  </div>\n);",
+          "template": [
+            "const AllStatuses = () => (\n  <div className=\"ds:flex ds:w-dialog-w ds:flex-col ds:gap-8\">\n    <Toast status=\"info\">Friday night locals opens in 5 minutes.</Toast>\n    <Toast status=\"success\">Deck saved.</Toast>\n    <Toast status=\"warning\">The connection is slow.</Toast>\n    <Toast status=\"fail\">The server refused the deck. Remove one card, then Save deck.</Toast>\n    <Toast status=\"danger\">Leaving now forfeits the duel.</Toast>\n  </div>\n);"
+          ]
+        },
+        "feedback-toast--with-provider": {
+          "id": "feedback-toast--with-provider",
+          "name": "With Provider",
+          "snippet": "const WithProvider = () => (\n  <ToastProvider>\n    <div className=\"ds:min-h-[420px] ds:p-24\">\n      <Triggers />\n    </div>\n  </ToastProvider>\n);",
+          "template": [
+            "const WithProvider = () => (\n  <ToastProvider>\n    <div className=\"ds:min-h-[420px] ds:p-24\">\n      <Triggers />\n    </div>\n  </ToastProvider>\n);"
+          ],
+          "description": "`useToast()` stacks toasts bottom-right. They leave after 5 seconds; a `fail` stays until dismissed."
+        }
+      }
+    }
+  },
+  "nonManifestStories": {}
+}

@@ -1,0 +1,367 @@
+{
+  "components": {
+    "learning-lessonstep": {
+      "id": "learning-lessonstep",
+      "path": "./src/components/LessonStep/LessonStep.stories.tsx",
+      "name": "LessonStep",
+      "description": "One step of a lesson. The seat mark fills when the step is done; the state is also written.",
+      "jsDocTags": {
+        "example": [
+          "```tsx\n<ol>\n  <LessonStep number={1} title=\"Draw your hand\" state=\"done\" />\n  <LessonStep number={2} title=\"Summon\" state=\"current\" />\n</ol>\n```"
+        ]
+      },
+      "reactComponentMeta": {
+        "displayName": "LessonStep",
+        "exportName": "LessonStep",
+        "filePath": "src/components/LessonStep/LessonStep.tsx",
+        "props": {
+          "title": {
+            "name": "title",
+            "required": true,
+            "type": {
+              "name": "ReactNode"
+            },
+            "description": "What the step teaches, in a few words.",
+            "defaultValue": null,
+            "parent": {
+              "name": "LessonStepProps",
+              "fileName": "src/components/LessonStep/LessonStep.tsx"
+            },
+            "declarations": [
+              {
+                "name": "LessonStepProps",
+                "fileName": "src/components/LessonStep/LessonStep.tsx"
+              }
+            ]
+          },
+          "number": {
+            "name": "number",
+            "required": false,
+            "type": {
+              "name": "number"
+            },
+            "description": "The step's position, written before the title.",
+            "defaultValue": null,
+            "parent": {
+              "name": "LessonStepProps",
+              "fileName": "src/components/LessonStep/LessonStep.tsx"
+            },
+            "declarations": [
+              {
+                "name": "LessonStepProps",
+                "fileName": "src/components/LessonStep/LessonStep.tsx"
+              }
+            ]
+          },
+          "state": {
+            "name": "state",
+            "required": false,
+            "type": {
+              "name": "enum",
+              "raw": "\"todo\" | \"current\" | \"done\"",
+              "value": [
+                {
+                  "value": "\"todo\""
+                },
+                {
+                  "value": "\"current\""
+                },
+                {
+                  "value": "\"done\""
+                }
+              ]
+            },
+            "description": "`todo`, `current` (the step you are on) or `done`.",
+            "defaultValue": {
+              "value": "\"todo\""
+            },
+            "parent": {
+              "name": "LessonStepProps",
+              "fileName": "src/components/LessonStep/LessonStep.tsx"
+            },
+            "declarations": [
+              {
+                "name": "LessonStepProps",
+                "fileName": "src/components/LessonStep/LessonStep.tsx"
+              }
+            ]
+          },
+          "doneLabel": {
+            "name": "doneLabel",
+            "required": false,
+            "type": {
+              "name": "string"
+            },
+            "description": "The word for a finished step.",
+            "defaultValue": {
+              "value": "\"Done\""
+            },
+            "parent": {
+              "name": "LessonStepProps",
+              "fileName": "src/components/LessonStep/LessonStep.tsx"
+            },
+            "declarations": [
+              {
+                "name": "LessonStepProps",
+                "fileName": "src/components/LessonStep/LessonStep.tsx"
+              }
+            ]
+          },
+          "currentLabel": {
+            "name": "currentLabel",
+            "required": false,
+            "type": {
+              "name": "string"
+            },
+            "description": "The word for the step you are on.",
+            "defaultValue": {
+              "value": "\"You are here\""
+            },
+            "parent": {
+              "name": "LessonStepProps",
+              "fileName": "src/components/LessonStep/LessonStep.tsx"
+            },
+            "declarations": [
+              {
+                "name": "LessonStepProps",
+                "fileName": "src/components/LessonStep/LessonStep.tsx"
+              }
+            ]
+          },
+          "action": {
+            "name": "action",
+            "required": false,
+            "type": {
+              "name": "ReactNode"
+            },
+            "description": "One action, on the current step only.",
+            "defaultValue": null,
+            "parent": {
+              "name": "LessonStepProps",
+              "fileName": "src/components/LessonStep/LessonStep.tsx"
+            },
+            "declarations": [
+              {
+                "name": "LessonStepProps",
+                "fileName": "src/components/LessonStep/LessonStep.tsx"
+              }
+            ]
+          },
+          "as": {
+            "name": "as",
+            "required": false,
+            "type": {
+              "name": "enum",
+              "raw": "\"li\" | \"div\"",
+              "value": [
+                {
+                  "value": "\"li\""
+                },
+                {
+                  "value": "\"div\""
+                }
+              ]
+            },
+            "description": "Element to render: with `li`, put steps in an `<ol>`.",
+            "defaultValue": {
+              "value": "\"li\""
+            },
+            "parent": {
+              "name": "LessonStepProps",
+              "fileName": "src/components/LessonStep/LessonStep.tsx"
+            },
+            "declarations": [
+              {
+                "name": "LessonStepProps",
+                "fileName": "src/components/LessonStep/LessonStep.tsx"
+              }
+            ]
+          },
+          "children": {
+            "name": "children",
+            "required": false,
+            "type": {
+              "name": "ReactNode"
+            },
+            "description": "A short description.",
+            "defaultValue": null,
+            "parent": {
+              "name": "LessonStepProps",
+              "fileName": "src/components/LessonStep/LessonStep.tsx"
+            },
+            "declarations": [
+              {
+                "name": "LessonStepProps",
+                "fileName": "src/components/LessonStep/LessonStep.tsx"
+              }
+            ]
+          },
+          "className": {
+            "name": "className",
+            "required": false,
+            "type": {
+              "name": "string"
+            },
+            "description": "Extra classes, merged with `cn`.",
+            "defaultValue": null,
+            "parent": {
+              "name": "LessonStepProps",
+              "fileName": "src/components/LessonStep/LessonStep.tsx"
+            },
+            "declarations": [
+              {
+                "name": "LessonStepProps",
+                "fileName": "src/components/LessonStep/LessonStep.tsx"
+              }
+            ]
+          }
+        }
+      },
+      "argTypes": {
+        "title": {
+          "name": "title",
+          "description": "What the step teaches, in a few words.",
+          "type": {
+            "required": true,
+            "name": "other",
+            "value": "ReactNode"
+          },
+          "table": {
+            "type": {
+              "summary": "ReactNode"
+            }
+          }
+        },
+        "number": {
+          "name": "number",
+          "description": "The step's position, written before the title.",
+          "type": {
+            "required": false,
+            "name": "number"
+          },
+          "table": {
+            "type": {
+              "summary": "number"
+            }
+          }
+        },
+        "state": {
+          "name": "state",
+          "description": "`todo`, `current` (the step you are on) or `done`.",
+          "type": {
+            "required": false,
+            "raw": "\"todo\" | \"current\" | \"done\"",
+            "name": "enum",
+            "value": [
+              "todo",
+              "current",
+              "done"
+            ]
+          },
+          "table": {
+            "type": {
+              "summary": "\"todo\" | \"current\" | \"done\""
+            },
+            "defaultValue": {
+              "summary": "\"todo\""
+            }
+          }
+        },
+        "doneLabel": {
+          "name": "doneLabel",
+          "description": "The word for a finished step.",
+          "type": {
+            "required": false,
+            "name": "string"
+          },
+          "table": {
+            "type": {
+              "summary": "string"
+            },
+            "defaultValue": {
+              "summary": "\"Done\""
+            }
+          }
+        },
+        "currentLabel": {
+          "name": "currentLabel",
+          "description": "The word for the step you are on.",
+          "type": {
+            "required": false,
+            "name": "string"
+          },
+          "table": {
+            "type": {
+              "summary": "string"
+            },
+            "defaultValue": {
+              "summary": "\"You are here\""
+            }
+          }
+        },
+        "action": {
+          "name": "action",
+          "description": "One action, on the current step only.",
+          "type": {
+            "required": false,
+            "name": "other",
+            "value": "ReactNode"
+          },
+          "table": {
+            "type": {
+              "summary": "ReactNode"
+            }
+          }
+        },
+        "as": {
+          "name": "as",
+          "description": "Element to render: with `li`, put steps in an `<ol>`.",
+          "type": {
+            "required": false,
+            "raw": "\"li\" | \"div\"",
+            "name": "enum",
+            "value": [
+              "li",
+              "div"
+            ]
+          },
+          "table": {
+            "type": {
+              "summary": "\"li\" | \"div\""
+            },
+            "defaultValue": {
+              "summary": "\"li\""
+            }
+          }
+        },
+        "children": {
+          "name": "children",
+          "description": "A short description.",
+          "type": {
+            "required": false,
+            "name": "other",
+            "value": "ReactNode"
+          },
+          "table": {
+            "type": {
+              "summary": "ReactNode"
+            }
+          }
+        },
+        "className": {
+          "name": "className",
+          "description": "Extra classes, merged with `cn`.",
+          "type": {
+            "required": false,
+            "name": "string"
+          },
+          "table": {
+            "type": {
+              "summary": "string"
+            }
+          }
+        }
+      }
+    }
+  }
+}

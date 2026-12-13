@@ -1,0 +1,198 @@
+{
+  "components": {
+    "brand-logo": {
+      "id": "brand-logo",
+      "path": "./src/components/Logo/Logo.stories.tsx",
+      "name": "Logo",
+      "description": "A Dev Duelists logo or brand mark as an image, in the ink that suits its ground.\nNever recoloured, stretched or redrawn; size it by width and the height follows.",
+      "jsDocTags": {
+        "example": [
+          "```tsx\n<Logo variant=\"wordmark\" ground=\"dark\" />\n<Logo variant=\"mark\" ground=\"light\" className=\"ds:w-[48px]\" />\n```"
+        ]
+      },
+      "reactComponentMeta": {
+        "displayName": "Logo",
+        "exportName": "Logo",
+        "filePath": "src/components/Logo/Logo.tsx",
+        "props": {
+          "variant": {
+            "name": "variant",
+            "required": true,
+            "type": {
+              "name": "enum",
+              "raw": "\"wordmark\" | \"mark\" | \"notch-corner\" | \"notch-seat\"",
+              "value": [
+                {
+                  "value": "\"wordmark\""
+                },
+                {
+                  "value": "\"mark\""
+                },
+                {
+                  "value": "\"notch-corner\""
+                },
+                {
+                  "value": "\"notch-seat\""
+                }
+              ]
+            },
+            "description": "`wordmark` (the full name) or `mark` (the DD mark, also the app icon and favicon).",
+            "defaultValue": null,
+            "parent": {
+              "name": "LogoPicture",
+              "fileName": "src/components/Logo/Logo.tsx"
+            },
+            "declarations": [
+              {
+                "name": "TypeLiteral",
+                "fileName": "src/components/Logo/Logo.tsx"
+              }
+            ]
+          },
+          "ground": {
+            "name": "ground",
+            "required": false,
+            "type": {
+              "name": "enum",
+              "raw": "\"light\" | \"dark\"",
+              "value": [
+                {
+                  "value": "\"light\""
+                },
+                {
+                  "value": "\"dark\""
+                }
+              ]
+            },
+            "description": "The ground it sits on: Charcoal ink on `light`, Ivory ink on `dark`.",
+            "defaultValue": {
+              "value": "\"dark\""
+            },
+            "parent": {
+              "name": "LogoPicture",
+              "fileName": "src/components/Logo/Logo.tsx"
+            },
+            "declarations": [
+              {
+                "name": "TypeLiteral",
+                "fileName": "src/components/Logo/Logo.tsx"
+              }
+            ]
+          },
+          "alt": {
+            "name": "alt",
+            "required": false,
+            "type": {
+              "name": "string"
+            },
+            "description": "\"Dev Duelists\" for the wordmark and the DD mark; empty for notch marks, which decorate.\nPass `\"\"` when a text name sits beside the logo.",
+            "defaultValue": null,
+            "parent": {
+              "name": "ImgHTMLAttributes",
+              "fileName": "node_modules/.pnpm/@types+react@19.3.3/node_modules/@types/react/index.d.ts"
+            },
+            "declarations": [
+              {
+                "name": "ImgHTMLAttributes",
+                "fileName": "node_modules/.pnpm/@types+react@19.3.3/node_modules/@types/react/index.d.ts"
+              },
+              {
+                "name": "TypeLiteral",
+                "fileName": "src/components/Logo/Logo.tsx"
+              }
+            ]
+          },
+          "ref": {
+            "name": "ref",
+            "required": false,
+            "type": {
+              "name": "Ref<HTMLImageElement> | undefined"
+            },
+            "description": "Forwarded to the `<img>`.",
+            "defaultValue": null,
+            "parent": {
+              "name": "LogoProps",
+              "fileName": "src/components/Logo/Logo.tsx"
+            },
+            "declarations": [
+              {
+                "name": "TypeLiteral",
+                "fileName": "src/components/Logo/Logo.tsx"
+              }
+            ]
+          }
+        }
+      },
+      "argTypes": {
+        "variant": {
+          "name": "variant",
+          "description": "`wordmark` (the full name) or `mark` (the DD mark, also the app icon and favicon).",
+          "type": {
+            "required": true,
+            "raw": "\"wordmark\" | \"mark\" | \"notch-corner\" | \"notch-seat\"",
+            "name": "enum",
+            "value": [
+              "wordmark",
+              "mark",
+              "notch-corner",
+              "notch-seat"
+            ]
+          },
+          "table": {
+            "type": {
+              "summary": "\"wordmark\" | \"mark\" | \"notch-corner\" | \"notch-seat\""
+            }
+          }
+        },
+        "ground": {
+          "name": "ground",
+          "description": "The ground it sits on: Charcoal ink on `light`, Ivory ink on `dark`.",
+          "type": {
+            "required": false,
+            "raw": "\"light\" | \"dark\"",
+            "name": "enum",
+            "value": [
+              "light",
+              "dark"
+            ]
+          },
+          "table": {
+            "type": {
+              "summary": "\"light\" | \"dark\""
+            },
+            "defaultValue": {
+              "summary": "\"dark\""
+            }
+          }
+        },
+        "alt": {
+          "name": "alt",
+          "description": "\"Dev Duelists\" for the wordmark and the DD mark; empty for notch marks, which decorate.\nPass `\"\"` when a text name sits beside the logo.",
+          "type": {
+            "required": false,
+            "name": "string"
+          },
+          "table": {
+            "type": {
+              "summary": "string"
+            }
+          }
+        },
+        "ref": {
+          "name": "ref",
+          "description": "Forwarded to the `<img>`.",
+          "type": {
+            "required": false,
+            "name": "other",
+            "value": "Ref<HTMLImageElement> | undefined"
+          },
+          "table": {
+            "type": {
+              "summary": "Ref<HTMLImageElement> | undefined"
+            }
+          }
+        }
+      }
+    }
+  }
+}

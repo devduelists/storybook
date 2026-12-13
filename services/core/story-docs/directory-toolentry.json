@@ -1,0 +1,265 @@
+{
+  "components": {
+    "directory-toolentry": {
+      "id": "directory-toolentry",
+      "name": "ToolEntry",
+      "path": "./src/components/ToolEntry/ToolEntry.stories.tsx",
+      "import": "import { Button, Tag, ToolEntry } from '@devduelists/ds';",
+      "stories": {
+        "directory-toolentry--default": {
+          "id": "directory-toolentry--default",
+          "name": "Default",
+          "snippet": "const Default = () => (\n  <ToolEntry\n    name=\"Deck checker\"\n    author=\"friday_dev\"\n    href=\"#deck-checker\"\n    tags={<>\n      <Tag variant=\"silver\">tool</Tag>\n      <Tag>yu-gi-oh</Tag>\n      <Tag>typescript</Tag>\n    </>}\n    action={<Button variant=\"secondary\" href=\"#deck-checker-code\">\n      See the code\n    </Button>}\n  >\n    Checks your deck list against the current ban list before you sit down.\n  </ToolEntry>\n);",
+          "template": [
+            "const Default = () => (\n  <ToolEntry",
+            {
+              "kind": "attr",
+              "arg": "name",
+              "text": "\n    name=\"Deck checker\"",
+              "space": "\n    "
+            },
+            {
+              "kind": "attr",
+              "arg": "author",
+              "text": "\n    author=\"friday_dev\"",
+              "space": "\n    "
+            },
+            {
+              "kind": "attr",
+              "arg": "href",
+              "text": "\n    href=\"#deck-checker\"",
+              "space": "\n    "
+            },
+            {
+              "kind": "attr",
+              "arg": "tags",
+              "text": "\n    tags={<>\n      <Tag variant=\"silver\">tool</Tag>\n      <Tag>yu-gi-oh</Tag>\n      <Tag>typescript</Tag>\n    </>}",
+              "space": "\n    "
+            },
+            {
+              "kind": "attr",
+              "arg": "action",
+              "text": "\n    action={<Button variant=\"secondary\" href=\"#deck-checker-code\">\n      See the code\n    </Button>}",
+              "space": "\n    "
+            },
+            {
+              "kind": "attrs",
+              "spread": true,
+              "except": [
+                "name",
+                "author",
+                "href",
+                "tags",
+                "action",
+                "children"
+              ],
+              "separator": "\n    ",
+              "text": "",
+              "space": "\n    "
+            },
+            "\n  >",
+            {
+              "kind": "text",
+              "arg": "children",
+              "text": "\n    Checks your deck list against the current ban list before you sit down.",
+              "space": "\n    "
+            },
+            "\n  </ToolEntry>\n);"
+          ]
+        },
+        "directory-toolentry--without-link": {
+          "id": "directory-toolentry--without-link",
+          "name": "Without Link",
+          "snippet": "const WithoutLink = () => (\n  <ToolEntry\n    name=\"Deck checker\"\n    author=\"friday_dev\"\n    href={undefined}\n    tags={<>\n      <Tag variant=\"silver\">tool</Tag>\n      <Tag>yu-gi-oh</Tag>\n      <Tag>typescript</Tag>\n    </>}\n    action={<Button variant=\"secondary\" href=\"#deck-checker-code\">\n      See the code\n    </Button>}\n  >\n    Checks your deck list against the current ban list before you sit down.\n  </ToolEntry>\n);",
+          "template": [
+            "const WithoutLink = () => (\n  <ToolEntry",
+            {
+              "kind": "attr",
+              "arg": "name",
+              "text": "\n    name=\"Deck checker\"",
+              "space": "\n    "
+            },
+            {
+              "kind": "attr",
+              "arg": "author",
+              "text": "\n    author=\"friday_dev\"",
+              "space": "\n    "
+            },
+            {
+              "kind": "attr",
+              "arg": "href",
+              "text": "\n    href={undefined}",
+              "space": "\n    "
+            },
+            {
+              "kind": "attr",
+              "arg": "tags",
+              "text": "\n    tags={<>\n      <Tag variant=\"silver\">tool</Tag>\n      <Tag>yu-gi-oh</Tag>\n      <Tag>typescript</Tag>\n    </>}",
+              "space": "\n    "
+            },
+            {
+              "kind": "attr",
+              "arg": "action",
+              "text": "\n    action={<Button variant=\"secondary\" href=\"#deck-checker-code\">\n      See the code\n    </Button>}",
+              "space": "\n    "
+            },
+            {
+              "kind": "attrs",
+              "spread": true,
+              "except": [
+                "name",
+                "author",
+                "href",
+                "tags",
+                "action",
+                "children"
+              ],
+              "separator": "\n    ",
+              "text": "",
+              "space": "\n    "
+            },
+            "\n  >",
+            {
+              "kind": "text",
+              "arg": "children",
+              "text": "\n    Checks your deck list against the current ban list before you sit down.",
+              "space": "\n    "
+            },
+            "\n  </ToolEntry>\n);"
+          ]
+        },
+        "directory-toolentry--without-action": {
+          "id": "directory-toolentry--without-action",
+          "name": "Without Action",
+          "snippet": "const WithoutAction = () => (\n  <ToolEntry\n    name=\"Deck checker\"\n    author=\"friday_dev\"\n    href=\"#deck-checker\"\n    tags={<>\n      <Tag variant=\"silver\">tool</Tag>\n      <Tag>yu-gi-oh</Tag>\n      <Tag>typescript</Tag>\n    </>}\n    action={undefined}\n  >\n    Checks your deck list against the current ban list before you sit down.\n  </ToolEntry>\n);",
+          "template": [
+            "const WithoutAction = () => (\n  <ToolEntry",
+            {
+              "kind": "attr",
+              "arg": "name",
+              "text": "\n    name=\"Deck checker\"",
+              "space": "\n    "
+            },
+            {
+              "kind": "attr",
+              "arg": "author",
+              "text": "\n    author=\"friday_dev\"",
+              "space": "\n    "
+            },
+            {
+              "kind": "attr",
+              "arg": "href",
+              "text": "\n    href=\"#deck-checker\"",
+              "space": "\n    "
+            },
+            {
+              "kind": "attr",
+              "arg": "tags",
+              "text": "\n    tags={<>\n      <Tag variant=\"silver\">tool</Tag>\n      <Tag>yu-gi-oh</Tag>\n      <Tag>typescript</Tag>\n    </>}",
+              "space": "\n    "
+            },
+            {
+              "kind": "attr",
+              "arg": "action",
+              "text": "\n    action={undefined}",
+              "space": "\n    "
+            },
+            {
+              "kind": "attrs",
+              "spread": true,
+              "except": [
+                "name",
+                "author",
+                "href",
+                "tags",
+                "action",
+                "children"
+              ],
+              "separator": "\n    ",
+              "text": "",
+              "space": "\n    "
+            },
+            "\n  >",
+            {
+              "kind": "text",
+              "arg": "children",
+              "text": "\n    Checks your deck list against the current ban list before you sit down.",
+              "space": "\n    "
+            },
+            "\n  </ToolEntry>\n);"
+          ]
+        },
+        "directory-toolentry--minimal": {
+          "id": "directory-toolentry--minimal",
+          "name": "Minimal",
+          "snippet": "const Minimal = () => (\n  <ToolEntry\n    name=\"Deck checker\"\n    author=\"friday_dev\"\n    href={undefined}\n    tags={undefined}\n    action={undefined}\n  >\n    {undefined}\n  </ToolEntry>\n);",
+          "template": [
+            "const Minimal = () => (\n  <ToolEntry",
+            {
+              "kind": "attr",
+              "arg": "name",
+              "text": "\n    name=\"Deck checker\"",
+              "space": "\n    "
+            },
+            {
+              "kind": "attr",
+              "arg": "author",
+              "text": "\n    author=\"friday_dev\"",
+              "space": "\n    "
+            },
+            {
+              "kind": "attr",
+              "arg": "href",
+              "text": "\n    href={undefined}",
+              "space": "\n    "
+            },
+            {
+              "kind": "attr",
+              "arg": "tags",
+              "text": "\n    tags={undefined}",
+              "space": "\n    "
+            },
+            {
+              "kind": "attr",
+              "arg": "action",
+              "text": "\n    action={undefined}",
+              "space": "\n    "
+            },
+            {
+              "kind": "attrs",
+              "spread": true,
+              "except": [
+                "name",
+                "author",
+                "href",
+                "tags",
+                "action",
+                "children"
+              ],
+              "separator": "\n    ",
+              "text": "",
+              "space": "\n    "
+            },
+            "\n  >",
+            {
+              "kind": "text",
+              "arg": "children",
+              "text": "\n    {undefined}",
+              "space": "\n    "
+            },
+            "\n  </ToolEntry>\n);"
+          ]
+        },
+        "directory-toolentry--a-directory": {
+          "id": "directory-toolentry--a-directory",
+          "name": "A Directory",
+          "snippet": "const ADirectory = () => (\n  <>\n    <ToolEntry\n      name=\"Deck checker\"\n      author=\"friday_dev\"\n      href=\"#deck-checker\"\n      tags={<Tag>typescript</Tag>}\n      action={<Button variant=\"secondary\">Open</Button>}\n    >\n      Checks your deck list against the current ban list before you sit down.\n    </ToolEntry>\n    <ToolEntry\n      name=\"Combo simulator\"\n      author=\"loop\"\n      href=\"#combo-simulator\"\n      tags={\n        <>\n          <Tag>rust</Tag>\n          <Tag variant=\"lime\">new</Tag>\n        </>\n      }\n    >\n      Draws an opening hand a thousand times and tells you how often the combo starts.\n    </ToolEntry>\n    <ToolEntry name=\"Match tracker\" author=\"patch\" tags={<Tag variant=\"yellow\">help wanted</Tag>}>\n      Keeps the score of a best of three so nobody has to remember it.\n    </ToolEntry>\n  </>\n);",
+          "template": [
+            "const ADirectory = () => (\n  <>\n    <ToolEntry\n      name=\"Deck checker\"\n      author=\"friday_dev\"\n      href=\"#deck-checker\"\n      tags={<Tag>typescript</Tag>}\n      action={<Button variant=\"secondary\">Open</Button>}\n    >\n      Checks your deck list against the current ban list before you sit down.\n    </ToolEntry>\n    <ToolEntry\n      name=\"Combo simulator\"\n      author=\"loop\"\n      href=\"#combo-simulator\"\n      tags={\n        <>\n          <Tag>rust</Tag>\n          <Tag variant=\"lime\">new</Tag>\n        </>\n      }\n    >\n      Draws an opening hand a thousand times and tells you how often the combo starts.\n    </ToolEntry>\n    <ToolEntry name=\"Match tracker\" author=\"patch\" tags={<Tag variant=\"yellow\">help wanted</Tag>}>\n      Keeps the score of a best of three so nobody has to remember it.\n    </ToolEntry>\n  </>\n);"
+          ]
+        }
+      }
+    }
+  },
+  "nonManifestStories": {}
+}
